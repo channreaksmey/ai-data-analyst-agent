@@ -97,3 +97,10 @@ compose.override.yml
 *.bak
 *.backup
 *~
+
+# Frontend (Node / Vite)
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
