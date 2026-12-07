@@ -1,0 +1,6 @@
+order_date,product,category,region,quantity,revenue
+2026-10-01,Notebook,Stationery,Phnom Penh,12,60
+2026-10-02,Pen,Stationery,Siem Reap,20,20
+2026-10-03,Notebook,Stationery,Phnom Penh,8,40
+2026-10-04,Mouse,Electronics,Battambang,3,45
+2026-10-05,Keyboard,Electronics,Phnom Penh,2,50
