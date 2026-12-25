@@ -1,0 +1,301 @@
+Transaction_ID,Date,Time,Brand,Item_Name,Item_Type,Category,Color,Condition,Quantity,Unit_Price,Discount_Percent,Total_Amount,Payment_Method,Sales_Channel
+MTR-3001,2026-11-01,14:41,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,2,65.0,0,130.0,Cash,In-Store
+MTR-3002,2026-11-01,16:47,Suzuki,Smash 115,Motorcycle,Underbone,Silver,New,1,1350.0,0,1350.0,Installment,Online
+MTR-3003,2026-11-01,17:53,Yamaha,PG-1,Motorcycle,Underbone,White,Used,1,1404.0,2,1375.92,Installment,In-Store
+MTR-3004,2026-11-01,11:34,Honda,Click 125i,Motorcycle,Scooter,Silver,Used,1,1584.0,2,1552.32,Installment,In-Store
+MTR-3005,2026-11-01,10:35,Honda,Wave 125i,Motorcycle,Underbone,Blue,New,1,1750.0,0,1750.0,Mobile Pay,In-Store
+MTR-3006,2026-11-01,14:08,Honda,Click 125i,Motorcycle,Scooter,Red,New,1,2200.0,0,2200.0,Installment,In-Store
+MTR-3007,2026-11-01,17:42,Honda,Click 160,Motorcycle,Scooter,Blue,New,1,2750.0,2,2695.0,Mobile Pay,In-Store
+MTR-3008,2026-11-01,11:14,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Cash,In-Store
+MTR-3009,2026-11-01,18:06,Honda,Click 125i,Motorcycle,Scooter,White,New,1,2200.0,0,2200.0,Installment,Online
+MTR-3010,2026-11-01,13:14,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,0,32.0,Mobile Pay,In-Store
+MTR-3011,2026-11-01,17:23,Kawasaki,KLX 150,Motorcycle,Off-Road,Red,New,1,2950.0,0,2950.0,Cash,Dealer
+MTR-3012,2026-11-01,15:35,Brembo,Brake Pad Set,Part,Brakes,N/A,New,1,28.0,0,28.0,Cash,In-Store
+MTR-3013,2026-11-01,15:48,Brembo,Brake Pad Set,Part,Brakes,N/A,New,2,28.0,0,56.0,Mobile Pay,In-Store
+MTR-3014,2026-11-01,16:30,Yamaha,NMAX 155,Motorcycle,Scooter,Blue,New,1,3400.0,5,3230.0,Cash,In-Store
+MTR-3015,2026-11-01,18:00,Brembo,Brake Pad Set,Part,Brakes,N/A,New,1,28.0,10,25.2,Cash,In-Store
+MTR-3016,2026-11-01,14:17,Kawasaki,KLX 150,Motorcycle,Off-Road,Silver,Used,1,2124.0,0,2124.0,Card,Online
+MTR-3017,2026-11-02,18:38,Honda,ADV 160,Motorcycle,Adventure Scooter,Blue,New,1,4200.0,0,4200.0,Card,Online
+MTR-3018,2026-11-02,15:38,Honda,PCX 160,Motorcycle,Scooter,Matte Gray,Used,1,2628.0,2,2575.44,Mobile Pay,In-Store
+MTR-3019,2026-11-02,10:04,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,2,12.0,0,24.0,Mobile Pay,In-Store
+MTR-3020,2026-11-02,14:51,Honda,Wave Alpha 110,Motorcycle,Underbone,White,New,1,1250.0,0,1250.0,Card,In-Store
+MTR-3021,2026-11-02,08:44,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Mobile Pay,In-Store
+MTR-3022,2026-11-02,08:26,Yamaha,NMAX 155,Motorcycle,Scooter,Matte Gray,New,1,3400.0,0,3400.0,Card,Online
+MTR-3023,2026-11-02,15:37,Honda,Click 125i,Motorcycle,Scooter,Matte Gray,New,1,2200.0,2,2156.0,Cash,In-Store
+MTR-3024,2026-11-02,17:51,Honda,Wave Alpha 110,Motorcycle,Underbone,Black,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3025,2026-11-02,17:48,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Cash,Online
+MTR-3026,2026-11-02,13:47,Universal,Open-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,35.0,0,35.0,Cash,In-Store
+MTR-3027,2026-11-03,11:05,Yamaha,PG-1,Motorcycle,Underbone,White,New,1,1950.0,0,1950.0,Mobile Pay,In-Store
+MTR-3028,2026-11-03,08:43,Honda,Wave 125i,Motorcycle,Underbone,Blue,New,1,1750.0,0,1750.0,Cash,Online
+MTR-3029,2026-11-03,09:10,Honda,Wave 125i,Motorcycle,Underbone,Red,Used,1,1260.0,0,1260.0,Card,In-Store
+MTR-3030,2026-11-03,10:45,Suzuki,Nex Crossover,Motorcycle,Scooter,Silver,Used,1,1368.0,0,1368.0,Installment,In-Store
+MTR-3031,2026-11-03,16:45,Honda,Wave 125i,Motorcycle,Underbone,Red,New,1,1750.0,2,1715.0,Installment,In-Store
+MTR-3032,2026-11-03,15:03,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Cash,Dealer
+MTR-3033,2026-11-03,08:30,Universal,Full-Face Helmet,Accessory,Safety Gear,Black,New,1,65.0,0,65.0,Mobile Pay,In-Store
+MTR-3034,2026-11-03,15:23,Michelin,City Extra Tire,Part,Tires,N/A,New,2,45.0,0,90.0,Mobile Pay,Online
+MTR-3035,2026-11-03,13:35,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,2,65.0,5,123.5,Cash,In-Store
+MTR-3036,2026-11-04,17:53,Honda,Wave Alpha 110,Motorcycle,Underbone,Matte Gray,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3037,2026-11-04,16:15,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,3,12.0,0,36.0,Cash,In-Store
+MTR-3038,2026-11-04,13:26,Suzuki,Smash 115,Motorcycle,Underbone,White,Used,1,972.0,0,972.0,Installment,In-Store
+MTR-3039,2026-11-04,15:15,Honda,Scoopy,Motorcycle,Scooter,Blue,New,1,2300.0,2,2254.0,Cash,In-Store
+MTR-3040,2026-11-04,18:07,Honda,Wave Alpha 110,Motorcycle,Underbone,Red,New,1,1250.0,0,1250.0,Cash,In-Store
+MTR-3041,2026-11-04,17:19,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,3,65.0,10,175.5,Cash,In-Store
+MTR-3042,2026-11-04,18:06,Brembo,Brake Pad Set,Part,Brakes,N/A,New,1,28.0,0,28.0,Card,In-Store
+MTR-3043,2026-11-04,08:53,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,2,32.0,5,60.8,Card,Dealer
+MTR-3044,2026-11-04,12:10,Honda,Scoopy,Motorcycle,Scooter,Matte Gray,New,1,2300.0,2,2254.0,Mobile Pay,In-Store
+MTR-3045,2026-11-04,11:14,Michelin,City Extra Tire,Part,Tires,N/A,New,2,45.0,0,90.0,Cash,In-Store
+MTR-3046,2026-11-05,10:28,Suzuki,Smash 115,Motorcycle,Underbone,Silver,New,1,1350.0,2,1323.0,Cash,In-Store
+MTR-3047,2026-11-05,17:38,Honda,ADV 160,Motorcycle,Adventure Scooter,Silver,New,1,4200.0,2,4116.0,Cash,In-Store
+MTR-3048,2026-11-05,09:32,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,3,12.0,5,34.2,Cash,In-Store
+MTR-3049,2026-11-05,10:27,Honda,Wave 125i,Motorcycle,Underbone,Blue,New,1,1750.0,0,1750.0,Mobile Pay,In-Store
+MTR-3050,2026-11-05,16:43,Universal,Open-Face Helmet,Accessory,Safety Gear,White,New,2,35.0,0,70.0,Mobile Pay,In-Store
+MTR-3051,2026-11-05,18:39,Honda,Click 160,Motorcycle,Scooter,White,New,1,2750.0,0,2750.0,Installment,In-Store
+MTR-3052,2026-11-05,14:50,Universal,Open-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,35.0,0,35.0,Cash,Online
+MTR-3053,2026-11-05,16:37,Honda,Dream 125,Motorcycle,Underbone,Red,Used,1,1764.0,0,1764.0,Mobile Pay,In-Store
+MTR-3054,2026-11-05,18:29,Yamaha,Aerox 155,Motorcycle,Scooter,Red,New,1,2850.0,5,2707.5,Installment,In-Store
+MTR-3055,2026-11-05,15:26,Honda,Scoopy,Motorcycle,Scooter,Black,New,1,2300.0,2,2254.0,Installment,In-Store
+MTR-3056,2026-11-05,08:45,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,1,35.0,5,33.25,Cash,In-Store
+MTR-3057,2026-11-05,18:01,Honda,Wave Alpha 110,Motorcycle,Underbone,Blue,New,1,1250.0,0,1250.0,Cash,In-Store
+MTR-3058,2026-11-06,10:23,Honda,Click 160,Motorcycle,Scooter,Black,Used,1,1980.0,0,1980.0,Cash,In-Store
+MTR-3059,2026-11-06,17:34,Suzuki,Nex Crossover,Motorcycle,Scooter,Red,New,1,1900.0,0,1900.0,Card,In-Store
+MTR-3060,2026-11-06,10:33,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,10,28.8,Mobile Pay,In-Store
+MTR-3061,2026-11-06,14:19,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,1,65.0,0,65.0,Mobile Pay,In-Store
+MTR-3062,2026-11-06,13:54,Honda,ADV 160,Motorcycle,Adventure Scooter,Matte Gray,New,1,4200.0,0,4200.0,Mobile Pay,In-Store
+MTR-3063,2026-11-06,18:08,Suzuki,Nex Crossover,Motorcycle,Scooter,Black,New,1,1900.0,2,1862.0,Installment,In-Store
+MTR-3064,2026-11-06,12:56,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,0,32.0,Cash,In-Store
+MTR-3065,2026-11-07,11:16,Honda,Dream 125,Motorcycle,Underbone,Red,New,1,2450.0,0,2450.0,Cash,In-Store
+MTR-3066,2026-11-07,12:14,Honda,Scoopy,Motorcycle,Scooter,Matte Gray,New,1,2300.0,0,2300.0,Installment,In-Store
+MTR-3067,2026-11-07,15:53,Yamaha,PG-1,Motorcycle,Underbone,Black,New,1,1950.0,0,1950.0,Mobile Pay,In-Store
+MTR-3068,2026-11-07,14:12,Honda,PCX 160,Motorcycle,Scooter,Matte Gray,New,1,3650.0,0,3650.0,Card,Online
+MTR-3069,2026-11-07,15:46,Brembo,Brake Pad Set,Part,Brakes,N/A,New,1,28.0,0,28.0,Mobile Pay,Online
+MTR-3070,2026-11-07,12:16,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Card,In-Store
+MTR-3071,2026-11-07,11:03,Honda,Scoopy,Motorcycle,Scooter,White,New,1,2300.0,2,2254.0,Installment,In-Store
+MTR-3072,2026-11-07,16:26,Suzuki,Smash 115,Motorcycle,Underbone,Matte Gray,New,1,1350.0,2,1323.0,Cash,In-Store
+MTR-3073,2026-11-07,08:40,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,2,65.0,0,130.0,Mobile Pay,Online
+MTR-3074,2026-11-07,08:04,Suzuki,Smash 115,Motorcycle,Underbone,Black,New,1,1350.0,0,1350.0,Installment,In-Store
+MTR-3075,2026-11-08,08:32,Universal,Full-Face Helmet,Accessory,Safety Gear,White,New,2,65.0,0,130.0,Card,Dealer
+MTR-3076,2026-11-08,08:36,Honda,Click 125i,Motorcycle,Scooter,Matte Gray,Used,1,1584.0,2,1552.32,Installment,In-Store
+MTR-3077,2026-11-08,08:59,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,1,65.0,0,65.0,Mobile Pay,In-Store
+MTR-3078,2026-11-08,12:29,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,5,30.4,Mobile Pay,Online
+MTR-3079,2026-11-08,15:12,Yamaha,Aerox 155,Motorcycle,Scooter,Red,New,1,2850.0,0,2850.0,Card,In-Store
+MTR-3080,2026-11-08,15:56,Honda,Click 125i,Motorcycle,Scooter,Matte Gray,New,1,2200.0,0,2200.0,Installment,Online
+MTR-3081,2026-11-08,17:36,Honda,Dream 125,Motorcycle,Underbone,Black,Used,1,1764.0,0,1764.0,Installment,In-Store
+MTR-3082,2026-11-08,15:30,Universal,Open-Face Helmet,Accessory,Safety Gear,Black,New,1,35.0,0,35.0,Cash,Online
+MTR-3083,2026-11-08,16:19,Yamaha,Aerox 155,Motorcycle,Scooter,Black,Used,1,2052.0,0,2052.0,Installment,In-Store
+MTR-3084,2026-11-08,17:48,Universal,Full-Face Helmet,Accessory,Safety Gear,White,New,2,65.0,0,130.0,Mobile Pay,In-Store
+MTR-3085,2026-11-08,13:53,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Mobile Pay,Online
+MTR-3086,2026-11-09,18:27,Honda,Wave Alpha 110,Motorcycle,Underbone,Blue,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3087,2026-11-09,10:32,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,3,12.0,0,36.0,Card,In-Store
+MTR-3088,2026-11-09,11:19,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,2,65.0,0,130.0,Card,In-Store
+MTR-3089,2026-11-09,13:35,Suzuki,Smash 115,Motorcycle,Underbone,Black,New,1,1350.0,2,1323.0,Cash,In-Store
+MTR-3090,2026-11-09,08:38,Universal,Open-Face Helmet,Accessory,Safety Gear,Black,New,2,35.0,0,70.0,Card,Dealer
+MTR-3091,2026-11-09,10:20,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Card,In-Store
+MTR-3092,2026-11-09,18:01,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,3,65.0,0,195.0,Cash,Online
+MTR-3093,2026-11-09,18:58,Yamaha,Aerox 155,Motorcycle,Scooter,Blue,Used,1,2052.0,0,2052.0,Card,In-Store
+MTR-3094,2026-11-09,13:04,Honda,Scoopy,Motorcycle,Scooter,Red,New,1,2300.0,5,2185.0,Installment,In-Store
+MTR-3095,2026-11-09,12:18,Suzuki,Smash 115,Motorcycle,Underbone,Red,New,1,1350.0,2,1323.0,Mobile Pay,Dealer
+MTR-3096,2026-11-10,12:09,Yamaha,Aerox 155,Motorcycle,Scooter,Black,New,1,2850.0,2,2793.0,Installment,Online
+MTR-3097,2026-11-10,15:53,Honda,Click 125i,Motorcycle,Scooter,Black,New,1,2200.0,0,2200.0,Mobile Pay,In-Store
+MTR-3098,2026-11-10,14:51,Honda,Wave Alpha 110,Motorcycle,Underbone,Matte Gray,New,1,1250.0,0,1250.0,Card,Online
+MTR-3099,2026-11-10,15:27,Honda,Wave Alpha 110,Motorcycle,Underbone,Matte Gray,New,1,1250.0,0,1250.0,Card,Online
+MTR-3100,2026-11-10,14:37,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Cash,In-Store
+MTR-3101,2026-11-10,15:31,Yamaha,PG-1,Motorcycle,Underbone,White,New,1,1950.0,5,1852.5,Cash,In-Store
+MTR-3102,2026-11-10,14:46,Honda,PCX 160,Motorcycle,Scooter,Red,Used,1,2628.0,0,2628.0,Card,Online
+MTR-3103,2026-11-10,14:29,Brembo,Brake Pad Set,Part,Brakes,N/A,New,3,28.0,10,75.6,Mobile Pay,Dealer
+MTR-3104,2026-11-11,09:38,Yamaha,Aerox 155,Motorcycle,Scooter,Silver,Used,1,2052.0,0,2052.0,Installment,In-Store
+MTR-3105,2026-11-11,15:36,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,2,35.0,0,70.0,Cash,Dealer
+MTR-3106,2026-11-11,10:46,Suzuki,Nex Crossover,Motorcycle,Scooter,Red,New,1,1900.0,0,1900.0,Cash,Online
+MTR-3107,2026-11-12,16:43,Yamaha,NMAX 155,Motorcycle,Scooter,Red,New,1,3400.0,0,3400.0,Installment,In-Store
+MTR-3108,2026-11-12,12:06,Honda,Wave Alpha 110,Motorcycle,Underbone,Silver,Used,1,900.0,0,900.0,Cash,In-Store
+MTR-3109,2026-11-12,17:35,Honda,Wave 125i,Motorcycle,Underbone,Red,New,1,1750.0,2,1715.0,Cash,Dealer
+MTR-3110,2026-11-12,16:54,Honda,Scoopy,Motorcycle,Scooter,Black,New,1,2300.0,0,2300.0,Installment,In-Store
+MTR-3111,2026-11-12,13:47,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Cash,In-Store
+MTR-3112,2026-11-12,12:58,Honda,Dream 125,Motorcycle,Underbone,Matte Gray,New,1,2450.0,5,2327.5,Cash,In-Store
+MTR-3113,2026-11-12,15:58,Honda,Scoopy,Motorcycle,Scooter,Black,New,1,2300.0,0,2300.0,Mobile Pay,In-Store
+MTR-3114,2026-11-13,11:17,Yamaha,Aerox 155,Motorcycle,Scooter,Blue,New,1,2850.0,0,2850.0,Cash,In-Store
+MTR-3115,2026-11-13,13:14,Honda,Dream 125,Motorcycle,Underbone,Matte Gray,Used,1,1764.0,0,1764.0,Installment,In-Store
+MTR-3116,2026-11-13,08:43,Honda,PCX 160,Motorcycle,Scooter,Red,Used,1,2628.0,0,2628.0,Mobile Pay,In-Store
+MTR-3117,2026-11-13,16:36,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,2,12.0,0,24.0,Mobile Pay,In-Store
+MTR-3118,2026-11-13,14:27,Honda,Click 160,Motorcycle,Scooter,Blue,Used,1,1980.0,2,1940.4,Installment,In-Store
+MTR-3119,2026-11-13,10:36,Honda,Wave Alpha 110,Motorcycle,Underbone,Red,New,1,1250.0,2,1225.0,Installment,Online
+MTR-3120,2026-11-14,10:36,Honda,Dream 125,Motorcycle,Underbone,Silver,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3121,2026-11-14,13:04,Honda,Dream 125,Motorcycle,Underbone,Silver,Used,1,1764.0,5,1675.8,Installment,In-Store
+MTR-3122,2026-11-14,15:51,Honda,Scoopy,Motorcycle,Scooter,Matte Gray,New,1,2300.0,0,2300.0,Installment,In-Store
+MTR-3123,2026-11-14,13:49,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Card,In-Store
+MTR-3124,2026-11-14,16:32,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,0,32.0,Mobile Pay,In-Store
+MTR-3125,2026-11-14,18:38,Honda,Wave 125i,Motorcycle,Underbone,Blue,New,1,1750.0,0,1750.0,Mobile Pay,In-Store
+MTR-3126,2026-11-14,14:35,Yamaha,Aerox 155,Motorcycle,Scooter,Black,New,1,2850.0,5,2707.5,Installment,In-Store
+MTR-3127,2026-11-14,08:02,Honda,Click 160,Motorcycle,Scooter,Black,New,1,2750.0,0,2750.0,Card,In-Store
+MTR-3128,2026-11-14,09:16,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,1,35.0,10,31.5,Card,In-Store
+MTR-3129,2026-11-14,15:05,Kawasaki,KLX 150,Motorcycle,Off-Road,Silver,New,1,2950.0,5,2802.5,Mobile Pay,In-Store
+MTR-3130,2026-11-14,15:43,Honda,Wave 125i,Motorcycle,Underbone,Matte Gray,New,1,1750.0,2,1715.0,Mobile Pay,In-Store
+MTR-3131,2026-11-14,09:45,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,2,32.0,0,64.0,Cash,In-Store
+MTR-3132,2026-11-14,12:12,Yamaha,Aerox 155,Motorcycle,Scooter,Blue,New,1,2850.0,0,2850.0,Card,In-Store
+MTR-3133,2026-11-14,15:46,Honda,Wave Alpha 110,Motorcycle,Underbone,Silver,Used,1,900.0,0,900.0,Mobile Pay,In-Store
+MTR-3134,2026-11-14,10:29,Suzuki,Smash 115,Motorcycle,Underbone,Black,New,1,1350.0,0,1350.0,Installment,In-Store
+MTR-3135,2026-11-14,14:48,Honda,Wave Alpha 110,Motorcycle,Underbone,Black,New,1,1250.0,5,1187.5,Installment,Online
+MTR-3136,2026-11-14,09:09,Universal,Open-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,35.0,0,35.0,Card,In-Store
+MTR-3137,2026-11-14,14:24,Honda,Click 125i,Motorcycle,Scooter,Matte Gray,New,1,2200.0,0,2200.0,Mobile Pay,In-Store
+MTR-3138,2026-11-15,16:24,Honda,ADV 160,Motorcycle,Adventure Scooter,Matte Gray,New,1,4200.0,2,4116.0,Mobile Pay,In-Store
+MTR-3139,2026-11-15,10:08,Honda,Wave Alpha 110,Motorcycle,Underbone,White,Used,1,900.0,2,882.0,Cash,Dealer
+MTR-3140,2026-11-15,17:27,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,10,40.5,Mobile Pay,Online
+MTR-3141,2026-11-15,15:18,Suzuki,Smash 115,Motorcycle,Underbone,Black,New,1,1350.0,2,1323.0,Mobile Pay,In-Store
+MTR-3142,2026-11-15,12:08,Yamaha,NMAX 155,Motorcycle,Scooter,White,New,1,3400.0,0,3400.0,Mobile Pay,In-Store
+MTR-3143,2026-11-15,13:43,Honda,Click 125i,Motorcycle,Scooter,Silver,Used,1,1584.0,5,1504.8,Card,In-Store
+MTR-3144,2026-11-15,13:34,Honda,Wave Alpha 110,Motorcycle,Underbone,Blue,New,1,1250.0,0,1250.0,Card,In-Store
+MTR-3145,2026-11-15,12:53,Honda,Wave Alpha 110,Motorcycle,Underbone,Blue,Used,1,900.0,2,882.0,Mobile Pay,In-Store
+MTR-3146,2026-11-15,12:53,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Cash,In-Store
+MTR-3147,2026-11-15,13:56,Honda,PCX 160,Motorcycle,Scooter,Blue,New,1,3650.0,0,3650.0,Mobile Pay,In-Store
+MTR-3148,2026-11-15,11:27,Honda,Dream 125,Motorcycle,Underbone,Silver,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3149,2026-11-15,13:43,Honda,Wave 125i,Motorcycle,Underbone,Black,New,1,1750.0,0,1750.0,Installment,In-Store
+MTR-3150,2026-11-16,16:09,Honda,Wave 125i,Motorcycle,Underbone,Blue,New,1,1750.0,0,1750.0,Mobile Pay,Dealer
+MTR-3151,2026-11-16,16:20,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Mobile Pay,In-Store
+MTR-3152,2026-11-16,13:22,Honda,Click 125i,Motorcycle,Scooter,Silver,New,1,2200.0,0,2200.0,Card,In-Store
+MTR-3153,2026-11-16,11:45,Honda,Dream 125,Motorcycle,Underbone,Silver,New,1,2450.0,0,2450.0,Card,In-Store
+MTR-3154,2026-11-16,11:48,Honda,Click 160,Motorcycle,Scooter,Black,New,1,2750.0,0,2750.0,Mobile Pay,In-Store
+MTR-3155,2026-11-16,15:22,Universal,Full-Face Helmet,Accessory,Safety Gear,Black,New,2,65.0,0,130.0,Cash,In-Store
+MTR-3156,2026-11-16,11:30,Honda,Click 160,Motorcycle,Scooter,Red,New,1,2750.0,0,2750.0,Installment,In-Store
+MTR-3157,2026-11-16,12:53,Yamaha,PG-1,Motorcycle,Underbone,Silver,New,1,1950.0,2,1911.0,Mobile Pay,In-Store
+MTR-3158,2026-11-16,17:05,Honda,Wave 125i,Motorcycle,Underbone,Blue,New,1,1750.0,0,1750.0,Mobile Pay,In-Store
+MTR-3159,2026-11-16,11:00,Honda,Click 125i,Motorcycle,Scooter,Black,New,1,2200.0,0,2200.0,Card,In-Store
+MTR-3160,2026-11-16,08:46,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,1,65.0,0,65.0,Mobile Pay,In-Store
+MTR-3161,2026-11-17,10:30,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Mobile Pay,Online
+MTR-3162,2026-11-17,14:14,Honda,Click 160,Motorcycle,Scooter,White,New,1,2750.0,2,2695.0,Cash,In-Store
+MTR-3163,2026-11-17,11:59,Honda,ADV 160,Motorcycle,Adventure Scooter,Blue,New,1,4200.0,0,4200.0,Cash,Dealer
+MTR-3164,2026-11-17,08:04,Universal,Open-Face Helmet,Accessory,Safety Gear,Black,New,2,35.0,5,66.5,Cash,In-Store
+MTR-3165,2026-11-17,10:31,Honda,Wave 125i,Motorcycle,Underbone,Red,New,1,1750.0,0,1750.0,Cash,In-Store
+MTR-3166,2026-11-17,14:28,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,5,11.4,Card,Online
+MTR-3167,2026-11-17,08:32,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Mobile Pay,In-Store
+MTR-3168,2026-11-17,17:35,Honda,Wave Alpha 110,Motorcycle,Underbone,White,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3169,2026-11-17,15:43,Yamaha,PG-1,Motorcycle,Underbone,Matte Gray,Used,1,1404.0,5,1333.8,Installment,In-Store
+MTR-3170,2026-11-17,13:52,Honda,Click 160,Motorcycle,Scooter,Black,New,1,2750.0,0,2750.0,Card,In-Store
+MTR-3171,2026-11-18,16:44,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,10,28.8,Cash,In-Store
+MTR-3172,2026-11-18,13:32,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Cash,In-Store
+MTR-3173,2026-11-18,09:44,Honda,Dream 125,Motorcycle,Underbone,Matte Gray,New,1,2450.0,5,2327.5,Installment,Online
+MTR-3174,2026-11-18,14:21,Universal,Open-Face Helmet,Accessory,Safety Gear,White,New,1,35.0,0,35.0,Card,In-Store
+MTR-3175,2026-11-18,16:38,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Cash,In-Store
+MTR-3176,2026-11-18,09:11,Honda,Wave Alpha 110,Motorcycle,Underbone,Matte Gray,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3177,2026-11-18,10:40,Kawasaki,KLX 150,Motorcycle,Off-Road,White,New,1,2950.0,0,2950.0,Installment,In-Store
+MTR-3178,2026-11-18,18:31,Yamaha,Aerox 155,Motorcycle,Scooter,Silver,New,1,2850.0,0,2850.0,Installment,In-Store
+MTR-3179,2026-11-18,13:26,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,65.0,0,65.0,Card,In-Store
+MTR-3180,2026-11-18,13:45,Honda,Scoopy,Motorcycle,Scooter,Black,New,1,2300.0,2,2254.0,Cash,In-Store
+MTR-3181,2026-11-19,16:21,Honda,Dream 125,Motorcycle,Underbone,Red,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3182,2026-11-19,17:58,Honda,Wave Alpha 110,Motorcycle,Underbone,Blue,New,1,1250.0,0,1250.0,Mobile Pay,In-Store
+MTR-3183,2026-11-19,16:34,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,2,12.0,0,24.0,Card,In-Store
+MTR-3184,2026-11-19,18:42,Yamaha,NMAX 155,Motorcycle,Scooter,Matte Gray,Used,1,2448.0,2,2399.04,Card,In-Store
+MTR-3185,2026-11-20,08:52,Honda,Click 125i,Motorcycle,Scooter,Black,New,1,2200.0,0,2200.0,Installment,Online
+MTR-3186,2026-11-20,12:48,Universal,Open-Face Helmet,Accessory,Safety Gear,Black,New,4,35.0,5,133.0,Mobile Pay,In-Store
+MTR-3187,2026-11-20,16:47,Yamaha,Aerox 155,Motorcycle,Scooter,Blue,New,1,2850.0,2,2793.0,Cash,In-Store
+MTR-3188,2026-11-20,17:45,Honda,Wave 125i,Motorcycle,Underbone,Silver,New,1,1750.0,0,1750.0,Mobile Pay,In-Store
+MTR-3189,2026-11-20,08:36,Honda,Click 160,Motorcycle,Scooter,White,New,1,2750.0,2,2695.0,Mobile Pay,Online
+MTR-3190,2026-11-20,10:29,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Mobile Pay,In-Store
+MTR-3191,2026-11-20,17:49,Honda,PCX 160,Motorcycle,Scooter,Red,New,1,3650.0,0,3650.0,Installment,In-Store
+MTR-3192,2026-11-20,09:56,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,0,12.0,Mobile Pay,In-Store
+MTR-3193,2026-11-20,12:33,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,3,32.0,0,96.0,Cash,In-Store
+MTR-3194,2026-11-20,10:07,Universal,Open-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,35.0,10,31.5,Mobile Pay,In-Store
+MTR-3195,2026-11-20,17:36,Honda,Dream 125,Motorcycle,Underbone,Matte Gray,Used,1,1764.0,0,1764.0,Mobile Pay,In-Store
+MTR-3196,2026-11-20,09:20,Honda,Scoopy,Motorcycle,Scooter,Black,New,1,2300.0,0,2300.0,Mobile Pay,In-Store
+MTR-3197,2026-11-20,10:54,Honda,Wave 125i,Motorcycle,Underbone,White,New,1,1750.0,0,1750.0,Cash,In-Store
+MTR-3198,2026-11-20,09:38,Honda,Click 160,Motorcycle,Scooter,Black,New,1,2750.0,0,2750.0,Card,In-Store
+MTR-3199,2026-11-20,17:28,Honda,Dream 125,Motorcycle,Underbone,White,New,1,2450.0,5,2327.5,Mobile Pay,Online
+MTR-3200,2026-11-21,10:25,Honda,Wave Alpha 110,Motorcycle,Underbone,White,New,1,1250.0,0,1250.0,Mobile Pay,In-Store
+MTR-3201,2026-11-21,13:41,Honda,Dream 125,Motorcycle,Underbone,Matte Gray,New,1,2450.0,5,2327.5,Mobile Pay,Online
+MTR-3202,2026-11-21,11:18,Honda,Wave Alpha 110,Motorcycle,Underbone,Silver,New,1,1250.0,0,1250.0,Card,In-Store
+MTR-3203,2026-11-21,16:32,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,5,11.4,Mobile Pay,In-Store
+MTR-3204,2026-11-21,11:03,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,3,35.0,0,105.0,Mobile Pay,In-Store
+MTR-3205,2026-11-21,08:43,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,1,35.0,0,35.0,Card,In-Store
+MTR-3206,2026-11-21,08:59,Suzuki,Smash 115,Motorcycle,Underbone,Matte Gray,New,1,1350.0,0,1350.0,Installment,In-Store
+MTR-3207,2026-11-21,13:31,Honda,Click 125i,Motorcycle,Scooter,White,New,1,2200.0,2,2156.0,Card,In-Store
+MTR-3208,2026-11-21,14:56,Honda,Wave Alpha 110,Motorcycle,Underbone,Matte Gray,New,1,1250.0,0,1250.0,Mobile Pay,In-Store
+MTR-3209,2026-11-21,14:54,Honda,ADV 160,Motorcycle,Adventure Scooter,Black,New,1,4200.0,0,4200.0,Installment,Online
+MTR-3210,2026-11-21,08:02,Honda,ADV 160,Motorcycle,Adventure Scooter,Silver,New,1,4200.0,0,4200.0,Installment,In-Store
+MTR-3211,2026-11-21,16:30,Brembo,Brake Pad Set,Part,Brakes,N/A,New,1,28.0,0,28.0,Mobile Pay,Online
+MTR-3212,2026-11-21,09:51,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,3,12.0,5,34.2,Mobile Pay,In-Store
+MTR-3213,2026-11-21,08:52,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,5,30.4,Mobile Pay,In-Store
+MTR-3214,2026-11-22,09:54,Suzuki,Nex Crossover,Motorcycle,Scooter,Blue,New,1,1900.0,2,1862.0,Cash,In-Store
+MTR-3215,2026-11-22,10:49,Honda,Dream 125,Motorcycle,Underbone,Blue,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3216,2026-11-22,12:55,Honda,Wave 125i,Motorcycle,Underbone,White,New,1,1750.0,2,1715.0,Mobile Pay,Online
+MTR-3217,2026-11-22,13:36,Honda,Scoopy,Motorcycle,Scooter,Silver,New,1,2300.0,0,2300.0,Cash,In-Store
+MTR-3218,2026-11-22,14:50,Honda,Dream 125,Motorcycle,Underbone,Black,New,1,2450.0,0,2450.0,Card,In-Store
+MTR-3219,2026-11-22,16:29,Honda,Dream 125,Motorcycle,Underbone,Black,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3220,2026-11-22,15:33,Honda,Click 125i,Motorcycle,Scooter,White,New,1,2200.0,2,2156.0,Cash,In-Store
+MTR-3221,2026-11-22,15:56,Honda,Click 125i,Motorcycle,Scooter,Blue,New,1,2200.0,5,2090.0,Card,In-Store
+MTR-3222,2026-11-23,12:54,Honda,Dream 125,Motorcycle,Underbone,Red,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3223,2026-11-23,08:02,Honda,Scoopy,Motorcycle,Scooter,Black,New,1,2300.0,2,2254.0,Cash,In-Store
+MTR-3224,2026-11-23,10:05,Honda,Click 160,Motorcycle,Scooter,Blue,New,1,2750.0,0,2750.0,Installment,In-Store
+MTR-3225,2026-11-23,12:53,Honda,Scoopy,Motorcycle,Scooter,White,New,1,2300.0,0,2300.0,Installment,In-Store
+MTR-3226,2026-11-23,17:04,Kawasaki,KLX 150,Motorcycle,Off-Road,Black,New,1,2950.0,0,2950.0,Cash,In-Store
+MTR-3227,2026-11-23,15:32,Universal,Open-Face Helmet,Accessory,Safety Gear,Black,New,1,35.0,0,35.0,Mobile Pay,In-Store
+MTR-3228,2026-11-23,12:00,Yamaha,NMAX 155,Motorcycle,Scooter,White,New,1,3400.0,0,3400.0,Card,Online
+MTR-3229,2026-11-23,18:06,Michelin,City Extra Tire,Part,Tires,N/A,New,1,45.0,0,45.0,Cash,Dealer
+MTR-3230,2026-11-23,09:26,Honda,Scoopy,Motorcycle,Scooter,Red,Used,1,1656.0,2,1622.88,Installment,In-Store
+MTR-3231,2026-11-23,18:17,Honda,Scoopy,Motorcycle,Scooter,Red,New,1,2300.0,2,2254.0,Installment,In-Store
+MTR-3232,2026-11-23,08:51,Brembo,Brake Pad Set,Part,Brakes,N/A,New,2,28.0,0,56.0,Mobile Pay,In-Store
+MTR-3233,2026-11-23,10:31,Honda,ADV 160,Motorcycle,Adventure Scooter,Blue,New,1,4200.0,0,4200.0,Installment,In-Store
+MTR-3234,2026-11-23,15:30,Universal,Open-Face Helmet,Accessory,Safety Gear,Black,New,1,35.0,0,35.0,Mobile Pay,In-Store
+MTR-3235,2026-11-23,13:56,Honda,Dream 125,Motorcycle,Underbone,Matte Gray,New,1,2450.0,0,2450.0,Installment,In-Store
+MTR-3236,2026-11-24,08:53,Honda,Wave 125i,Motorcycle,Underbone,Red,New,1,1750.0,2,1715.0,Cash,In-Store
+MTR-3237,2026-11-24,16:05,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,3,12.0,0,36.0,Cash,In-Store
+MTR-3238,2026-11-24,13:16,Honda,Scoopy,Motorcycle,Scooter,Matte Gray,Used,1,1656.0,2,1622.88,Cash,In-Store
+MTR-3239,2026-11-24,14:26,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,2,12.0,5,22.8,Mobile Pay,Online
+MTR-3240,2026-11-24,15:32,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,1,65.0,10,58.5,Card,In-Store
+MTR-3241,2026-11-24,11:26,Universal,Full-Face Helmet,Accessory,Safety Gear,Red,New,1,65.0,0,65.0,Mobile Pay,Dealer
+MTR-3242,2026-11-24,17:43,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,65.0,0,65.0,Cash,In-Store
+MTR-3243,2026-11-25,08:09,Honda,Click 125i,Motorcycle,Scooter,Blue,New,1,2200.0,0,2200.0,Card,Dealer
+MTR-3244,2026-11-25,18:47,Yamaha,Aerox 155,Motorcycle,Scooter,Black,New,1,2850.0,0,2850.0,Mobile Pay,In-Store
+MTR-3245,2026-11-25,08:13,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,2,65.0,5,123.5,Mobile Pay,In-Store
+MTR-3246,2026-11-25,12:38,Honda,Wave Alpha 110,Motorcycle,Underbone,White,New,1,1250.0,2,1225.0,Mobile Pay,In-Store
+MTR-3247,2026-11-25,14:33,Suzuki,Smash 115,Motorcycle,Underbone,Silver,Used,1,972.0,5,923.4,Cash,In-Store
+MTR-3248,2026-11-25,09:05,Honda,Click 160,Motorcycle,Scooter,Red,New,1,2750.0,0,2750.0,Mobile Pay,In-Store
+MTR-3249,2026-11-25,08:37,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,1,35.0,0,35.0,Card,In-Store
+MTR-3250,2026-11-26,12:17,Honda,Scoopy,Motorcycle,Scooter,Red,Used,1,1656.0,2,1622.88,Mobile Pay,In-Store
+MTR-3251,2026-11-26,14:36,Honda,Click 125i,Motorcycle,Scooter,Black,New,1,2200.0,2,2156.0,Installment,In-Store
+MTR-3252,2026-11-26,10:06,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,1,12.0,5,11.4,Mobile Pay,In-Store
+MTR-3253,2026-11-26,13:02,Michelin,City Extra Tire,Part,Tires,N/A,New,3,45.0,0,135.0,Mobile Pay,Dealer
+MTR-3254,2026-11-26,09:58,Universal,Open-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,35.0,0,35.0,Mobile Pay,In-Store
+MTR-3255,2026-11-26,08:39,Yamaha,NMAX 155,Motorcycle,Scooter,Blue,New,1,3400.0,0,3400.0,Cash,In-Store
+MTR-3256,2026-11-26,09:31,Honda,Wave Alpha 110,Motorcycle,Underbone,Black,New,1,1250.0,0,1250.0,Mobile Pay,In-Store
+MTR-3257,2026-11-26,10:25,Honda,Wave 125i,Motorcycle,Underbone,Red,New,1,1750.0,0,1750.0,Installment,In-Store
+MTR-3258,2026-11-26,08:01,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,2,35.0,0,70.0,Cash,In-Store
+MTR-3259,2026-11-26,10:19,Suzuki,Smash 115,Motorcycle,Underbone,Blue,New,1,1350.0,0,1350.0,Installment,In-Store
+MTR-3260,2026-11-26,18:07,Universal,Full-Face Helmet,Accessory,Safety Gear,White,New,1,65.0,5,61.75,Card,Online
+MTR-3261,2026-11-26,14:05,Honda,Wave Alpha 110,Motorcycle,Underbone,Blue,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3262,2026-11-26,15:27,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,65.0,0,65.0,Cash,Online
+MTR-3263,2026-11-26,17:03,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,2,65.0,0,130.0,Cash,In-Store
+MTR-3264,2026-11-26,16:39,Honda,Click 160,Motorcycle,Scooter,Black,New,1,2750.0,2,2695.0,Mobile Pay,In-Store
+MTR-3265,2026-11-27,15:54,Honda,Click 160,Motorcycle,Scooter,Black,Used,1,1980.0,0,1980.0,Mobile Pay,Online
+MTR-3266,2026-11-27,16:42,Honda,Click 160,Motorcycle,Scooter,Matte Gray,New,1,2750.0,2,2695.0,Installment,In-Store
+MTR-3267,2026-11-27,16:35,Suzuki,Smash 115,Motorcycle,Underbone,Black,New,1,1350.0,0,1350.0,Card,Dealer
+MTR-3268,2026-11-27,08:59,Honda,Click 125i,Motorcycle,Scooter,White,New,1,2200.0,0,2200.0,Mobile Pay,In-Store
+MTR-3269,2026-11-27,09:24,Honda,PCX 160,Motorcycle,Scooter,Blue,Used,1,2628.0,0,2628.0,Installment,Online
+MTR-3270,2026-11-27,08:33,Honda,Wave 125i,Motorcycle,Underbone,White,New,1,1750.0,0,1750.0,Card,In-Store
+MTR-3271,2026-11-28,11:00,Suzuki,Smash 115,Motorcycle,Underbone,Silver,New,1,1350.0,2,1323.0,Card,In-Store
+MTR-3272,2026-11-28,17:09,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,1,32.0,0,32.0,Cash,Online
+MTR-3273,2026-11-28,09:37,Universal,Open-Face Helmet,Accessory,Safety Gear,Red,New,4,35.0,5,133.0,Mobile Pay,In-Store
+MTR-3274,2026-11-28,10:37,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,2,12.0,5,22.8,Mobile Pay,In-Store
+MTR-3275,2026-11-28,12:25,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,2,32.0,0,64.0,Card,In-Store
+MTR-3276,2026-11-28,13:23,Honda,Wave 125i,Motorcycle,Underbone,Matte Gray,New,1,1750.0,0,1750.0,Installment,Online
+MTR-3277,2026-11-28,15:27,Yamaha,PG-1,Motorcycle,Underbone,Silver,New,1,1950.0,0,1950.0,Mobile Pay,In-Store
+MTR-3278,2026-11-28,13:00,Honda,ADV 160,Motorcycle,Adventure Scooter,Matte Gray,New,1,4200.0,0,4200.0,Installment,In-Store
+MTR-3279,2026-11-28,11:36,Universal,Full-Face Helmet,Accessory,Safety Gear,White,New,4,65.0,0,260.0,Cash,Dealer
+MTR-3280,2026-11-28,11:42,Honda,Dream 125,Motorcycle,Underbone,Blue,Used,1,1764.0,0,1764.0,Mobile Pay,In-Store
+MTR-3281,2026-11-29,14:18,Brembo,Brake Pad Set,Part,Brakes,N/A,New,2,28.0,0,56.0,Cash,In-Store
+MTR-3282,2026-11-29,08:54,Yamaha,Aerox 155,Motorcycle,Scooter,White,New,1,2850.0,2,2793.0,Mobile Pay,In-Store
+MTR-3283,2026-11-29,12:09,Michelin,City Extra Tire,Part,Tires,N/A,New,2,45.0,0,90.0,Card,In-Store
+MTR-3284,2026-11-29,09:30,Yamaha,NMAX 155,Motorcycle,Scooter,Blue,New,1,3400.0,2,3332.0,Installment,Online
+MTR-3285,2026-11-29,12:13,Honda,Wave Alpha 110,Motorcycle,Underbone,Red,New,1,1250.0,0,1250.0,Installment,In-Store
+MTR-3286,2026-11-29,10:36,Yamaha,PG-1,Motorcycle,Underbone,Blue,New,1,1950.0,2,1911.0,Mobile Pay,In-Store
+MTR-3287,2026-11-29,10:04,Honda,Wave 125i,Motorcycle,Underbone,White,New,1,1750.0,0,1750.0,Cash,Online
+MTR-3288,2026-11-29,12:35,Honda,Wave Alpha 110,Motorcycle,Underbone,Silver,Used,1,900.0,0,900.0,Installment,Dealer
+MTR-3289,2026-11-29,18:24,Honda,Dream 125,Motorcycle,Underbone,Silver,New,1,2450.0,2,2401.0,Card,In-Store
+MTR-3290,2026-11-29,09:04,Motul,Engine Oil 4T 10W-40 (1L),Part,Maintenance,N/A,New,3,12.0,10,32.4,Cash,In-Store
+MTR-3291,2026-11-29,12:04,Honda,Dream 125,Motorcycle,Underbone,Black,New,1,2450.0,0,2450.0,Card,In-Store
+MTR-3292,2026-11-29,12:25,GS,12V Maintenance-Free Battery,Part,Electrical,N/A,New,2,32.0,0,64.0,Cash,In-Store
+MTR-3293,2026-11-30,17:34,Honda,Click 125i,Motorcycle,Scooter,Silver,New,1,2200.0,0,2200.0,Card,In-Store
+MTR-3294,2026-11-30,18:22,Honda,Click 125i,Motorcycle,Scooter,White,New,1,2200.0,0,2200.0,Cash,In-Store
+MTR-3295,2026-11-30,15:00,Honda,Click 160,Motorcycle,Scooter,Blue,New,1,2750.0,0,2750.0,Installment,In-Store
+MTR-3296,2026-11-30,17:57,Honda,Wave 125i,Motorcycle,Underbone,Silver,New,1,1750.0,0,1750.0,Installment,In-Store
+MTR-3297,2026-11-30,17:19,Universal,Open-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,35.0,0,35.0,Mobile Pay,In-Store
+MTR-3298,2026-11-30,14:32,Universal,Full-Face Helmet,Accessory,Safety Gear,Matte Gray,New,1,65.0,0,65.0,Mobile Pay,In-Store
+MTR-3299,2026-11-30,15:55,Suzuki,Nex Crossover,Motorcycle,Scooter,Black,Used,1,1368.0,5,1299.6,Installment,Online
+MTR-3300,2026-11-30,13:28,Honda,Click 125i,Motorcycle,Scooter,Blue,Used,1,1584.0,0,1584.0,Installment,In-Store

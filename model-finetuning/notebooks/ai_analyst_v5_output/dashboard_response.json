@@ -1,0 +1,4082 @@
+{
+  "version": "v5-industry-adaptive",
+  "dataset_profile": {
+    "rows": 180,
+    "columns": 7,
+    "duplicate_rows": 0,
+    "fields": [
+      {
+        "name": "employee_id",
+        "type": "identifier",
+        "missing": 0,
+        "unique": 180
+      },
+      {
+        "name": "hire_date",
+        "type": "temporal",
+        "missing": 0,
+        "unique": 180,
+        "date_range": [
+          "2024-01-01",
+          "2024-06-28"
+        ]
+      },
+      {
+        "name": "department",
+        "type": "qualitative",
+        "missing": 0,
+        "unique": 3,
+        "top_groups": [
+          "HR",
+          "Finance",
+          "Technology"
+        ]
+      },
+      {
+        "name": "position_level",
+        "type": "qualitative",
+        "missing": 0,
+        "unique": 3,
+        "top_groups": [
+          "Lead",
+          "Junior",
+          "Senior"
+        ]
+      },
+      {
+        "name": "annual_salary",
+        "type": "quantitative",
+        "missing": 0,
+        "unique": 180,
+        "min": 20257.040937,
+        "max": 79489.937572,
+        "mean": 47595.521297
+      },
+      {
+        "name": "performance_score",
+        "type": "quantitative",
+        "missing": 0,
+        "unique": 180,
+        "min": 1.023597,
+        "max": 4.978134,
+        "mean": 3.043761
+      },
+      {
+        "name": "years_experience",
+        "type": "quantitative",
+        "missing": 0,
+        "unique": 19,
+        "min": 1,
+        "max": 19,
+        "mean": 10.427778
+      }
+    ],
+    "possible_domains": [
+      "human resources"
+    ]
+  },
+  "kpis": {
+    "row_count": 180,
+    "date_range": [
+      "2024-01-01",
+      "2024-06-28"
+    ],
+    "total_for_additive_measures": {},
+    "average_for_nonadditive_measures": {
+      "performance_score": 3.043761,
+      "annual_salary": 47595.521297,
+      "years_experience": 10.427778
+    },
+    "notes": [
+      "Rows are records, not necessarily unique transactions or customers.",
+      "Summing a measure assumes rows are additive; verify source grain and definitions.",
+      "Grouped rates/percentages are simple means, not weighted rates unless numerator and denominator are available.",
+      "No causal, statistical-significance, seasonal or year-over-year claim without appropriate evidence."
+    ]
+  },
+  "model_sources": {
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapter": "sienglyheng/qwen25-nl2vis-v2"
+  },
+  "candidate_questions": [
+    "Show performance_score by department",
+    "Compare annual_salary across position_level",
+    "Show years_experience by employee_id",
+    "Compare performance_score within departments",
+    "Show average annual_salary per position_level",
+    "Show percentage of employees in each department"
+  ],
+  "selection_rule": "data-aware question proposals + schema/semantic validation + complementary business chart ranking",
+  "charts": [
+    {
+      "id": "chart_1",
+      "question": "Show mean of performance_score over time by hire_date",
+      "candidate_source": "profile",
+      "plan": {
+        "intent": "trend",
+        "chart_type": "line",
+        "x_column": "hire_date",
+        "y_column": "performance_score",
+        "color_column": null,
+        "aggregation": "mean",
+        "group_by": [
+          "hire_date"
+        ],
+        "time_granularity": "week",
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "raw_v2_plan": {
+        "intent": "trend",
+        "chart_type": "line",
+        "x_column": "hire_date",
+        "y_column": "performance_score",
+        "color_column": null,
+        "aggregation": "mean",
+        "group_by": [
+          "hire_date"
+        ],
+        "time_granularity": "month",
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "plan_corrections": [
+        "time_granularity: month -> week"
+      ],
+      "aggregated_data": [
+        {
+          "hire_date": "2024-01-01",
+          "value": 3.873723
+        },
+        {
+          "hire_date": "2024-01-08",
+          "value": 3.423412
+        },
+        {
+          "hire_date": "2024-01-15",
+          "value": 2.70752
+        },
+        {
+          "hire_date": "2024-01-22",
+          "value": 1.998542
+        },
+        {
+          "hire_date": "2024-01-29",
+          "value": 2.917672
+        },
+        {
+          "hire_date": "2024-02-05",
+          "value": 3.254442
+        },
+        {
+          "hire_date": "2024-02-12",
+          "value": 2.819177
+        },
+        {
+          "hire_date": "2024-02-19",
+          "value": 2.062274
+        },
+        {
+          "hire_date": "2024-02-26",
+          "value": 3.054488
+        },
+        {
+          "hire_date": "2024-03-04",
+          "value": 3.078417
+        },
+        {
+          "hire_date": "2024-03-11",
+          "value": 3.467443
+        },
+        {
+          "hire_date": "2024-03-18",
+          "value": 3.204124
+        },
+        {
+          "hire_date": "2024-03-25",
+          "value": 3.576188
+        },
+        {
+          "hire_date": "2024-04-01",
+          "value": 2.599289
+        },
+        {
+          "hire_date": "2024-04-08",
+          "value": 3.027465
+        },
+        {
+          "hire_date": "2024-04-15",
+          "value": 3.028359
+        },
+        {
+          "hire_date": "2024-04-22",
+          "value": 2.833095
+        },
+        {
+          "hire_date": "2024-04-29",
+          "value": 3.032522
+        },
+        {
+          "hire_date": "2024-05-06",
+          "value": 3.191516
+        },
+        {
+          "hire_date": "2024-05-13",
+          "value": 3.340843
+        },
+        {
+          "hire_date": "2024-05-20",
+          "value": 2.68421
+        },
+        {
+          "hire_date": "2024-05-27",
+          "value": 3.255434
+        },
+        {
+          "hire_date": "2024-06-03",
+          "value": 2.660405
+        },
+        {
+          "hire_date": "2024-06-10",
+          "value": 3.495416
+        },
+        {
+          "hire_date": "2024-06-17",
+          "value": 3.20018
+        },
+        {
+          "hire_date": "2024-06-24",
+          "value": 3.474767
+        }
+      ],
+      "figure": {
+        "data": [
+          {
+            "hovertemplate": "hire_date=%{x}<br>value=%{y}<extra></extra>",
+            "legendgroup": "",
+            "line": {
+              "color": "#636efa",
+              "dash": "solid"
+            },
+            "marker": {
+              "symbol": "circle"
+            },
+            "mode": "lines+markers",
+            "name": "",
+            "orientation": "v",
+            "showlegend": false,
+            "x": [
+              "2024-01-01T00:00:00",
+              "2024-01-08T00:00:00",
+              "2024-01-15T00:00:00",
+              "2024-01-22T00:00:00",
+              "2024-01-29T00:00:00",
+              "2024-02-05T00:00:00",
+              "2024-02-12T00:00:00",
+              "2024-02-19T00:00:00",
+              "2024-02-26T00:00:00",
+              "2024-03-04T00:00:00",
+              "2024-03-11T00:00:00",
+              "2024-03-18T00:00:00",
+              "2024-03-25T00:00:00",
+              "2024-04-01T00:00:00",
+              "2024-04-08T00:00:00",
+              "2024-04-15T00:00:00",
+              "2024-04-22T00:00:00",
+              "2024-04-29T00:00:00",
+              "2024-05-06T00:00:00",
+              "2024-05-13T00:00:00",
+              "2024-05-20T00:00:00",
+              "2024-05-27T00:00:00",
+              "2024-06-03T00:00:00",
+              "2024-06-10T00:00:00",
+              "2024-06-17T00:00:00",
+              "2024-06-24T00:00:00"
+            ],
+            "xaxis": "x",
+            "y": [
+              3.873723,
+              3.423412,
+              2.70752,
+              1.998542,
+              2.917672,
+              3.254442,
+              2.819177,
+              2.062274,
+              3.054488,
+              3.078417,
+              3.467443,
+              3.204124,
+              3.576188,
+              2.599289,
+              3.027465,
+              3.028359,
+              2.833095,
+              3.032522,
+              3.191516,
+              3.340843,
+              2.68421,
+              3.255434,
+              2.660405,
+              3.495416,
+              3.20018,
+              3.474767
+            ],
+            "yaxis": "y",
+            "type": "scatter"
+          }
+        ],
+        "layout": {
+          "template": {
+            "data": {
+              "barpolar": [
+                {
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "barpolar"
+                }
+              ],
+              "bar": [
+                {
+                  "error_x": {
+                    "color": "#2a3f5f"
+                  },
+                  "error_y": {
+                    "color": "#2a3f5f"
+                  },
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "bar"
+                }
+              ],
+              "carpet": [
+                {
+                  "aaxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "baxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "type": "carpet"
+                }
+              ],
+              "choropleth": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "choropleth"
+                }
+              ],
+              "contourcarpet": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "contourcarpet"
+                }
+              ],
+              "contour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "contour"
+                }
+              ],
+              "heatmapgl": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmapgl"
+                }
+              ],
+              "heatmap": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmap"
+                }
+              ],
+              "histogram2dcontour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2dcontour"
+                }
+              ],
+              "histogram2d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2d"
+                }
+              ],
+              "histogram": [
+                {
+                  "marker": {
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "histogram"
+                }
+              ],
+              "mesh3d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "mesh3d"
+                }
+              ],
+              "parcoords": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "parcoords"
+                }
+              ],
+              "pie": [
+                {
+                  "automargin": true,
+                  "type": "pie"
+                }
+              ],
+              "scatter3d": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatter3d"
+                }
+              ],
+              "scattercarpet": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattercarpet"
+                }
+              ],
+              "scattergeo": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergeo"
+                }
+              ],
+              "scattergl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergl"
+                }
+              ],
+              "scattermapbox": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattermapbox"
+                }
+              ],
+              "scatterpolargl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolargl"
+                }
+              ],
+              "scatterpolar": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolar"
+                }
+              ],
+              "scatter": [
+                {
+                  "fillpattern": {
+                    "fillmode": "overlay",
+                    "size": 10,
+                    "solidity": 0.2
+                  },
+                  "type": "scatter"
+                }
+              ],
+              "scatterternary": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterternary"
+                }
+              ],
+              "surface": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "surface"
+                }
+              ],
+              "table": [
+                {
+                  "cells": {
+                    "fill": {
+                      "color": "#EBF0F8"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "header": {
+                    "fill": {
+                      "color": "#C8D4E3"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "type": "table"
+                }
+              ]
+            },
+            "layout": {
+              "annotationdefaults": {
+                "arrowcolor": "#2a3f5f",
+                "arrowhead": 0,
+                "arrowwidth": 1
+              },
+              "autotypenumbers": "strict",
+              "coloraxis": {
+                "colorbar": {
+                  "outlinewidth": 0,
+                  "ticks": ""
+                }
+              },
+              "colorscale": {
+                "diverging": [
+                  [
+                    0,
+                    "#8e0152"
+                  ],
+                  [
+                    0.1,
+                    "#c51b7d"
+                  ],
+                  [
+                    0.2,
+                    "#de77ae"
+                  ],
+                  [
+                    0.3,
+                    "#f1b6da"
+                  ],
+                  [
+                    0.4,
+                    "#fde0ef"
+                  ],
+                  [
+                    0.5,
+                    "#f7f7f7"
+                  ],
+                  [
+                    0.6,
+                    "#e6f5d0"
+                  ],
+                  [
+                    0.7,
+                    "#b8e186"
+                  ],
+                  [
+                    0.8,
+                    "#7fbc41"
+                  ],
+                  [
+                    0.9,
+                    "#4d9221"
+                  ],
+                  [
+                    1,
+                    "#276419"
+                  ]
+                ],
+                "sequential": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ],
+                "sequentialminus": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ]
+              },
+              "colorway": [
+                "#636efa",
+                "#EF553B",
+                "#00cc96",
+                "#ab63fa",
+                "#FFA15A",
+                "#19d3f3",
+                "#FF6692",
+                "#B6E880",
+                "#FF97FF",
+                "#FECB52"
+              ],
+              "font": {
+                "color": "#2a3f5f"
+              },
+              "geo": {
+                "bgcolor": "white",
+                "lakecolor": "white",
+                "landcolor": "white",
+                "showlakes": true,
+                "showland": true,
+                "subunitcolor": "#C8D4E3"
+              },
+              "hoverlabel": {
+                "align": "left"
+              },
+              "hovermode": "closest",
+              "mapbox": {
+                "style": "light"
+              },
+              "paper_bgcolor": "white",
+              "plot_bgcolor": "white",
+              "polar": {
+                "angularaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "radialaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                }
+              },
+              "scene": {
+                "xaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "yaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "zaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                }
+              },
+              "shapedefaults": {
+                "line": {
+                  "color": "#2a3f5f"
+                }
+              },
+              "ternary": {
+                "aaxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "baxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "caxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                }
+              },
+              "title": {
+                "x": 0.05
+              },
+              "xaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              },
+              "yaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              }
+            }
+          },
+          "xaxis": {
+            "anchor": "y",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "hire_date"
+            }
+          },
+          "yaxis": {
+            "anchor": "x",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "Mean of performance_score"
+            }
+          },
+          "legend": {
+            "tracegroupgap": 0
+          },
+          "title": {
+            "text": "Mean of performance_score by week"
+          },
+          "margin": {
+            "l": 55,
+            "r": 25,
+            "t": 70,
+            "b": 55
+          },
+          "height": 410
+        }
+      },
+      "verified_facts": [
+        {
+          "id": "F1",
+          "text": "Peak week: 2024-01-01 with 3.87 performance_score.",
+          "kind": "fact"
+        },
+        {
+          "id": "F2",
+          "text": "Lowest week: 2024-01-22 with 2.00 performance_score.",
+          "kind": "fact"
+        },
+        {
+          "id": "F3",
+          "text": "26 observed time periods; average per observed period 3.05.",
+          "kind": "fact"
+        },
+        {
+          "id": "F4",
+          "text": "This is an observed-period comparison, not year-over-year growth or proof of a trend.",
+          "kind": "limitation"
+        }
+      ],
+      "next_investigation": {
+        "suggested_next_investigation": "Analyze hiring trends and their impact on performance scores.",
+        "source": "Original Qwen (hypothesis)"
+      }
+    },
+    {
+      "id": "chart_2",
+      "question": "Show performance_score by department",
+      "candidate_source": "base",
+      "plan": {
+        "intent": "comparison",
+        "chart_type": "bar",
+        "x_column": "department",
+        "y_column": "performance_score",
+        "color_column": null,
+        "aggregation": "mean",
+        "group_by": [
+          "department"
+        ],
+        "time_granularity": null,
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "raw_v2_plan": {
+        "intent": "group_comparison/ranking",
+        "chart_type": "bar",
+        "x_column": "department",
+        "y_column": "performance_score",
+        "color_column": null,
+        "aggregation": "sum",
+        "group_by": [
+          "department"
+        ],
+        "time_granularity": null,
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "plan_corrections": [
+        "aggregation: sum -> mean"
+      ],
+      "aggregated_data": [
+        {
+          "department": "Technology",
+          "value": 3.092462
+        },
+        {
+          "department": "Finance",
+          "value": 3.082994
+        },
+        {
+          "department": "HR",
+          "value": 2.96996
+        }
+      ],
+      "figure": {
+        "data": [
+          {
+            "alignmentgroup": "True",
+            "hovertemplate": "value=%{x}<br>department=%{y}<extra></extra>",
+            "legendgroup": "",
+            "marker": {
+              "color": "#636efa",
+              "pattern": {
+                "shape": ""
+              }
+            },
+            "name": "",
+            "offsetgroup": "",
+            "orientation": "h",
+            "showlegend": false,
+            "textposition": "auto",
+            "x": [
+              2.96996,
+              3.082994,
+              3.092462
+            ],
+            "xaxis": "x",
+            "y": [
+              "HR",
+              "Finance",
+              "Technology"
+            ],
+            "yaxis": "y",
+            "type": "bar"
+          }
+        ],
+        "layout": {
+          "template": {
+            "data": {
+              "barpolar": [
+                {
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "barpolar"
+                }
+              ],
+              "bar": [
+                {
+                  "error_x": {
+                    "color": "#2a3f5f"
+                  },
+                  "error_y": {
+                    "color": "#2a3f5f"
+                  },
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "bar"
+                }
+              ],
+              "carpet": [
+                {
+                  "aaxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "baxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "type": "carpet"
+                }
+              ],
+              "choropleth": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "choropleth"
+                }
+              ],
+              "contourcarpet": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "contourcarpet"
+                }
+              ],
+              "contour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "contour"
+                }
+              ],
+              "heatmapgl": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmapgl"
+                }
+              ],
+              "heatmap": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmap"
+                }
+              ],
+              "histogram2dcontour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2dcontour"
+                }
+              ],
+              "histogram2d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2d"
+                }
+              ],
+              "histogram": [
+                {
+                  "marker": {
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "histogram"
+                }
+              ],
+              "mesh3d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "mesh3d"
+                }
+              ],
+              "parcoords": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "parcoords"
+                }
+              ],
+              "pie": [
+                {
+                  "automargin": true,
+                  "type": "pie"
+                }
+              ],
+              "scatter3d": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatter3d"
+                }
+              ],
+              "scattercarpet": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattercarpet"
+                }
+              ],
+              "scattergeo": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergeo"
+                }
+              ],
+              "scattergl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergl"
+                }
+              ],
+              "scattermapbox": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattermapbox"
+                }
+              ],
+              "scatterpolargl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolargl"
+                }
+              ],
+              "scatterpolar": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolar"
+                }
+              ],
+              "scatter": [
+                {
+                  "fillpattern": {
+                    "fillmode": "overlay",
+                    "size": 10,
+                    "solidity": 0.2
+                  },
+                  "type": "scatter"
+                }
+              ],
+              "scatterternary": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterternary"
+                }
+              ],
+              "surface": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "surface"
+                }
+              ],
+              "table": [
+                {
+                  "cells": {
+                    "fill": {
+                      "color": "#EBF0F8"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "header": {
+                    "fill": {
+                      "color": "#C8D4E3"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "type": "table"
+                }
+              ]
+            },
+            "layout": {
+              "annotationdefaults": {
+                "arrowcolor": "#2a3f5f",
+                "arrowhead": 0,
+                "arrowwidth": 1
+              },
+              "autotypenumbers": "strict",
+              "coloraxis": {
+                "colorbar": {
+                  "outlinewidth": 0,
+                  "ticks": ""
+                }
+              },
+              "colorscale": {
+                "diverging": [
+                  [
+                    0,
+                    "#8e0152"
+                  ],
+                  [
+                    0.1,
+                    "#c51b7d"
+                  ],
+                  [
+                    0.2,
+                    "#de77ae"
+                  ],
+                  [
+                    0.3,
+                    "#f1b6da"
+                  ],
+                  [
+                    0.4,
+                    "#fde0ef"
+                  ],
+                  [
+                    0.5,
+                    "#f7f7f7"
+                  ],
+                  [
+                    0.6,
+                    "#e6f5d0"
+                  ],
+                  [
+                    0.7,
+                    "#b8e186"
+                  ],
+                  [
+                    0.8,
+                    "#7fbc41"
+                  ],
+                  [
+                    0.9,
+                    "#4d9221"
+                  ],
+                  [
+                    1,
+                    "#276419"
+                  ]
+                ],
+                "sequential": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ],
+                "sequentialminus": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ]
+              },
+              "colorway": [
+                "#636efa",
+                "#EF553B",
+                "#00cc96",
+                "#ab63fa",
+                "#FFA15A",
+                "#19d3f3",
+                "#FF6692",
+                "#B6E880",
+                "#FF97FF",
+                "#FECB52"
+              ],
+              "font": {
+                "color": "#2a3f5f"
+              },
+              "geo": {
+                "bgcolor": "white",
+                "lakecolor": "white",
+                "landcolor": "white",
+                "showlakes": true,
+                "showland": true,
+                "subunitcolor": "#C8D4E3"
+              },
+              "hoverlabel": {
+                "align": "left"
+              },
+              "hovermode": "closest",
+              "mapbox": {
+                "style": "light"
+              },
+              "paper_bgcolor": "white",
+              "plot_bgcolor": "white",
+              "polar": {
+                "angularaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "radialaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                }
+              },
+              "scene": {
+                "xaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "yaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "zaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                }
+              },
+              "shapedefaults": {
+                "line": {
+                  "color": "#2a3f5f"
+                }
+              },
+              "ternary": {
+                "aaxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "baxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "caxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                }
+              },
+              "title": {
+                "x": 0.05
+              },
+              "xaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              },
+              "yaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              }
+            }
+          },
+          "xaxis": {
+            "anchor": "y",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "Mean of performance_score"
+            }
+          },
+          "yaxis": {
+            "anchor": "x",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "department"
+            }
+          },
+          "legend": {
+            "tracegroupgap": 0
+          },
+          "title": {
+            "text": "Mean of performance_score by department"
+          },
+          "barmode": "relative",
+          "margin": {
+            "l": 55,
+            "r": 25,
+            "t": 70,
+            "b": 55
+          },
+          "height": 410
+        }
+      },
+      "verified_facts": [
+        {
+          "id": "F1",
+          "text": "Leading department: Technology, 3.09 (mean of performance_score).",
+          "kind": "fact"
+        },
+        {
+          "id": "F2",
+          "text": "Second department: Finance, 3.08.",
+          "kind": "fact"
+        }
+      ],
+      "next_investigation": {
+        "suggested_next_investigation": "Check what explains the leading department group (Technology) and whether its performance is consistent over time or across segments.",
+        "source": "Python evidence-linked fallback"
+      }
+    },
+    {
+      "id": "chart_3",
+      "question": "Compare annual_salary across position_level",
+      "candidate_source": "base",
+      "plan": {
+        "intent": "comparison",
+        "chart_type": "bar",
+        "x_column": "position_level",
+        "y_column": "annual_salary",
+        "color_column": null,
+        "aggregation": "mean",
+        "group_by": [
+          "position_level"
+        ],
+        "time_granularity": null,
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "raw_v2_plan": {
+        "intent": "trend",
+        "chart_type": "line",
+        "x_column": "hire_date",
+        "y_column": "annual_salary",
+        "color_column": null,
+        "aggregation": "sum",
+        "group_by": [
+          "hire_date",
+          "position_level"
+        ],
+        "time_granularity": "year",
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "plan_corrections": [
+        "chart_type: line -> bar",
+        "x_column: hire_date -> position_level",
+        "aggregation: sum -> mean",
+        "time_granularity: year -> None"
+      ],
+      "aggregated_data": [
+        {
+          "position_level": "Lead",
+          "value": 49523.773686
+        },
+        {
+          "position_level": "Junior",
+          "value": 47511.256387
+        },
+        {
+          "position_level": "Senior",
+          "value": 45447.072914
+        }
+      ],
+      "figure": {
+        "data": [
+          {
+            "alignmentgroup": "True",
+            "hovertemplate": "value=%{x}<br>position_level=%{y}<extra></extra>",
+            "legendgroup": "",
+            "marker": {
+              "color": "#636efa",
+              "pattern": {
+                "shape": ""
+              }
+            },
+            "name": "",
+            "offsetgroup": "",
+            "orientation": "h",
+            "showlegend": false,
+            "textposition": "auto",
+            "x": [
+              45447.072914,
+              47511.256387,
+              49523.773686
+            ],
+            "xaxis": "x",
+            "y": [
+              "Senior",
+              "Junior",
+              "Lead"
+            ],
+            "yaxis": "y",
+            "type": "bar"
+          }
+        ],
+        "layout": {
+          "template": {
+            "data": {
+              "barpolar": [
+                {
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "barpolar"
+                }
+              ],
+              "bar": [
+                {
+                  "error_x": {
+                    "color": "#2a3f5f"
+                  },
+                  "error_y": {
+                    "color": "#2a3f5f"
+                  },
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "bar"
+                }
+              ],
+              "carpet": [
+                {
+                  "aaxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "baxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "type": "carpet"
+                }
+              ],
+              "choropleth": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "choropleth"
+                }
+              ],
+              "contourcarpet": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "contourcarpet"
+                }
+              ],
+              "contour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "contour"
+                }
+              ],
+              "heatmapgl": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmapgl"
+                }
+              ],
+              "heatmap": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmap"
+                }
+              ],
+              "histogram2dcontour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2dcontour"
+                }
+              ],
+              "histogram2d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2d"
+                }
+              ],
+              "histogram": [
+                {
+                  "marker": {
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "histogram"
+                }
+              ],
+              "mesh3d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "mesh3d"
+                }
+              ],
+              "parcoords": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "parcoords"
+                }
+              ],
+              "pie": [
+                {
+                  "automargin": true,
+                  "type": "pie"
+                }
+              ],
+              "scatter3d": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatter3d"
+                }
+              ],
+              "scattercarpet": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattercarpet"
+                }
+              ],
+              "scattergeo": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergeo"
+                }
+              ],
+              "scattergl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergl"
+                }
+              ],
+              "scattermapbox": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattermapbox"
+                }
+              ],
+              "scatterpolargl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolargl"
+                }
+              ],
+              "scatterpolar": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolar"
+                }
+              ],
+              "scatter": [
+                {
+                  "fillpattern": {
+                    "fillmode": "overlay",
+                    "size": 10,
+                    "solidity": 0.2
+                  },
+                  "type": "scatter"
+                }
+              ],
+              "scatterternary": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterternary"
+                }
+              ],
+              "surface": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "surface"
+                }
+              ],
+              "table": [
+                {
+                  "cells": {
+                    "fill": {
+                      "color": "#EBF0F8"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "header": {
+                    "fill": {
+                      "color": "#C8D4E3"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "type": "table"
+                }
+              ]
+            },
+            "layout": {
+              "annotationdefaults": {
+                "arrowcolor": "#2a3f5f",
+                "arrowhead": 0,
+                "arrowwidth": 1
+              },
+              "autotypenumbers": "strict",
+              "coloraxis": {
+                "colorbar": {
+                  "outlinewidth": 0,
+                  "ticks": ""
+                }
+              },
+              "colorscale": {
+                "diverging": [
+                  [
+                    0,
+                    "#8e0152"
+                  ],
+                  [
+                    0.1,
+                    "#c51b7d"
+                  ],
+                  [
+                    0.2,
+                    "#de77ae"
+                  ],
+                  [
+                    0.3,
+                    "#f1b6da"
+                  ],
+                  [
+                    0.4,
+                    "#fde0ef"
+                  ],
+                  [
+                    0.5,
+                    "#f7f7f7"
+                  ],
+                  [
+                    0.6,
+                    "#e6f5d0"
+                  ],
+                  [
+                    0.7,
+                    "#b8e186"
+                  ],
+                  [
+                    0.8,
+                    "#7fbc41"
+                  ],
+                  [
+                    0.9,
+                    "#4d9221"
+                  ],
+                  [
+                    1,
+                    "#276419"
+                  ]
+                ],
+                "sequential": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ],
+                "sequentialminus": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ]
+              },
+              "colorway": [
+                "#636efa",
+                "#EF553B",
+                "#00cc96",
+                "#ab63fa",
+                "#FFA15A",
+                "#19d3f3",
+                "#FF6692",
+                "#B6E880",
+                "#FF97FF",
+                "#FECB52"
+              ],
+              "font": {
+                "color": "#2a3f5f"
+              },
+              "geo": {
+                "bgcolor": "white",
+                "lakecolor": "white",
+                "landcolor": "white",
+                "showlakes": true,
+                "showland": true,
+                "subunitcolor": "#C8D4E3"
+              },
+              "hoverlabel": {
+                "align": "left"
+              },
+              "hovermode": "closest",
+              "mapbox": {
+                "style": "light"
+              },
+              "paper_bgcolor": "white",
+              "plot_bgcolor": "white",
+              "polar": {
+                "angularaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "radialaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                }
+              },
+              "scene": {
+                "xaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "yaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "zaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                }
+              },
+              "shapedefaults": {
+                "line": {
+                  "color": "#2a3f5f"
+                }
+              },
+              "ternary": {
+                "aaxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "baxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "caxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                }
+              },
+              "title": {
+                "x": 0.05
+              },
+              "xaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              },
+              "yaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              }
+            }
+          },
+          "xaxis": {
+            "anchor": "y",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "Mean of annual_salary"
+            }
+          },
+          "yaxis": {
+            "anchor": "x",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "position_level"
+            }
+          },
+          "legend": {
+            "tracegroupgap": 0
+          },
+          "title": {
+            "text": "Mean of annual_salary by position_level"
+          },
+          "barmode": "relative",
+          "margin": {
+            "l": 55,
+            "r": 25,
+            "t": 70,
+            "b": 55
+          },
+          "height": 410
+        }
+      },
+      "verified_facts": [
+        {
+          "id": "F1",
+          "text": "Leading position_level: Lead, 49,523.77 (mean of annual_salary).",
+          "kind": "fact"
+        },
+        {
+          "id": "F2",
+          "text": "Second position_level: Junior, 47,511.26.",
+          "kind": "fact"
+        }
+      ],
+      "next_investigation": {
+        "suggested_next_investigation": "Check what explains the leading position_level group (Lead) and whether its performance is consistent over time or across segments.",
+        "source": "Python evidence-linked fallback"
+      }
+    },
+    {
+      "id": "chart_4",
+      "question": "Compare mean of performance_score by position_level",
+      "candidate_source": "profile",
+      "plan": {
+        "intent": "comparison",
+        "chart_type": "bar",
+        "x_column": "position_level",
+        "y_column": "performance_score",
+        "color_column": null,
+        "aggregation": "mean",
+        "group_by": [
+          "position_level"
+        ],
+        "time_granularity": null,
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "raw_v2_plan": {
+        "intent": "group_comparison/ranking",
+        "chart_type": "bar",
+        "x_column": "position_level",
+        "y_column": "performance_score",
+        "color_column": null,
+        "aggregation": "mean",
+        "group_by": [
+          "position_level"
+        ],
+        "time_granularity": null,
+        "derived_metric": null,
+        "needs_clarification": false
+      },
+      "plan_corrections": [],
+      "aggregated_data": [
+        {
+          "position_level": "Senior",
+          "value": 3.147221
+        },
+        {
+          "position_level": "Lead",
+          "value": 3.059515
+        },
+        {
+          "position_level": "Junior",
+          "value": 2.922058
+        }
+      ],
+      "figure": {
+        "data": [
+          {
+            "alignmentgroup": "True",
+            "hovertemplate": "value=%{x}<br>position_level=%{y}<extra></extra>",
+            "legendgroup": "",
+            "marker": {
+              "color": "#636efa",
+              "pattern": {
+                "shape": ""
+              }
+            },
+            "name": "",
+            "offsetgroup": "",
+            "orientation": "h",
+            "showlegend": false,
+            "textposition": "auto",
+            "x": [
+              2.922058,
+              3.059515,
+              3.147221
+            ],
+            "xaxis": "x",
+            "y": [
+              "Junior",
+              "Lead",
+              "Senior"
+            ],
+            "yaxis": "y",
+            "type": "bar"
+          }
+        ],
+        "layout": {
+          "template": {
+            "data": {
+              "barpolar": [
+                {
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "barpolar"
+                }
+              ],
+              "bar": [
+                {
+                  "error_x": {
+                    "color": "#2a3f5f"
+                  },
+                  "error_y": {
+                    "color": "#2a3f5f"
+                  },
+                  "marker": {
+                    "line": {
+                      "color": "white",
+                      "width": 0.5
+                    },
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "bar"
+                }
+              ],
+              "carpet": [
+                {
+                  "aaxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "baxis": {
+                    "endlinecolor": "#2a3f5f",
+                    "gridcolor": "#C8D4E3",
+                    "linecolor": "#C8D4E3",
+                    "minorgridcolor": "#C8D4E3",
+                    "startlinecolor": "#2a3f5f"
+                  },
+                  "type": "carpet"
+                }
+              ],
+              "choropleth": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "choropleth"
+                }
+              ],
+              "contourcarpet": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "contourcarpet"
+                }
+              ],
+              "contour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "contour"
+                }
+              ],
+              "heatmapgl": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmapgl"
+                }
+              ],
+              "heatmap": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "heatmap"
+                }
+              ],
+              "histogram2dcontour": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2dcontour"
+                }
+              ],
+              "histogram2d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "histogram2d"
+                }
+              ],
+              "histogram": [
+                {
+                  "marker": {
+                    "pattern": {
+                      "fillmode": "overlay",
+                      "size": 10,
+                      "solidity": 0.2
+                    }
+                  },
+                  "type": "histogram"
+                }
+              ],
+              "mesh3d": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "type": "mesh3d"
+                }
+              ],
+              "parcoords": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "parcoords"
+                }
+              ],
+              "pie": [
+                {
+                  "automargin": true,
+                  "type": "pie"
+                }
+              ],
+              "scatter3d": [
+                {
+                  "line": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatter3d"
+                }
+              ],
+              "scattercarpet": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattercarpet"
+                }
+              ],
+              "scattergeo": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergeo"
+                }
+              ],
+              "scattergl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattergl"
+                }
+              ],
+              "scattermapbox": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scattermapbox"
+                }
+              ],
+              "scatterpolargl": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolargl"
+                }
+              ],
+              "scatterpolar": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterpolar"
+                }
+              ],
+              "scatter": [
+                {
+                  "fillpattern": {
+                    "fillmode": "overlay",
+                    "size": 10,
+                    "solidity": 0.2
+                  },
+                  "type": "scatter"
+                }
+              ],
+              "scatterternary": [
+                {
+                  "marker": {
+                    "colorbar": {
+                      "outlinewidth": 0,
+                      "ticks": ""
+                    }
+                  },
+                  "type": "scatterternary"
+                }
+              ],
+              "surface": [
+                {
+                  "colorbar": {
+                    "outlinewidth": 0,
+                    "ticks": ""
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "#0d0887"
+                    ],
+                    [
+                      0.111111,
+                      "#46039f"
+                    ],
+                    [
+                      0.222222,
+                      "#7201a8"
+                    ],
+                    [
+                      0.333333,
+                      "#9c179e"
+                    ],
+                    [
+                      0.444444,
+                      "#bd3786"
+                    ],
+                    [
+                      0.555556,
+                      "#d8576b"
+                    ],
+                    [
+                      0.666667,
+                      "#ed7953"
+                    ],
+                    [
+                      0.777778,
+                      "#fb9f3a"
+                    ],
+                    [
+                      0.888889,
+                      "#fdca26"
+                    ],
+                    [
+                      1.0,
+                      "#f0f921"
+                    ]
+                  ],
+                  "type": "surface"
+                }
+              ],
+              "table": [
+                {
+                  "cells": {
+                    "fill": {
+                      "color": "#EBF0F8"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "header": {
+                    "fill": {
+                      "color": "#C8D4E3"
+                    },
+                    "line": {
+                      "color": "white"
+                    }
+                  },
+                  "type": "table"
+                }
+              ]
+            },
+            "layout": {
+              "annotationdefaults": {
+                "arrowcolor": "#2a3f5f",
+                "arrowhead": 0,
+                "arrowwidth": 1
+              },
+              "autotypenumbers": "strict",
+              "coloraxis": {
+                "colorbar": {
+                  "outlinewidth": 0,
+                  "ticks": ""
+                }
+              },
+              "colorscale": {
+                "diverging": [
+                  [
+                    0,
+                    "#8e0152"
+                  ],
+                  [
+                    0.1,
+                    "#c51b7d"
+                  ],
+                  [
+                    0.2,
+                    "#de77ae"
+                  ],
+                  [
+                    0.3,
+                    "#f1b6da"
+                  ],
+                  [
+                    0.4,
+                    "#fde0ef"
+                  ],
+                  [
+                    0.5,
+                    "#f7f7f7"
+                  ],
+                  [
+                    0.6,
+                    "#e6f5d0"
+                  ],
+                  [
+                    0.7,
+                    "#b8e186"
+                  ],
+                  [
+                    0.8,
+                    "#7fbc41"
+                  ],
+                  [
+                    0.9,
+                    "#4d9221"
+                  ],
+                  [
+                    1,
+                    "#276419"
+                  ]
+                ],
+                "sequential": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ],
+                "sequentialminus": [
+                  [
+                    0.0,
+                    "#0d0887"
+                  ],
+                  [
+                    0.111111,
+                    "#46039f"
+                  ],
+                  [
+                    0.222222,
+                    "#7201a8"
+                  ],
+                  [
+                    0.333333,
+                    "#9c179e"
+                  ],
+                  [
+                    0.444444,
+                    "#bd3786"
+                  ],
+                  [
+                    0.555556,
+                    "#d8576b"
+                  ],
+                  [
+                    0.666667,
+                    "#ed7953"
+                  ],
+                  [
+                    0.777778,
+                    "#fb9f3a"
+                  ],
+                  [
+                    0.888889,
+                    "#fdca26"
+                  ],
+                  [
+                    1.0,
+                    "#f0f921"
+                  ]
+                ]
+              },
+              "colorway": [
+                "#636efa",
+                "#EF553B",
+                "#00cc96",
+                "#ab63fa",
+                "#FFA15A",
+                "#19d3f3",
+                "#FF6692",
+                "#B6E880",
+                "#FF97FF",
+                "#FECB52"
+              ],
+              "font": {
+                "color": "#2a3f5f"
+              },
+              "geo": {
+                "bgcolor": "white",
+                "lakecolor": "white",
+                "landcolor": "white",
+                "showlakes": true,
+                "showland": true,
+                "subunitcolor": "#C8D4E3"
+              },
+              "hoverlabel": {
+                "align": "left"
+              },
+              "hovermode": "closest",
+              "mapbox": {
+                "style": "light"
+              },
+              "paper_bgcolor": "white",
+              "plot_bgcolor": "white",
+              "polar": {
+                "angularaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "radialaxis": {
+                  "gridcolor": "#EBF0F8",
+                  "linecolor": "#EBF0F8",
+                  "ticks": ""
+                }
+              },
+              "scene": {
+                "xaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "yaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                },
+                "zaxis": {
+                  "backgroundcolor": "white",
+                  "gridcolor": "#DFE8F3",
+                  "gridwidth": 2,
+                  "linecolor": "#EBF0F8",
+                  "showbackground": true,
+                  "ticks": "",
+                  "zerolinecolor": "#EBF0F8"
+                }
+              },
+              "shapedefaults": {
+                "line": {
+                  "color": "#2a3f5f"
+                }
+              },
+              "ternary": {
+                "aaxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "baxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                },
+                "bgcolor": "white",
+                "caxis": {
+                  "gridcolor": "#DFE8F3",
+                  "linecolor": "#A2B1C6",
+                  "ticks": ""
+                }
+              },
+              "title": {
+                "x": 0.05
+              },
+              "xaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              },
+              "yaxis": {
+                "automargin": true,
+                "gridcolor": "#EBF0F8",
+                "linecolor": "#EBF0F8",
+                "ticks": "",
+                "title": {
+                  "standoff": 15
+                },
+                "zerolinecolor": "#EBF0F8",
+                "zerolinewidth": 2
+              }
+            }
+          },
+          "xaxis": {
+            "anchor": "y",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "Mean of performance_score"
+            }
+          },
+          "yaxis": {
+            "anchor": "x",
+            "domain": [
+              0.0,
+              1.0
+            ],
+            "title": {
+              "text": "position_level"
+            }
+          },
+          "legend": {
+            "tracegroupgap": 0
+          },
+          "title": {
+            "text": "Mean of performance_score by position_level"
+          },
+          "barmode": "relative",
+          "margin": {
+            "l": 55,
+            "r": 25,
+            "t": 70,
+            "b": 55
+          },
+          "height": 410
+        }
+      },
+      "verified_facts": [
+        {
+          "id": "F1",
+          "text": "Leading position_level: Senior, 3.15 (mean of performance_score).",
+          "kind": "fact"
+        },
+        {
+          "id": "F2",
+          "text": "Second position_level: Lead, 3.06.",
+          "kind": "fact"
+        }
+      ],
+      "next_investigation": {
+        "suggested_next_investigation": "Assess the relationship between seniority levels and performance metrics.",
+        "source": "Original Qwen (hypothesis)"
+      }
+    }
+  ],
+  "overall": {
+    "executive_summary": "The data shows a fluctuating performance score throughout the quarter, peaking on January 1st with a mean score of 3.87 and dropping to a low of 2.00 on January 22nd. There are 26 observed time periods, averaging at 3.05.\n\n**Business Summary:** The performance score varies significantly from week to week, indicating potential fluctuations in employee engagement or productivity based on timing of hires. This suggests there might be a need to analyze hiring practices and their correlation with performance outcomes.\n\n**Next Steps:**\n1. **Investigate Hiring Trends:** Analyze hiring dates and their impact on performance scores to identify any seasonal or cyclical patterns.\n2. **Departmental Analysis:** Examine which departments consistently perform better than others to understand factors contributing to high-performing teams.\n3. **Position-Level Analysis:** Compare salaries across different position levels to determine if higher-level positions offer greater financial rewards without necessarily translating into better performance metrics.",
+    "executive_summary_source": "original_qwen",
+    "verified_snapshot": "Records: 180 | Mean performance_score: 3.04 | Mean annual_salary: 47,595.52 | chart_1: Peak week: 2024-01-01 with 3.87 performance_score. | chart_2: Leading department: Technology, 3.09 (mean of performance_score). | chart_3: Leading position_level: Lead, 49,523.77 (mean of annual_salary). | chart_4: Leading position_level: Senior, 3.15 (mean of performance_score).",
+    "qualitative_takeaway": "The selected charts highlight patterns worth investigating; no cause or business impact has been proven.",
+    "suggested_next_investigation": "Identify areas of improvement based on these findings before making decisions.",
+    "limitations": [
+      "Rows are records, not necessarily unique transactions or customers.",
+      "Summing a measure assumes rows are additive; verify source grain and definitions.",
+      "Grouped rates/percentages are simple means, not weighted rates unless numerator and denominator are available.",
+      "No causal, statistical-significance, seasonal or year-over-year claim without appropriate evidence."
+    ]
+  },
+  "warnings": [
+    "AI business suggestions are hypotheses, not verified causal explanations.",
+    "Source row grain and metric additivity must be confirmed by data owner.",
+    "Any automatic V2 chart-plan correction is logged in plan_corrections."
+  ]
+}

@@ -1,0 +1,29 @@
+# AI Data Analyst V5 — Windows + macOS requirements (Python 3.11)
+# Install with: python -m pip install -r requirements.txt
+# For Windows/NVIDIA, FIRST install CUDA PyTorch as shown in README_TEAM.md.
+# Python platform markers select a PyTorch wheel appropriate for each machine.
+# Use native arm64 Python on Apple Silicon Macs (M1/M2/M3/M4).
+
+# Compatible PyTorch versions. CUDA variant installed separately on Windows with NVIDIA.
+torch==2.5.1; sys_platform != "darwin" or platform_machine == "arm64"
+# Intel macOS: CPU-only fallback (newer PyTorch versions no longer ship Intel macOS wheels).
+torch==2.2.2; sys_platform == "darwin" and platform_machine == "x86_64"
+
+# Qwen2.5 + PEFT LoRA adapter; keep Transformers 4.x APIs for this notebook.
+transformers==4.46.3
+peft==0.14.0
+accelerate==1.1.1
+huggingface-hub==0.26.5
+safetensors==0.4.5
+
+# Data analysis and interactive Plotly charts
+numpy==1.26.4
+pandas==2.2.3
+plotly==5.24.1
+openpyxl==3.1.5
+
+# Jupyter / VS Code notebook kernel
+ipykernel==6.29.5
+notebook==7.2.2
+
+# Do NOT add bitsandbytes for macOS. Keep USE_4BIT=False.

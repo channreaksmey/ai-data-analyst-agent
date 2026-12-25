@@ -1,0 +1,201 @@
+patient_id,age,gender,bmi,systolic_bp,diagnosis,department,length_of_stay_days,treatment_cost_usd
+P0000,27,Female,24.8,154,Anemia,Endocrinology,7,255.04
+P0001,26,Female,18.9,141,Anemia,Endocrinology,15,4552.43
+P0002,67,Male,30.0,98,Anemia,Endocrinology,9,1181.16
+P0003,49,Female,26.6,149,Asthma,Pulmonology,10,2966.86
+P0004,54,Female,26.0,101,Anemia,Pulmonology,5,1144.37
+P0005,55,Male,34.9,125,Anemia,Pulmonology,11,2900.15
+P0006,62,Male,19.9,116,Asthma,Endocrinology,12,1757.91
+P0007,20,Male,30.0,122,Asthma,Pulmonology,7,1597.36
+P0008,48,Female,25.7,174,Diabetes Type 2,Orthopedics,8,2329.67
+P0009,28,Male,28.1,141,Diabetes Type 2,Pulmonology,14,2855.7
+P0010,43,Male,27.5,122,Asthma,Pulmonology,6,2911.47
+P0011,75,Female,19.8,133,Diabetes Type 2,Pulmonology,9,3335.94
+P0012,52,Female,27.8,152,Diabetes Type 2,Endocrinology,2,1362.35
+P0013,23,Female,35.1,151,Fracture,Pulmonology,13,530.53
+P0014,52,Male,20.6,158,Fracture,Endocrinology,3,1290.75
+P0015,26,Female,17.2,169,Diabetes Type 2,Pulmonology,16,1635.49
+P0016,65,Male,18.4,166,Anemia,Pulmonology,7,2954.66
+P0017,76,Male,26.7,162,Diabetes Type 2,Pulmonology,11,2047.61
+P0018,78,Female,37.5,144,Anemia,Orthopedics,13,1562.93
+P0019,56,Female,17.9,125,Asthma,Orthopedics,8,562.21
+P0020,71,Male,37.8,125,Diabetes Type 2,Orthopedics,4,2904.2
+P0021,41,Female,28.3,124,Diabetes Type 2,Orthopedics,5,616.88
+P0022,27,Male,19.5,131,Anemia,Orthopedics,12,2529.41
+P0023,50,Female,25.8,169,Asthma,Orthopedics,16,3335.29
+P0024,46,Male,21.4,147,Diabetes Type 2,Pulmonology,15,3028.56
+P0025,59,Female,32.0,126,Anemia,Pulmonology,14,850.69
+P0026,79,Male,28.4,158,Asthma,Orthopedics,15,1773.02
+P0027,35,Male,23.0,159,Fracture,Pulmonology,14,4522.39
+P0028,71,Female,22.4,106,Anemia,Orthopedics,6,526.63
+P0029,27,Male,35.2,102,Fracture,Pulmonology,4,3290.17
+P0030,40,Female,33.1,130,Asthma,Orthopedics,16,2151.11
+P0031,67,Female,26.2,131,Fracture,Pulmonology,8,2983.46
+P0032,34,Female,25.5,98,Diabetes Type 2,Orthopedics,11,1950.48
+P0033,59,Female,32.5,136,Fracture,Orthopedics,16,681.79
+P0034,46,Male,37.4,142,Diabetes Type 2,Orthopedics,14,2743.26
+P0035,50,Female,18.7,159,Anemia,Endocrinology,5,128.7
+P0036,76,Female,20.3,141,Diabetes Type 2,Orthopedics,16,4161.02
+P0037,68,Male,24.6,165,Fracture,Endocrinology,14,3854.09
+P0038,70,Female,27.7,130,Diabetes Type 2,Pulmonology,1,1856.67
+P0039,52,Female,18.5,107,Diabetes Type 2,Pulmonology,10,2625.55
+P0040,78,Female,18.1,153,Fracture,Orthopedics,1,2579.26
+P0041,78,Female,21.6,144,Fracture,Pulmonology,4,4704.46
+P0042,27,Male,25.1,133,Fracture,Endocrinology,11,305.49
+P0043,31,Female,32.5,145,Diabetes Type 2,Pulmonology,7,1499.11
+P0044,37,Male,29.8,112,Anemia,Endocrinology,11,2013.01
+P0045,52,Male,17.6,107,Fracture,Orthopedics,2,3800.85
+P0046,69,Female,17.9,121,Diabetes Type 2,Endocrinology,3,3531.06
+P0047,48,Male,26.5,161,Diabetes Type 2,Orthopedics,12,2089.8
+P0048,79,Female,35.4,160,Asthma,Endocrinology,4,154.96
+P0049,40,Female,36.2,139,Anemia,Endocrinology,13,3145.34
+P0050,75,Female,24.7,116,Asthma,Pulmonology,4,2011.73
+P0051,55,Male,35.6,171,Diabetes Type 2,Pulmonology,1,649.01
+P0052,62,Female,36.5,172,Asthma,Pulmonology,1,3065.72
+P0053,33,Female,25.5,109,Asthma,Pulmonology,6,2191.04
+P0054,55,Female,32.7,149,Anemia,Endocrinology,1,1540.1
+P0055,67,Female,24.7,136,Diabetes Type 2,Endocrinology,14,1365.0
+P0056,73,Female,20.2,164,Asthma,Endocrinology,2,2547.85
+P0057,71,Female,29.1,120,Asthma,Orthopedics,4,1264.04
+P0058,78,Male,18.8,133,Anemia,Pulmonology,11,1948.45
+P0059,26,Female,30.9,146,Fracture,Orthopedics,10,4527.24
+P0060,66,Female,34.0,146,Asthma,Endocrinology,11,2345.44
+P0061,47,Male,36.2,143,Diabetes Type 2,Endocrinology,14,1291.38
+P0062,60,Male,26.4,115,Diabetes Type 2,Orthopedics,12,2549.9
+P0063,35,Female,19.5,135,Fracture,Pulmonology,10,4411.42
+P0064,19,Female,36.0,168,Anemia,Pulmonology,5,4171.37
+P0065,24,Female,35.3,120,Fracture,Pulmonology,3,3283.07
+P0066,78,Male,37.3,113,Diabetes Type 2,Pulmonology,17,4325.56
+P0067,73,Male,29.5,135,Diabetes Type 2,Orthopedics,16,3656.21
+P0068,37,Male,31.1,132,Asthma,Orthopedics,12,3296.69
+P0069,45,Male,24.8,124,Anemia,Orthopedics,13,2111.87
+P0070,33,Female,20.8,174,Anemia,Pulmonology,9,802.18
+P0071,28,Male,23.1,166,Anemia,Endocrinology,10,3540.56
+P0072,71,Female,32.1,103,Fracture,Pulmonology,12,3081.03
+P0073,60,Male,23.8,131,Fracture,Endocrinology,6,4649.03
+P0074,23,Male,31.5,146,Asthma,Pulmonology,8,1608.68
+P0075,31,Female,27.5,133,Diabetes Type 2,Orthopedics,10,4220.68
+P0076,53,Male,26.4,172,Anemia,Endocrinology,15,1127.23
+P0077,73,Male,37.3,115,Fracture,Endocrinology,7,4547.41
+P0078,79,Male,20.5,169,Diabetes Type 2,Endocrinology,1,4780.26
+P0079,32,Male,27.2,115,Asthma,Endocrinology,3,321.69
+P0080,56,Female,20.4,165,Fracture,Pulmonology,2,1625.78
+P0081,21,Female,36.7,171,Anemia,Pulmonology,3,4791.85
+P0082,29,Male,27.3,115,Asthma,Orthopedics,15,4651.06
+P0083,31,Female,24.0,120,Asthma,Orthopedics,1,3251.94
+P0084,45,Male,20.5,102,Fracture,Orthopedics,13,732.07
+P0085,40,Female,29.5,164,Asthma,Pulmonology,3,131.1
+P0086,63,Female,25.4,108,Diabetes Type 2,Pulmonology,4,1271.38
+P0087,47,Male,19.7,142,Asthma,Orthopedics,5,4538.84
+P0088,39,Male,17.7,121,Anemia,Orthopedics,9,3883.08
+P0089,74,Male,25.2,173,Fracture,Pulmonology,11,2113.95
+P0090,57,Male,29.2,146,Anemia,Pulmonology,11,3677.78
+P0091,61,Male,27.9,108,Asthma,Pulmonology,10,4340.71
+P0092,64,Male,35.9,156,Diabetes Type 2,Orthopedics,3,1509.59
+P0093,39,Male,36.1,170,Diabetes Type 2,Endocrinology,11,4209.65
+P0094,73,Male,36.7,140,Diabetes Type 2,Orthopedics,2,1366.83
+P0095,20,Female,33.8,156,Asthma,Endocrinology,14,1644.9
+P0096,37,Female,27.0,152,Fracture,Pulmonology,2,310.18
+P0097,28,Male,28.0,140,Anemia,Endocrinology,2,852.86
+P0098,19,Female,25.3,159,Diabetes Type 2,Endocrinology,4,2689.06
+P0099,79,Female,25.4,151,Asthma,Pulmonology,7,212.52
+P0100,24,Female,17.9,109,Anemia,Pulmonology,15,2665.25
+P0101,47,Female,33.8,152,Diabetes Type 2,Orthopedics,2,898.91
+P0102,68,Female,22.2,139,Asthma,Endocrinology,4,3619.14
+P0103,61,Female,17.6,130,Anemia,Pulmonology,8,701.53
+P0104,71,Female,26.8,142,Fracture,Pulmonology,4,1072.96
+P0105,22,Female,32.1,145,Asthma,Orthopedics,2,1363.83
+P0106,49,Male,26.2,104,Fracture,Pulmonology,10,2838.78
+P0107,21,Female,24.6,113,Diabetes Type 2,Endocrinology,2,3899.89
+P0108,30,Male,30.8,156,Asthma,Orthopedics,13,3640.09
+P0109,70,Male,20.4,96,Asthma,Endocrinology,2,3583.82
+P0110,23,Male,17.2,104,Anemia,Pulmonology,8,3304.05
+P0111,54,Male,29.4,149,Diabetes Type 2,Endocrinology,7,2653.76
+P0112,20,Female,28.1,110,Asthma,Orthopedics,13,1710.33
+P0113,37,Female,35.2,132,Anemia,Pulmonology,13,945.36
+P0114,75,Male,25.7,158,Asthma,Orthopedics,9,4159.59
+P0115,38,Male,33.5,167,Diabetes Type 2,Endocrinology,5,2023.19
+P0116,37,Female,17.4,161,Anemia,Pulmonology,15,3155.98
+P0117,24,Female,17.6,116,Anemia,Pulmonology,13,420.91
+P0118,66,Male,29.6,120,Diabetes Type 2,Endocrinology,5,1796.13
+P0119,29,Male,21.8,160,Anemia,Orthopedics,4,571.95
+P0120,49,Female,18.4,157,Anemia,Endocrinology,15,1766.31
+P0121,20,Female,19.7,173,Fracture,Pulmonology,5,3546.21
+P0122,20,Female,24.9,154,Anemia,Endocrinology,3,1703.37
+P0123,70,Male,24.1,166,Diabetes Type 2,Orthopedics,9,3306.28
+P0124,19,Male,28.8,127,Diabetes Type 2,Endocrinology,10,678.9
+P0125,47,Female,35.6,172,Diabetes Type 2,Orthopedics,2,1909.37
+P0126,45,Male,24.7,121,Fracture,Pulmonology,16,2027.37
+P0127,26,Male,20.9,107,Diabetes Type 2,Orthopedics,8,2492.52
+P0128,58,Male,29.1,138,Anemia,Orthopedics,11,1173.44
+P0129,64,Male,17.0,108,Diabetes Type 2,Orthopedics,10,3383.78
+P0130,79,Male,25.1,98,Diabetes Type 2,Pulmonology,16,4246.85
+P0131,30,Male,23.7,113,Diabetes Type 2,Endocrinology,15,3919.36
+P0132,75,Female,25.1,125,Fracture,Pulmonology,7,245.12
+P0133,22,Female,18.1,123,Fracture,Orthopedics,1,2394.13
+P0134,27,Female,28.6,96,Anemia,Endocrinology,11,1716.83
+P0135,55,Male,30.1,104,Anemia,Orthopedics,14,2792.36
+P0136,71,Female,32.7,104,Fracture,Pulmonology,15,491.46
+P0137,73,Female,37.1,107,Diabetes Type 2,Pulmonology,10,3529.3
+P0138,64,Male,24.4,156,Fracture,Endocrinology,10,2058.85
+P0139,20,Female,30.8,96,Asthma,Pulmonology,10,4536.37
+P0140,44,Female,26.3,121,Fracture,Pulmonology,3,189.65
+P0141,68,Male,21.5,169,Asthma,Endocrinology,1,2063.39
+P0142,51,Male,35.7,124,Anemia,Pulmonology,8,2387.49
+P0143,30,Female,32.7,123,Fracture,Endocrinology,15,4006.09
+P0144,60,Female,36.8,154,Diabetes Type 2,Pulmonology,6,3655.02
+P0145,24,Female,34.3,145,Anemia,Orthopedics,5,955.5
+P0146,61,Male,36.3,114,Asthma,Orthopedics,17,1546.35
+P0147,20,Male,19.7,131,Anemia,Endocrinology,10,3558.13
+P0148,40,Male,17.3,134,Asthma,Orthopedics,2,2072.62
+P0149,36,Male,21.2,154,Asthma,Endocrinology,10,1336.32
+P0150,76,Female,25.7,128,Anemia,Endocrinology,1,4474.06
+P0151,63,Male,31.4,159,Fracture,Pulmonology,16,4062.75
+P0152,58,Male,26.2,129,Diabetes Type 2,Endocrinology,14,1770.33
+P0153,49,Male,27.8,125,Fracture,Pulmonology,11,2682.83
+P0154,36,Male,33.0,121,Diabetes Type 2,Endocrinology,17,4467.2
+P0155,71,Male,18.5,137,Diabetes Type 2,Endocrinology,17,1117.82
+P0156,76,Female,31.2,133,Diabetes Type 2,Orthopedics,7,4372.94
+P0157,32,Female,18.0,102,Diabetes Type 2,Pulmonology,4,4257.02
+P0158,33,Female,22.2,127,Anemia,Orthopedics,5,3514.5
+P0159,38,Male,32.2,117,Diabetes Type 2,Endocrinology,12,3324.48
+P0160,48,Male,31.3,134,Anemia,Pulmonology,5,3319.63
+P0161,34,Female,25.5,112,Fracture,Orthopedics,10,2657.82
+P0162,43,Female,23.2,165,Diabetes Type 2,Endocrinology,9,2836.76
+P0163,78,Male,34.4,119,Fracture,Endocrinology,9,1027.48
+P0164,41,Female,22.8,136,Fracture,Orthopedics,14,2744.26
+P0165,76,Female,17.7,120,Fracture,Endocrinology,11,3262.81
+P0166,49,Female,22.2,140,Asthma,Orthopedics,10,2382.05
+P0167,39,Female,17.4,141,Anemia,Pulmonology,10,3292.64
+P0168,76,Male,34.0,125,Fracture,Orthopedics,7,2253.51
+P0169,45,Male,19.6,121,Anemia,Endocrinology,6,3876.38
+P0170,66,Female,37.5,150,Fracture,Pulmonology,15,3488.2
+P0171,38,Male,21.5,121,Diabetes Type 2,Pulmonology,11,518.51
+P0172,79,Male,23.4,131,Anemia,Pulmonology,7,3715.76
+P0173,64,Male,29.3,161,Anemia,Pulmonology,2,1438.58
+P0174,72,Male,23.5,96,Diabetes Type 2,Orthopedics,14,482.72
+P0175,21,Male,25.0,95,Diabetes Type 2,Pulmonology,9,669.74
+P0176,25,Female,19.2,132,Fracture,Endocrinology,14,1622.76
+P0177,23,Male,25.2,95,Asthma,Orthopedics,8,2565.82
+P0178,51,Female,17.5,139,Diabetes Type 2,Orthopedics,12,1651.96
+P0179,43,Female,21.7,99,Anemia,Orthopedics,4,1056.19
+P0180,78,Male,36.1,111,Asthma,Endocrinology,4,3715.37
+P0181,33,Male,22.9,164,Fracture,Pulmonology,10,1856.75
+P0182,29,Female,22.7,136,Anemia,Pulmonology,13,4207.4
+P0183,70,Female,31.3,145,Asthma,Endocrinology,12,1249.15
+P0184,37,Female,35.5,111,Fracture,Orthopedics,12,3342.49
+P0185,64,Male,23.2,153,Anemia,Pulmonology,3,1780.11
+P0186,36,Male,24.9,108,Anemia,Pulmonology,13,4093.68
+P0187,52,Male,32.0,171,Asthma,Endocrinology,6,3138.07
+P0188,23,Female,33.6,101,Diabetes Type 2,Pulmonology,10,3289.4
+P0189,59,Male,29.9,112,Asthma,Pulmonology,2,536.44
+P0190,74,Male,20.8,168,Fracture,Endocrinology,3,3631.44
+P0191,61,Male,20.8,168,Asthma,Pulmonology,11,1765.78
+P0192,72,Female,32.9,111,Asthma,Pulmonology,17,3578.91
+P0193,66,Female,31.8,114,Fracture,Pulmonology,2,4072.46
+P0194,53,Female,35.8,173,Diabetes Type 2,Orthopedics,4,675.28
+P0195,75,Male,33.4,136,Anemia,Orthopedics,4,172.11
+P0196,48,Male,25.8,150,Anemia,Orthopedics,13,3662.39
+P0197,28,Female,19.8,149,Asthma,Orthopedics,8,4652.09
+P0198,52,Male,35.7,142,Asthma,Orthopedics,14,4331.79
+P0199,57,Male,31.6,158,Fracture,Orthopedics,8,2147.05
