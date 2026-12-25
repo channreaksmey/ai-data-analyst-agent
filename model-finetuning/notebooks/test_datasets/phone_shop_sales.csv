@@ -1,0 +1,301 @@
+Transaction_ID,Date,Time,Brand,Model,Tier,Storage,Color,Condition,Quantity,Unit_Price,Discount_Percent,Total_Amount,Payment_Method,Sales_Channel
+PHN-2001,2026-11-01,14:44,OPPO,Reno 13 5G,Mid-Range,512GB,Silver,New,2,599.0,0,1198.0,Mobile Pay,Online
+PHN-2002,2026-11-01,16:37,Xiaomi,Xiaomi 15,Flagship,512GB,Green,New,1,999.0,0,999.0,Mobile Pay,In-Store
+PHN-2003,2026-11-01,10:45,Samsung,Galaxy S25 Ultra,Flagship,512GB,Silver,New,1,1399.0,0,1399.0,Mobile Pay,In-Store
+PHN-2004,2026-11-01,16:39,Samsung,Galaxy S25 Ultra,Flagship,1TB,Green,New,1,1599.0,0,1599.0,Card,In-Store
+PHN-2005,2026-11-01,13:34,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Titanium Gray,Refurbished,1,343.2,0,343.2,Mobile Pay,In-Store
+PHN-2006,2026-11-01,15:19,Samsung,Galaxy A56 5G,Mid-Range,256GB,Green,New,3,549.0,5,1564.65,Cash,In-Store
+PHN-2007,2026-11-01,12:23,Apple,iPhone 16 Pro Max,Flagship,512GB,Silver,New,1,1299.0,5,1234.05,Card,Online
+PHN-2008,2026-11-02,17:14,Samsung,Galaxy A56 5G,Mid-Range,256GB,Blue,New,1,549.0,0,549.0,Card,In-Store
+PHN-2009,2026-11-02,13:59,Xiaomi,Redmi 14C,Budget,128GB,Silver,New,2,149.0,0,298.0,Mobile Pay,In-Store
+PHN-2010,2026-11-02,17:33,Apple,iPhone 15,Standard,256GB,Titanium Gray,New,1,799.0,0,799.0,Installment,Online
+PHN-2011,2026-11-02,11:11,Vivo,V40 5G,Mid-Range,256GB,Silver,New,3,479.0,0,1437.0,Card,In-Store
+PHN-2012,2026-11-02,14:42,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Green,New,1,429.0,0,429.0,Mobile Pay,Online
+PHN-2013,2026-11-02,18:18,Samsung,Galaxy A56 5G,Mid-Range,128GB,Green,Refurbished,1,359.2,10,323.28,Installment,In-Store
+PHN-2014,2026-11-02,16:57,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,Titanium Gray,New,1,329.0,0,329.0,Card,In-Store
+PHN-2015,2026-11-02,20:34,Apple,iPhone 16 Pro Max,Flagship,512GB,Titanium Gray,New,1,1299.0,10,1169.1,Mobile Pay,Online
+PHN-2016,2026-11-02,17:53,Google,Pixel 9,Standard,256GB,Black,New,1,899.0,5,854.05,Installment,Online
+PHN-2017,2026-11-02,15:34,Google,Pixel 9 Pro,Flagship,128GB,Titanium Gray,Refurbished,1,799.2,5,759.24,Card,In-Store
+PHN-2018,2026-11-02,18:04,OPPO,Reno 13 5G,Mid-Range,256GB,Blue,New,1,499.0,5,474.05,Cash,In-Store
+PHN-2019,2026-11-02,09:20,Apple,iPhone 16 Pro,Flagship,128GB,Green,New,1,999.0,10,899.1,Card,In-Store
+PHN-2020,2026-11-02,18:54,Apple,iPhone 16 Pro Max,Flagship,1TB,Titanium Gray,New,1,1499.0,0,1499.0,Cash,Online
+PHN-2021,2026-11-03,11:11,Apple,iPhone 16 Pro,Flagship,256GB,Blue,New,1,1099.0,0,1099.0,Card,Online
+PHN-2022,2026-11-03,11:36,Samsung,Galaxy S25 Ultra,Flagship,1TB,White,New,1,1599.0,0,1599.0,Card,Online
+PHN-2023,2026-11-03,18:05,Samsung,Galaxy S25 Ultra,Flagship,512GB,Green,Refurbished,1,1119.2,0,1119.2,Installment,In-Store
+PHN-2024,2026-11-03,09:55,Samsung,Galaxy A56 5G,Mid-Range,128GB,Blue,New,1,449.0,0,449.0,Card,In-Store
+PHN-2025,2026-11-03,12:38,Apple,iPhone 16 Pro,Flagship,512GB,Green,New,1,1199.0,0,1199.0,Card,In-Store
+PHN-2026,2026-11-03,09:27,Apple,iPhone 16,Standard,256GB,Silver,Refurbished,2,719.2,0,1438.4,Cash,Online
+PHN-2027,2026-11-03,17:31,Xiaomi,Redmi 14C,Budget,128GB,Black,New,1,149.0,0,149.0,Mobile Pay,Online
+PHN-2028,2026-11-03,13:38,Samsung,Galaxy S25,Standard,128GB,Blue,New,1,799.0,0,799.0,Card,Wholesale
+PHN-2029,2026-11-03,15:52,Xiaomi,Redmi 14C,Budget,128GB,White,New,1,149.0,0,149.0,Mobile Pay,In-Store
+PHN-2030,2026-11-03,16:15,Apple,iPhone 16 Pro Max,Flagship,256GB,Green,New,1,1199.0,10,1079.1,Card,Online
+PHN-2031,2026-11-03,12:06,Samsung,Galaxy A56 5G,Mid-Range,128GB,Silver,New,1,449.0,0,449.0,Mobile Pay,In-Store
+PHN-2032,2026-11-03,09:19,Vivo,V40 5G,Mid-Range,256GB,Blue,New,1,479.0,0,479.0,Mobile Pay,In-Store
+PHN-2033,2026-11-04,10:04,Samsung,Galaxy A56 5G,Mid-Range,128GB,White,New,1,449.0,0,449.0,Card,In-Store
+PHN-2034,2026-11-04,17:43,Apple,iPhone 16,Standard,256GB,Green,New,1,899.0,5,854.05,Installment,In-Store
+PHN-2035,2026-11-04,15:02,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Titanium Gray,New,1,429.0,0,429.0,Card,Online
+PHN-2036,2026-11-04,09:55,Samsung,Galaxy S25 Ultra,Flagship,256GB,Black,New,1,1299.0,0,1299.0,Card,In-Store
+PHN-2037,2026-11-04,14:40,Samsung,Galaxy A36 5G,Budget,256GB,Titanium Gray,New,1,449.0,0,449.0,Installment,In-Store
+PHN-2038,2026-11-04,15:58,Apple,iPhone 16 Pro Max,Flagship,256GB,Green,New,1,1199.0,0,1199.0,Card,Online
+PHN-2039,2026-11-04,20:59,Samsung,Galaxy A36 5G,Budget,128GB,Black,New,1,349.0,0,349.0,Mobile Pay,In-Store
+PHN-2040,2026-11-04,13:26,Apple,iPhone 16 Pro Max,Flagship,512GB,Titanium Gray,New,1,1299.0,0,1299.0,Cash,In-Store
+PHN-2041,2026-11-04,13:58,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Black,New,1,429.0,0,429.0,Card,Online
+PHN-2042,2026-11-04,15:20,Samsung,Galaxy S25,Standard,256GB,Titanium Gray,New,1,899.0,0,899.0,Installment,Online
+PHN-2043,2026-11-04,19:43,Apple,iPhone 16 Pro,Flagship,512GB,White,New,2,1199.0,0,2398.0,Mobile Pay,Wholesale
+PHN-2044,2026-11-04,20:31,Samsung,Galaxy A56 5G,Mid-Range,128GB,White,New,1,449.0,0,449.0,Cash,Online
+PHN-2045,2026-11-04,20:34,Apple,iPhone 16 Pro Max,Flagship,512GB,Black,New,1,1299.0,0,1299.0,Installment,Online
+PHN-2046,2026-11-04,10:38,Samsung,Galaxy A36 5G,Budget,128GB,Green,New,2,349.0,0,698.0,Mobile Pay,In-Store
+PHN-2047,2026-11-04,13:57,OnePlus,OnePlus 13,Flagship,256GB,Blue,New,2,899.0,0,1798.0,Card,In-Store
+PHN-2048,2026-11-04,16:13,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Black,New,1,429.0,0,429.0,Card,In-Store
+PHN-2049,2026-11-04,14:08,Samsung,Galaxy A56 5G,Mid-Range,128GB,Titanium Gray,New,2,449.0,0,898.0,Mobile Pay,In-Store
+PHN-2050,2026-11-04,11:50,Apple,iPhone 16 Pro,Flagship,512GB,Silver,New,1,1199.0,0,1199.0,Mobile Pay,Online
+PHN-2051,2026-11-04,11:05,Xiaomi,Xiaomi 15,Flagship,256GB,White,New,1,899.0,0,899.0,Installment,In-Store
+PHN-2052,2026-11-05,20:56,Samsung,Galaxy A36 5G,Budget,256GB,Titanium Gray,New,1,449.0,0,449.0,Mobile Pay,In-Store
+PHN-2053,2026-11-05,09:07,Apple,iPhone 16 Pro Max,Flagship,1TB,White,New,1,1499.0,0,1499.0,Installment,In-Store
+PHN-2054,2026-11-05,20:43,Xiaomi,Redmi 14C,Budget,128GB,Black,New,1,149.0,10,134.1,Cash,Online
+PHN-2055,2026-11-05,20:38,Samsung,Galaxy S25,Standard,256GB,White,New,1,899.0,5,854.05,Mobile Pay,Online
+PHN-2056,2026-11-05,11:14,Samsung,Galaxy S25 Ultra,Flagship,256GB,Green,New,1,1299.0,0,1299.0,Card,Online
+PHN-2057,2026-11-05,17:20,Xiaomi,Redmi 14C,Budget,128GB,Green,New,1,149.0,5,141.55,Card,In-Store
+PHN-2058,2026-11-05,11:40,Samsung,Galaxy S25 Ultra,Flagship,1TB,Black,Refurbished,1,1279.2,0,1279.2,Mobile Pay,In-Store
+PHN-2059,2026-11-05,18:16,Samsung,Galaxy S25,Standard,256GB,Black,New,1,899.0,5,854.05,Card,In-Store
+PHN-2060,2026-11-06,11:53,Apple,iPhone 16 Pro,Flagship,512GB,Titanium Gray,New,1,1199.0,0,1199.0,Card,Online
+PHN-2061,2026-11-06,14:33,Apple,iPhone 15,Standard,128GB,Green,New,1,699.0,10,629.1,Card,Wholesale
+PHN-2062,2026-11-06,19:11,Google,Pixel 9 Pro,Flagship,128GB,Silver,New,1,999.0,0,999.0,Card,In-Store
+PHN-2063,2026-11-06,11:36,Apple,iPhone 16 Pro,Flagship,512GB,Blue,New,1,1199.0,0,1199.0,Cash,In-Store
+PHN-2064,2026-11-06,19:10,Samsung,Galaxy S25 Ultra,Flagship,256GB,Silver,New,1,1299.0,5,1234.05,Card,In-Store
+PHN-2065,2026-11-06,18:14,OnePlus,OnePlus 13,Flagship,256GB,Green,New,3,899.0,0,2697.0,Mobile Pay,In-Store
+PHN-2066,2026-11-06,10:51,Apple,iPhone 16,Standard,128GB,Blue,New,1,799.0,10,719.1,Installment,In-Store
+PHN-2067,2026-11-06,16:36,OPPO,Reno 13 5G,Mid-Range,256GB,Black,New,1,499.0,0,499.0,Installment,In-Store
+PHN-2068,2026-11-06,09:57,OPPO,Reno 13 5G,Mid-Range,256GB,Black,New,2,499.0,0,998.0,Mobile Pay,Online
+PHN-2069,2026-11-07,16:11,Apple,iPhone 16 Pro Max,Flagship,256GB,Silver,New,1,1199.0,0,1199.0,Mobile Pay,In-Store
+PHN-2070,2026-11-07,14:21,Samsung,Galaxy S25,Standard,128GB,Silver,New,1,799.0,0,799.0,Mobile Pay,In-Store
+PHN-2071,2026-11-07,12:38,Samsung,Galaxy S25,Standard,128GB,Titanium Gray,New,2,799.0,0,1598.0,Cash,Online
+PHN-2072,2026-11-07,12:32,Apple,iPhone 15,Standard,128GB,Black,New,1,699.0,0,699.0,Mobile Pay,In-Store
+PHN-2073,2026-11-07,09:40,Apple,iPhone 16 Pro Max,Flagship,1TB,White,New,2,1499.0,0,2998.0,Mobile Pay,In-Store
+PHN-2074,2026-11-07,18:53,Apple,iPhone 16,Standard,256GB,Black,Refurbished,1,719.2,5,683.24,Cash,In-Store
+PHN-2075,2026-11-07,14:22,Apple,iPhone 16 Pro Max,Flagship,512GB,Black,New,1,1299.0,0,1299.0,Card,In-Store
+PHN-2076,2026-11-07,15:41,Apple,iPhone 16,Standard,128GB,Silver,New,1,799.0,0,799.0,Card,In-Store
+PHN-2077,2026-11-07,11:17,Xiaomi,Redmi 14C,Budget,128GB,Titanium Gray,New,1,149.0,0,149.0,Mobile Pay,Online
+PHN-2078,2026-11-07,16:59,OPPO,Reno 13 5G,Mid-Range,512GB,White,New,1,599.0,0,599.0,Card,In-Store
+PHN-2079,2026-11-07,19:41,Apple,iPhone 16 Pro Max,Flagship,512GB,Blue,New,1,1299.0,0,1299.0,Mobile Pay,Online
+PHN-2080,2026-11-07,12:49,Apple,iPhone 15,Standard,128GB,White,Refurbished,1,559.2,0,559.2,Card,In-Store
+PHN-2081,2026-11-07,16:31,OnePlus,OnePlus 13,Flagship,256GB,Blue,New,2,899.0,5,1708.1,Installment,Online
+PHN-2082,2026-11-08,20:27,Samsung,Galaxy A56 5G,Mid-Range,128GB,Black,New,1,449.0,0,449.0,Card,In-Store
+PHN-2083,2026-11-08,10:22,Samsung,Galaxy A36 5G,Budget,128GB,Blue,New,2,349.0,0,698.0,Card,Wholesale
+PHN-2084,2026-11-08,10:49,Apple,iPhone 16 Pro Max,Flagship,256GB,White,New,3,1199.0,5,3417.15,Card,Online
+PHN-2085,2026-11-08,18:02,Samsung,Galaxy S25,Standard,128GB,White,New,1,799.0,0,799.0,Card,In-Store
+PHN-2086,2026-11-08,15:55,OnePlus,OnePlus 13,Flagship,512GB,White,New,1,999.0,10,899.1,Installment,In-Store
+PHN-2087,2026-11-08,15:51,Samsung,Galaxy S25 Ultra,Flagship,512GB,White,New,1,1399.0,0,1399.0,Installment,In-Store
+PHN-2088,2026-11-08,15:04,Apple,iPhone 16 Pro Max,Flagship,256GB,Green,New,1,1199.0,0,1199.0,Cash,In-Store
+PHN-2089,2026-11-08,15:40,Samsung,Galaxy S25,Standard,128GB,White,New,1,799.0,0,799.0,Cash,Online
+PHN-2090,2026-11-09,09:03,OnePlus,OnePlus 13,Flagship,512GB,Silver,Refurbished,3,799.2,5,2277.72,Card,In-Store
+PHN-2091,2026-11-09,17:02,Apple,iPhone 15,Standard,256GB,Silver,New,1,799.0,0,799.0,Mobile Pay,In-Store
+PHN-2092,2026-11-09,15:41,Xiaomi,Redmi 14C,Budget,128GB,Silver,New,1,149.0,5,141.55,Card,In-Store
+PHN-2093,2026-11-09,18:40,Xiaomi,Redmi 14C,Budget,128GB,Titanium Gray,New,1,149.0,0,149.0,Installment,In-Store
+PHN-2094,2026-11-09,15:35,Apple,iPhone 16,Standard,256GB,Black,New,1,899.0,10,809.1,Card,Online
+PHN-2095,2026-11-09,17:23,Samsung,Galaxy S25 Ultra,Flagship,512GB,Green,New,1,1399.0,0,1399.0,Card,Online
+PHN-2096,2026-11-10,16:46,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,White,New,1,329.0,0,329.0,Card,In-Store
+PHN-2097,2026-11-10,09:27,Samsung,Galaxy S25 Ultra,Flagship,1TB,Blue,New,1,1599.0,0,1599.0,Mobile Pay,In-Store
+PHN-2098,2026-11-10,20:22,Apple,iPhone 16,Standard,128GB,Black,New,1,799.0,0,799.0,Card,In-Store
+PHN-2099,2026-11-10,17:51,OnePlus,OnePlus 13,Flagship,512GB,Silver,New,1,999.0,5,949.05,Cash,In-Store
+PHN-2100,2026-11-10,20:02,Samsung,Galaxy A36 5G,Budget,256GB,Titanium Gray,New,1,449.0,5,426.55,Installment,In-Store
+PHN-2101,2026-11-10,14:01,Google,Pixel 9,Standard,256GB,Silver,New,1,899.0,0,899.0,Card,In-Store
+PHN-2102,2026-11-10,11:52,Apple,iPhone 16 Pro Max,Flagship,256GB,Silver,New,1,1199.0,0,1199.0,Cash,Wholesale
+PHN-2103,2026-11-10,20:34,Apple,iPhone 16,Standard,256GB,Green,New,1,899.0,0,899.0,Card,In-Store
+PHN-2104,2026-11-10,09:21,Samsung,Galaxy S25,Standard,128GB,Green,New,1,799.0,0,799.0,Mobile Pay,In-Store
+PHN-2105,2026-11-11,19:36,Apple,iPhone 16 Pro Max,Flagship,512GB,Silver,Refurbished,1,1039.2,0,1039.2,Cash,In-Store
+PHN-2106,2026-11-11,10:39,OnePlus,OnePlus 13,Flagship,512GB,Titanium Gray,New,1,999.0,0,999.0,Mobile Pay,In-Store
+PHN-2107,2026-11-11,18:10,Apple,iPhone 16,Standard,256GB,Black,New,1,899.0,5,854.05,Card,Online
+PHN-2108,2026-11-11,09:05,Samsung,Galaxy S25 Ultra,Flagship,512GB,Titanium Gray,New,1,1399.0,0,1399.0,Card,Online
+PHN-2109,2026-11-11,14:10,Apple,iPhone 16,Standard,256GB,Green,New,1,899.0,0,899.0,Mobile Pay,In-Store
+PHN-2110,2026-11-11,19:49,Apple,iPhone 16 Pro,Flagship,512GB,Silver,New,1,1199.0,0,1199.0,Installment,In-Store
+PHN-2111,2026-11-11,15:23,Apple,iPhone 16,Standard,128GB,Green,New,1,799.0,0,799.0,Mobile Pay,Online
+PHN-2112,2026-11-11,19:22,Apple,iPhone 15,Standard,128GB,Green,Refurbished,1,559.2,0,559.2,Card,In-Store
+PHN-2113,2026-11-12,14:50,Samsung,Galaxy A36 5G,Budget,256GB,Silver,New,1,449.0,0,449.0,Installment,In-Store
+PHN-2114,2026-11-12,19:55,Apple,iPhone 16,Standard,256GB,Silver,New,1,899.0,0,899.0,Card,In-Store
+PHN-2115,2026-11-12,17:19,Apple,iPhone 15,Standard,128GB,White,New,1,699.0,0,699.0,Installment,In-Store
+PHN-2116,2026-11-12,10:39,Apple,iPhone 16 Pro Max,Flagship,256GB,White,New,1,1199.0,0,1199.0,Cash,Online
+PHN-2117,2026-11-12,10:39,Apple,iPhone 15,Standard,128GB,Black,New,1,699.0,0,699.0,Cash,Online
+PHN-2118,2026-11-12,12:08,Samsung,Galaxy A56 5G,Mid-Range,128GB,Silver,New,1,449.0,0,449.0,Cash,In-Store
+PHN-2119,2026-11-12,11:42,Apple,iPhone 16 Pro,Flagship,128GB,Silver,New,1,999.0,5,949.05,Mobile Pay,Wholesale
+PHN-2120,2026-11-12,12:41,Samsung,Galaxy A56 5G,Mid-Range,256GB,Green,New,1,549.0,0,549.0,Card,In-Store
+PHN-2121,2026-11-13,20:46,Apple,iPhone 16,Standard,128GB,Green,Refurbished,1,639.2,0,639.2,Cash,Online
+PHN-2122,2026-11-13,20:52,Samsung,Galaxy A36 5G,Budget,128GB,Green,New,1,349.0,0,349.0,Card,In-Store
+PHN-2123,2026-11-13,20:58,Apple,iPhone 16 Pro Max,Flagship,1TB,Titanium Gray,New,2,1499.0,10,2698.2,Installment,In-Store
+PHN-2124,2026-11-13,14:21,OPPO,Reno 13 5G,Mid-Range,512GB,Titanium Gray,New,1,599.0,5,569.05,Installment,Online
+PHN-2125,2026-11-13,10:02,Apple,iPhone 16 Pro Max,Flagship,1TB,White,New,1,1499.0,5,1424.05,Installment,In-Store
+PHN-2126,2026-11-13,20:11,Apple,iPhone 16 Pro,Flagship,512GB,Green,New,1,1199.0,0,1199.0,Card,Online
+PHN-2127,2026-11-13,20:11,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Black,New,3,429.0,10,1158.3,Cash,Online
+PHN-2128,2026-11-13,09:21,Apple,iPhone 16 Pro Max,Flagship,1TB,Silver,Refurbished,1,1199.2,5,1139.24,Card,Wholesale
+PHN-2129,2026-11-13,10:14,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Silver,New,2,429.0,0,858.0,Cash,Online
+PHN-2130,2026-11-13,13:12,OnePlus,OnePlus 13,Flagship,512GB,Blue,New,2,999.0,5,1898.1,Mobile Pay,Online
+PHN-2131,2026-11-13,18:08,Google,Pixel 9,Standard,128GB,Green,New,1,799.0,5,759.05,Card,In-Store
+PHN-2132,2026-11-14,18:19,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,Silver,New,1,329.0,5,312.55,Card,In-Store
+PHN-2133,2026-11-14,11:49,Vivo,V40 5G,Mid-Range,256GB,Green,New,1,479.0,0,479.0,Installment,In-Store
+PHN-2134,2026-11-14,14:01,Samsung,Galaxy S25 Ultra,Flagship,512GB,Titanium Gray,New,1,1399.0,0,1399.0,Card,In-Store
+PHN-2135,2026-11-14,17:12,Google,Pixel 9,Standard,128GB,Blue,New,1,799.0,5,759.05,Mobile Pay,In-Store
+PHN-2136,2026-11-14,16:30,Apple,iPhone 15,Standard,128GB,Green,New,2,699.0,5,1328.1,Installment,In-Store
+PHN-2137,2026-11-14,12:54,Vivo,V40 5G,Mid-Range,512GB,White,New,1,579.0,0,579.0,Card,In-Store
+PHN-2138,2026-11-14,20:00,Apple,iPhone 16 Pro,Flagship,128GB,White,New,1,999.0,0,999.0,Mobile Pay,In-Store
+PHN-2139,2026-11-14,18:27,Vivo,V40 5G,Mid-Range,256GB,Titanium Gray,New,1,479.0,0,479.0,Cash,In-Store
+PHN-2140,2026-11-14,13:05,Google,Pixel 9 Pro,Flagship,256GB,Blue,New,1,1099.0,0,1099.0,Card,In-Store
+PHN-2141,2026-11-14,09:37,Google,Pixel 9 Pro,Flagship,256GB,Titanium Gray,New,1,1099.0,0,1099.0,Mobile Pay,In-Store
+PHN-2142,2026-11-14,10:10,Apple,iPhone 16 Pro,Flagship,512GB,Green,New,1,1199.0,0,1199.0,Installment,In-Store
+PHN-2143,2026-11-14,18:16,Samsung,Galaxy A56 5G,Mid-Range,128GB,Green,New,1,449.0,0,449.0,Mobile Pay,In-Store
+PHN-2144,2026-11-15,19:59,Apple,iPhone 16 Pro Max,Flagship,1TB,Titanium Gray,Refurbished,1,1199.2,0,1199.2,Installment,Online
+PHN-2145,2026-11-15,18:15,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,Silver,New,1,329.0,0,329.0,Mobile Pay,Online
+PHN-2146,2026-11-15,18:12,Apple,iPhone 16 Pro Max,Flagship,512GB,Black,Refurbished,1,1039.2,0,1039.2,Installment,In-Store
+PHN-2147,2026-11-15,10:09,Apple,iPhone 16 Pro Max,Flagship,1TB,Blue,New,1,1499.0,0,1499.0,Card,Online
+PHN-2148,2026-11-15,11:12,Apple,iPhone 16,Standard,256GB,Black,New,1,899.0,5,854.05,Cash,In-Store
+PHN-2149,2026-11-15,12:36,Google,Pixel 9,Standard,128GB,Silver,New,1,799.0,0,799.0,Card,In-Store
+PHN-2150,2026-11-15,14:23,Apple,iPhone 15,Standard,256GB,Silver,Refurbished,1,639.2,0,639.2,Cash,In-Store
+PHN-2151,2026-11-15,15:24,Samsung,Galaxy A56 5G,Mid-Range,256GB,Green,New,1,549.0,5,521.55,Mobile Pay,In-Store
+PHN-2152,2026-11-15,19:22,Samsung,Galaxy A56 5G,Mid-Range,128GB,Black,New,1,449.0,0,449.0,Installment,Online
+PHN-2153,2026-11-15,20:48,Apple,iPhone 16,Standard,128GB,White,New,1,799.0,5,759.05,Card,In-Store
+PHN-2154,2026-11-15,17:23,Samsung,Galaxy A56 5G,Mid-Range,128GB,White,Refurbished,1,359.2,0,359.2,Card,Online
+PHN-2155,2026-11-15,14:42,Samsung,Galaxy A36 5G,Budget,128GB,White,New,1,349.0,0,349.0,Card,In-Store
+PHN-2156,2026-11-15,15:29,Apple,iPhone 16,Standard,256GB,Silver,New,1,899.0,0,899.0,Card,In-Store
+PHN-2157,2026-11-16,10:52,Samsung,Galaxy S25 Ultra,Flagship,512GB,Silver,Refurbished,1,1119.2,0,1119.2,Card,Online
+PHN-2158,2026-11-16,09:07,Samsung,Galaxy S25 Ultra,Flagship,1TB,White,New,1,1599.0,5,1519.05,Mobile Pay,In-Store
+PHN-2159,2026-11-16,13:43,Vivo,V40 5G,Mid-Range,256GB,White,New,1,479.0,10,431.1,Cash,In-Store
+PHN-2160,2026-11-16,09:19,Samsung,Galaxy A56 5G,Mid-Range,256GB,Green,New,2,549.0,0,1098.0,Card,In-Store
+PHN-2161,2026-11-16,15:33,Vivo,V40 5G,Mid-Range,512GB,Silver,New,1,579.0,0,579.0,Card,In-Store
+PHN-2162,2026-11-16,19:31,Samsung,Galaxy A56 5G,Mid-Range,256GB,Titanium Gray,New,1,549.0,5,521.55,Card,Online
+PHN-2163,2026-11-16,10:16,Samsung,Galaxy S25,Standard,128GB,Silver,New,1,799.0,5,759.05,Mobile Pay,Online
+PHN-2164,2026-11-17,16:26,Apple,iPhone 16 Pro Max,Flagship,512GB,Blue,New,1,1299.0,5,1234.05,Card,In-Store
+PHN-2165,2026-11-17,09:02,Samsung,Galaxy S25,Standard,256GB,Silver,New,2,899.0,0,1798.0,Card,Online
+PHN-2166,2026-11-17,17:20,Vivo,V40 5G,Mid-Range,256GB,White,New,1,479.0,0,479.0,Mobile Pay,In-Store
+PHN-2167,2026-11-17,19:18,Apple,iPhone 16,Standard,256GB,Black,New,1,899.0,0,899.0,Card,In-Store
+PHN-2168,2026-11-17,09:47,Apple,iPhone 16 Pro Max,Flagship,256GB,Blue,New,1,1199.0,0,1199.0,Cash,In-Store
+PHN-2169,2026-11-17,13:25,Samsung,Galaxy S25 Ultra,Flagship,256GB,Blue,New,1,1299.0,10,1169.1,Mobile Pay,In-Store
+PHN-2170,2026-11-17,09:05,Samsung,Galaxy S25 Ultra,Flagship,256GB,Blue,New,1,1299.0,0,1299.0,Installment,In-Store
+PHN-2171,2026-11-17,15:09,Google,Pixel 9,Standard,128GB,Silver,New,1,799.0,5,759.05,Card,In-Store
+PHN-2172,2026-11-17,19:43,Apple,iPhone 16 Pro Max,Flagship,1TB,Black,New,1,1499.0,10,1349.1,Card,In-Store
+PHN-2173,2026-11-18,14:31,Vivo,V40 5G,Mid-Range,256GB,White,New,1,479.0,0,479.0,Mobile Pay,In-Store
+PHN-2174,2026-11-18,20:31,Xiaomi,Xiaomi 15,Flagship,512GB,Blue,New,1,999.0,5,949.05,Card,Wholesale
+PHN-2175,2026-11-18,12:46,OPPO,Reno 13 5G,Mid-Range,256GB,Blue,New,1,499.0,0,499.0,Cash,Online
+PHN-2176,2026-11-18,18:22,Samsung,Galaxy A56 5G,Mid-Range,256GB,Blue,New,1,549.0,10,494.1,Mobile Pay,In-Store
+PHN-2177,2026-11-18,19:42,Xiaomi,Redmi 14C,Budget,128GB,White,New,2,149.0,0,298.0,Cash,Online
+PHN-2178,2026-11-18,11:46,Apple,iPhone 15,Standard,128GB,Blue,New,1,699.0,0,699.0,Cash,In-Store
+PHN-2179,2026-11-18,17:50,Apple,iPhone 15,Standard,128GB,Black,New,1,699.0,0,699.0,Mobile Pay,In-Store
+PHN-2180,2026-11-18,15:54,Samsung,Galaxy S25 Ultra,Flagship,1TB,Green,New,1,1599.0,0,1599.0,Installment,In-Store
+PHN-2181,2026-11-18,17:48,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,White,New,1,429.0,0,429.0,Mobile Pay,In-Store
+PHN-2182,2026-11-18,11:52,Apple,iPhone 15,Standard,256GB,Black,New,1,799.0,5,759.05,Card,Online
+PHN-2183,2026-11-18,11:12,Apple,iPhone 16,Standard,128GB,Blue,New,1,799.0,0,799.0,Cash,Wholesale
+PHN-2184,2026-11-18,17:19,Vivo,V40 5G,Mid-Range,256GB,Titanium Gray,Refurbished,2,383.2,10,689.76,Card,In-Store
+PHN-2185,2026-11-18,14:42,OPPO,Reno 13 5G,Mid-Range,256GB,Black,New,2,499.0,10,898.2,Installment,In-Store
+PHN-2186,2026-11-19,19:18,Apple,iPhone 15,Standard,128GB,Titanium Gray,New,1,699.0,0,699.0,Mobile Pay,In-Store
+PHN-2187,2026-11-19,16:10,Samsung,Galaxy A36 5G,Budget,128GB,Silver,New,2,349.0,0,698.0,Mobile Pay,Online
+PHN-2188,2026-11-19,15:29,Apple,iPhone 16,Standard,256GB,White,Refurbished,1,719.2,5,683.24,Mobile Pay,In-Store
+PHN-2189,2026-11-19,09:41,Apple,iPhone 16,Standard,128GB,White,New,1,799.0,0,799.0,Cash,In-Store
+PHN-2190,2026-11-19,10:15,Apple,iPhone 15,Standard,256GB,Blue,Refurbished,1,639.2,5,607.24,Card,In-Store
+PHN-2191,2026-11-19,14:32,Apple,iPhone 15,Standard,256GB,Silver,New,1,799.0,10,719.1,Mobile Pay,In-Store
+PHN-2192,2026-11-20,16:32,OPPO,Reno 13 5G,Mid-Range,512GB,Black,New,2,599.0,0,1198.0,Card,Online
+PHN-2193,2026-11-20,15:19,Google,Pixel 9 Pro,Flagship,256GB,Blue,New,1,1099.0,0,1099.0,Card,Online
+PHN-2194,2026-11-20,10:20,Xiaomi,Xiaomi 15,Flagship,512GB,Green,New,1,999.0,0,999.0,Installment,Online
+PHN-2195,2026-11-20,17:10,Vivo,V40 5G,Mid-Range,256GB,Blue,New,1,479.0,0,479.0,Card,In-Store
+PHN-2196,2026-11-20,14:11,Samsung,Galaxy S25 Ultra,Flagship,512GB,Green,New,1,1399.0,0,1399.0,Mobile Pay,Online
+PHN-2197,2026-11-20,12:20,Apple,iPhone 16,Standard,256GB,Green,New,1,899.0,0,899.0,Mobile Pay,In-Store
+PHN-2198,2026-11-20,09:47,Apple,iPhone 16 Pro,Flagship,256GB,White,Refurbished,1,879.2,10,791.28,Installment,In-Store
+PHN-2199,2026-11-20,15:11,Apple,iPhone 15,Standard,128GB,Silver,New,1,699.0,0,699.0,Card,Online
+PHN-2200,2026-11-21,20:04,Apple,iPhone 16 Pro,Flagship,256GB,Black,New,2,1099.0,0,2198.0,Card,In-Store
+PHN-2201,2026-11-21,12:31,Apple,iPhone 16 Pro Max,Flagship,512GB,Green,New,3,1299.0,0,3897.0,Installment,Online
+PHN-2202,2026-11-21,15:12,Samsung,Galaxy A56 5G,Mid-Range,256GB,Black,New,2,549.0,0,1098.0,Cash,In-Store
+PHN-2203,2026-11-21,20:36,Apple,iPhone 15,Standard,128GB,Silver,New,1,699.0,0,699.0,Mobile Pay,In-Store
+PHN-2204,2026-11-21,16:45,Samsung,Galaxy A56 5G,Mid-Range,128GB,Black,New,2,449.0,0,898.0,Card,In-Store
+PHN-2205,2026-11-21,16:19,Apple,iPhone 16,Standard,128GB,Black,New,1,799.0,0,799.0,Card,In-Store
+PHN-2206,2026-11-21,16:30,Xiaomi,Xiaomi 15,Flagship,512GB,White,New,3,999.0,0,2997.0,Card,In-Store
+PHN-2207,2026-11-21,16:35,Apple,iPhone 16,Standard,128GB,Titanium Gray,New,1,799.0,0,799.0,Card,In-Store
+PHN-2208,2026-11-21,20:41,Apple,iPhone 16,Standard,128GB,Blue,New,1,799.0,0,799.0,Card,In-Store
+PHN-2209,2026-11-21,17:48,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Green,New,1,429.0,0,429.0,Cash,Online
+PHN-2210,2026-11-22,16:48,Samsung,Galaxy A56 5G,Mid-Range,128GB,White,New,2,449.0,0,898.0,Card,In-Store
+PHN-2211,2026-11-22,15:14,Apple,iPhone 15,Standard,256GB,Green,New,2,799.0,0,1598.0,Card,In-Store
+PHN-2212,2026-11-22,14:28,Samsung,Galaxy A56 5G,Mid-Range,256GB,Green,New,1,549.0,0,549.0,Card,In-Store
+PHN-2213,2026-11-22,11:48,Xiaomi,Xiaomi 15,Flagship,256GB,Black,New,2,899.0,5,1708.1,Mobile Pay,In-Store
+PHN-2214,2026-11-22,17:08,OPPO,Reno 13 5G,Mid-Range,256GB,Silver,New,1,499.0,0,499.0,Card,In-Store
+PHN-2215,2026-11-23,09:07,Samsung,Galaxy A56 5G,Mid-Range,256GB,Silver,New,1,549.0,0,549.0,Installment,In-Store
+PHN-2216,2026-11-23,09:08,Apple,iPhone 16,Standard,256GB,Black,New,1,899.0,5,854.05,Mobile Pay,In-Store
+PHN-2217,2026-11-23,17:01,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,White,New,1,329.0,0,329.0,Mobile Pay,In-Store
+PHN-2218,2026-11-23,19:48,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,Black,New,1,329.0,0,329.0,Mobile Pay,In-Store
+PHN-2219,2026-11-23,16:28,Apple,iPhone 16,Standard,128GB,Black,New,1,799.0,0,799.0,Installment,In-Store
+PHN-2220,2026-11-23,12:37,Google,Pixel 9 Pro,Flagship,256GB,Blue,New,1,1099.0,5,1044.05,Card,Online
+PHN-2221,2026-11-23,19:33,Samsung,Galaxy S25,Standard,256GB,Silver,New,1,899.0,0,899.0,Installment,In-Store
+PHN-2222,2026-11-23,19:23,Xiaomi,Redmi Note 14 Pro,Mid-Range,256GB,Silver,New,1,429.0,0,429.0,Mobile Pay,Online
+PHN-2223,2026-11-23,13:00,Apple,iPhone 16,Standard,128GB,Silver,Refurbished,1,639.2,0,639.2,Mobile Pay,In-Store
+PHN-2224,2026-11-24,18:24,Apple,iPhone 15,Standard,256GB,Green,New,1,799.0,5,759.05,Installment,In-Store
+PHN-2225,2026-11-24,09:37,Vivo,V40 5G,Mid-Range,256GB,Silver,New,1,479.0,0,479.0,Mobile Pay,In-Store
+PHN-2226,2026-11-24,20:50,Samsung,Galaxy A36 5G,Budget,256GB,Blue,New,1,449.0,0,449.0,Card,Online
+PHN-2227,2026-11-24,16:18,Xiaomi,Redmi Note 14 Pro,Mid-Range,128GB,Green,New,1,329.0,0,329.0,Mobile Pay,In-Store
+PHN-2228,2026-11-24,20:51,Xiaomi,Xiaomi 15,Flagship,512GB,White,New,1,999.0,0,999.0,Card,In-Store
+PHN-2229,2026-11-24,17:49,Apple,iPhone 16,Standard,128GB,Black,New,1,799.0,5,759.05,Card,Wholesale
+PHN-2230,2026-11-24,20:37,Samsung,Galaxy S25,Standard,128GB,Titanium Gray,New,1,799.0,10,719.1,Installment,In-Store
+PHN-2231,2026-11-24,11:46,Xiaomi,Redmi 14C,Budget,128GB,Titanium Gray,Refurbished,2,119.2,5,226.48,Mobile Pay,Online
+PHN-2232,2026-11-24,11:46,Xiaomi,Xiaomi 15,Flagship,512GB,Black,Refurbished,2,799.2,0,1598.4,Card,Wholesale
+PHN-2233,2026-11-24,20:39,Apple,iPhone 16 Pro Max,Flagship,512GB,Blue,New,1,1299.0,0,1299.0,Card,In-Store
+PHN-2234,2026-11-24,10:27,Apple,iPhone 16 Pro Max,Flagship,1TB,White,New,1,1499.0,0,1499.0,Mobile Pay,In-Store
+PHN-2235,2026-11-24,11:01,Apple,iPhone 15,Standard,128GB,Silver,New,1,699.0,5,664.05,Mobile Pay,Online
+PHN-2236,2026-11-24,16:46,Vivo,V40 5G,Mid-Range,256GB,White,New,1,479.0,0,479.0,Installment,In-Store
+PHN-2237,2026-11-24,17:56,Samsung,Galaxy S25,Standard,128GB,Silver,New,1,799.0,0,799.0,Card,In-Store
+PHN-2238,2026-11-24,12:02,Apple,iPhone 16,Standard,128GB,Titanium Gray,New,1,799.0,0,799.0,Card,In-Store
+PHN-2239,2026-11-25,14:28,Apple,iPhone 15,Standard,256GB,White,New,1,799.0,0,799.0,Card,Online
+PHN-2240,2026-11-25,10:06,Apple,iPhone 16,Standard,256GB,White,New,1,899.0,5,854.05,Card,In-Store
+PHN-2241,2026-11-25,14:14,Samsung,Galaxy S25 Ultra,Flagship,256GB,Green,New,1,1299.0,0,1299.0,Card,Online
+PHN-2242,2026-11-25,17:05,Apple,iPhone 16,Standard,128GB,Blue,Refurbished,1,639.2,0,639.2,Card,In-Store
+PHN-2243,2026-11-25,16:31,Google,Pixel 9 Pro,Flagship,128GB,Green,New,1,999.0,0,999.0,Mobile Pay,In-Store
+PHN-2244,2026-11-25,20:21,Samsung,Galaxy S25 Ultra,Flagship,512GB,Green,Refurbished,1,1119.2,10,1007.28,Card,In-Store
+PHN-2245,2026-11-25,19:15,Apple,iPhone 16,Standard,256GB,Green,New,1,899.0,0,899.0,Card,In-Store
+PHN-2246,2026-11-25,17:33,Vivo,V40 5G,Mid-Range,256GB,White,New,3,479.0,0,1437.0,Card,Wholesale
+PHN-2247,2026-11-25,13:17,Apple,iPhone 15,Standard,256GB,White,New,3,799.0,10,2157.3,Mobile Pay,In-Store
+PHN-2248,2026-11-25,15:54,OPPO,Reno 13 5G,Mid-Range,256GB,Black,New,1,499.0,0,499.0,Card,Wholesale
+PHN-2249,2026-11-25,18:58,Apple,iPhone 16 Pro Max,Flagship,1TB,Blue,New,1,1499.0,0,1499.0,Cash,Online
+PHN-2250,2026-11-26,11:52,Xiaomi,Xiaomi 15,Flagship,256GB,Black,New,1,899.0,5,854.05,Card,In-Store
+PHN-2251,2026-11-26,17:00,Samsung,Galaxy S25,Standard,128GB,Green,Refurbished,1,639.2,0,639.2,Card,Online
+PHN-2252,2026-11-26,13:07,Samsung,Galaxy S25 Ultra,Flagship,512GB,Green,New,1,1399.0,0,1399.0,Installment,Online
+PHN-2253,2026-11-26,11:45,Apple,iPhone 16 Pro Max,Flagship,1TB,Green,New,3,1499.0,0,4497.0,Cash,Online
+PHN-2254,2026-11-26,15:40,Apple,iPhone 16 Pro Max,Flagship,512GB,Titanium Gray,Refurbished,1,1039.2,0,1039.2,Installment,In-Store
+PHN-2255,2026-11-26,20:22,Apple,iPhone 15,Standard,128GB,Blue,New,1,699.0,0,699.0,Card,In-Store
+PHN-2256,2026-11-26,16:30,Vivo,V40 5G,Mid-Range,256GB,Titanium Gray,Refurbished,3,383.2,5,1092.12,Installment,In-Store
+PHN-2257,2026-11-26,12:03,Samsung,Galaxy A36 5G,Budget,128GB,Titanium Gray,New,1,349.0,5,331.55,Card,In-Store
+PHN-2258,2026-11-26,14:32,Apple,iPhone 15,Standard,128GB,Green,New,1,699.0,0,699.0,Mobile Pay,Online
+PHN-2259,2026-11-26,15:05,Samsung,Galaxy A36 5G,Budget,128GB,Green,New,1,349.0,0,349.0,Cash,In-Store
+PHN-2260,2026-11-26,09:11,Apple,iPhone 16,Standard,256GB,Silver,New,1,899.0,0,899.0,Cash,In-Store
+PHN-2261,2026-11-26,19:53,Apple,iPhone 16 Pro,Flagship,512GB,Blue,New,1,1199.0,0,1199.0,Installment,Online
+PHN-2262,2026-11-27,19:38,Apple,iPhone 15,Standard,128GB,Silver,New,1,699.0,0,699.0,Installment,In-Store
+PHN-2263,2026-11-27,15:17,Google,Pixel 9,Standard,256GB,Black,New,1,899.0,0,899.0,Mobile Pay,In-Store
+PHN-2264,2026-11-27,11:00,Samsung,Galaxy S25,Standard,128GB,Titanium Gray,New,1,799.0,0,799.0,Card,In-Store
+PHN-2265,2026-11-27,17:58,Apple,iPhone 16,Standard,256GB,White,New,3,899.0,0,2697.0,Installment,In-Store
+PHN-2266,2026-11-27,19:40,Vivo,V40 5G,Mid-Range,512GB,Green,New,2,579.0,0,1158.0,Mobile Pay,Wholesale
+PHN-2267,2026-11-27,11:16,Xiaomi,Redmi 14C,Budget,128GB,Titanium Gray,New,1,149.0,0,149.0,Mobile Pay,In-Store
+PHN-2268,2026-11-27,20:34,Apple,iPhone 15,Standard,128GB,Blue,New,1,699.0,0,699.0,Mobile Pay,In-Store
+PHN-2269,2026-11-27,19:59,OnePlus,OnePlus 13,Flagship,256GB,White,New,1,899.0,0,899.0,Mobile Pay,Online
+PHN-2270,2026-11-27,16:35,OnePlus,OnePlus 13,Flagship,256GB,Black,Refurbished,1,719.2,10,647.28,Card,In-Store
+PHN-2271,2026-11-28,09:56,Samsung,Galaxy S25 Ultra,Flagship,1TB,Green,New,1,1599.0,5,1519.05,Mobile Pay,In-Store
+PHN-2272,2026-11-28,12:52,Samsung,Galaxy A36 5G,Budget,256GB,Silver,New,1,449.0,10,404.1,Mobile Pay,Online
+PHN-2273,2026-11-28,17:38,Samsung,Galaxy S25 Ultra,Flagship,1TB,Blue,New,1,1599.0,0,1599.0,Card,In-Store
+PHN-2274,2026-11-28,09:11,Apple,iPhone 16,Standard,128GB,White,New,1,799.0,0,799.0,Mobile Pay,In-Store
+PHN-2275,2026-11-28,20:40,Apple,iPhone 16 Pro Max,Flagship,512GB,White,New,1,1299.0,0,1299.0,Cash,Online
+PHN-2276,2026-11-28,11:29,Apple,iPhone 16,Standard,256GB,Green,New,1,899.0,10,809.1,Mobile Pay,In-Store
+PHN-2277,2026-11-28,11:12,Apple,iPhone 16,Standard,128GB,Black,New,1,799.0,0,799.0,Card,In-Store
+PHN-2278,2026-11-28,10:39,Samsung,Galaxy S25 Ultra,Flagship,512GB,Silver,New,1,1399.0,0,1399.0,Mobile Pay,In-Store
+PHN-2279,2026-11-28,13:11,Apple,iPhone 16 Pro,Flagship,128GB,Silver,Refurbished,1,799.2,0,799.2,Card,In-Store
+PHN-2280,2026-11-28,09:54,Vivo,V40 5G,Mid-Range,256GB,Green,New,1,479.0,0,479.0,Installment,In-Store
+PHN-2281,2026-11-28,18:32,Apple,iPhone 16 Pro,Flagship,256GB,Green,New,1,1099.0,0,1099.0,Installment,In-Store
+PHN-2282,2026-11-28,17:23,Samsung,Galaxy A36 5G,Budget,128GB,Black,New,1,349.0,5,331.55,Card,In-Store
+PHN-2283,2026-11-28,12:57,Samsung,Galaxy S25 Ultra,Flagship,256GB,White,New,1,1299.0,0,1299.0,Mobile Pay,In-Store
+PHN-2284,2026-11-28,20:24,Samsung,Galaxy S25 Ultra,Flagship,512GB,White,New,1,1399.0,0,1399.0,Installment,In-Store
+PHN-2285,2026-11-28,15:38,Samsung,Galaxy S25 Ultra,Flagship,512GB,Titanium Gray,New,1,1399.0,0,1399.0,Cash,Online
+PHN-2286,2026-11-29,10:05,Google,Pixel 9,Standard,128GB,Titanium Gray,New,1,799.0,0,799.0,Mobile Pay,In-Store
+PHN-2287,2026-11-29,19:08,Apple,iPhone 16,Standard,256GB,Blue,New,1,899.0,0,899.0,Installment,In-Store
+PHN-2288,2026-11-29,15:08,Apple,iPhone 16 Pro Max,Flagship,1TB,Blue,New,1,1499.0,5,1424.05,Card,Online
+PHN-2289,2026-11-29,10:22,OPPO,Reno 13 5G,Mid-Range,512GB,Blue,New,3,599.0,5,1707.15,Card,In-Store
+PHN-2290,2026-11-29,18:31,Google,Pixel 9,Standard,128GB,White,New,1,799.0,0,799.0,Card,Online
+PHN-2291,2026-11-29,10:50,Apple,iPhone 16,Standard,128GB,Titanium Gray,New,1,799.0,0,799.0,Card,In-Store
+PHN-2292,2026-11-29,16:36,Samsung,Galaxy S25,Standard,128GB,Black,New,1,799.0,0,799.0,Cash,In-Store
+PHN-2293,2026-11-29,17:09,Apple,iPhone 16 Pro,Flagship,128GB,Green,New,1,999.0,0,999.0,Mobile Pay,Online
+PHN-2294,2026-11-29,18:25,Apple,iPhone 16 Pro Max,Flagship,1TB,Titanium Gray,New,1,1499.0,0,1499.0,Cash,Online
+PHN-2295,2026-11-30,18:27,Google,Pixel 9 Pro,Flagship,256GB,Green,New,1,1099.0,0,1099.0,Card,In-Store
+PHN-2296,2026-11-30,17:22,Samsung,Galaxy S25 Ultra,Flagship,1TB,Silver,New,1,1599.0,0,1599.0,Cash,In-Store
+PHN-2297,2026-11-30,15:15,Samsung,Galaxy A36 5G,Budget,128GB,Black,New,1,349.0,0,349.0,Mobile Pay,In-Store
+PHN-2298,2026-11-30,13:39,Vivo,V40 5G,Mid-Range,512GB,Titanium Gray,New,3,579.0,0,1737.0,Mobile Pay,In-Store
+PHN-2299,2026-11-30,10:07,Apple,iPhone 16,Standard,128GB,Green,New,3,799.0,0,2397.0,Cash,In-Store
+PHN-2300,2026-11-30,13:07,Apple,iPhone 16 Pro Max,Flagship,512GB,Silver,New,1,1299.0,0,1299.0,Installment,Online

@@ -105,3 +105,8 @@ node_modules/
 frontend/dist/
 frontend/.vite/
 frontend/*.local
+
+.git
+.github
+.pytest_cache/
+.DS_Store
