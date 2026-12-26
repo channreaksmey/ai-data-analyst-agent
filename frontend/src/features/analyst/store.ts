@@ -3,7 +3,9 @@ import { defineStore } from 'pinia'
 import type { AnalysisResult, AnalysisSession } from './types'
 import type { ChartType } from '@/features/visualizations/types'
 import { useDatasetStore } from '@/features/datasets/store'
-import { generateMockAnalysis } from '@/services/mock/mockAnalyst'
+import { useSettingsStore } from '@/features/settings/store'
+import { USE_MOCK_API } from '@/services/http'
+import { queryAnalysis } from './api'
 
 const STORAGE_KEY = 'ai-analyst:sessions:v1'
 
@@ -22,10 +24,12 @@ function loadSaved(): AnalysisSession[] {
 
 export const useAnalystStore = defineStore('analyst', () => {
   const datasetStore = useDatasetStore()
+  const settingsStore = useSettingsStore()
 
   const sessions = ref<AnalysisSession[]>(loadSaved())
   const activeSessionId = ref<string | null>(null)
   const inspectorTab = ref<InspectorTab>('charts')
+  const highlightedChartId = ref<string | null>(null)
   const isAnalyzing = ref(false)
   const analysisStage = ref('')
   let requestCounter = 0
@@ -80,12 +84,21 @@ export const useAnalystStore = defineStore('analyst', () => {
   }
 
   function selectResult(resultId: string | null) {
+    highlightedChartId.value = null
     if (activeSession.value) {
       activeSession.value.activeResultId = resultId
     }
     if (resultId) {
       inspectorTab.value = 'charts'
     }
+  }
+
+  function highlightOverviewChart(chartId: string) {
+    if (activeSession.value) {
+      activeSession.value.activeResultId = null
+    }
+    inspectorTab.value = 'charts'
+    highlightedChartId.value = chartId
   }
 
   function setActiveChartType(type: ChartType) {
@@ -125,27 +138,50 @@ export const useAnalystStore = defineStore('analyst', () => {
     isAnalyzing.value = true
     analysisStage.value = 'Planning query'
 
-    await new Promise((resolve) => setTimeout(resolve, 320))
-    if (currentRequest !== requestCounter) return
-    analysisStage.value = 'Running calculation'
+    try {
+      if (USE_MOCK_API) {
+        await new Promise((resolve) => setTimeout(resolve, 320))
+        if (currentRequest !== requestCounter) return
+        analysisStage.value = 'Running calculation'
+        await new Promise((resolve) => setTimeout(resolve, 360))
+        if (currentRequest !== requestCounter) return
+      } else {
+        analysisStage.value = 'Running calculation'
+      }
 
-    await new Promise((resolve) => setTimeout(resolve, 360))
-    if (currentRequest !== requestCounter) return
+      const result = await queryAnalysis({
+        dataset,
+        prompt: trimmed,
+        model: settingsStore.model,
+        sessionId: session.id,
+      })
+      if (currentRequest !== requestCounter) return
 
-    const result = generateMockAnalysis(dataset, trimmed)
-    session.messages.push({
-      id: crypto.randomUUID(),
-      role: 'assistant',
-      content: result.summary,
-      createdAt: new Date().toISOString(),
-      result,
-    })
-    session.activeResultId = result.id
-    session.updatedAt = new Date().toISOString()
-    inspectorTab.value = 'charts'
-
-    isAnalyzing.value = false
-    analysisStage.value = ''
+      session.messages.push({
+        id: crypto.randomUUID(),
+        role: 'assistant',
+        content: result.summary,
+        createdAt: new Date().toISOString(),
+        result,
+      })
+      session.activeResultId = result.id
+      session.updatedAt = new Date().toISOString()
+      inspectorTab.value = 'charts'
+    } catch (error) {
+      if (currentRequest !== requestCounter) return
+      const message = error instanceof Error ? error.message : 'Analysis request failed.'
+      session.messages.push({
+        id: crypto.randomUUID(),
+        role: 'assistant',
+        content: message,
+        createdAt: new Date().toISOString(),
+      })
+    } finally {
+      if (currentRequest === requestCounter) {
+        isAnalyzing.value = false
+        analysisStage.value = ''
+      }
+    }
   }
 
   function deleteSession(sessionId: string) {
@@ -168,11 +204,13 @@ export const useAnalystStore = defineStore('analyst', () => {
     activeSession,
     activeResult,
     inspectorTab,
+    highlightedChartId,
     isAnalyzing,
     analysisStage,
     startNewSession,
     openSession,
     selectResult,
+    highlightOverviewChart,
     setActiveChartType,
     sendPrompt,
     deleteSession,

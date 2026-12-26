@@ -1,17 +1,48 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import { BarChart3, BookmarkPlus, LayoutGrid, Pin, Search, Table2 } from 'lucide-vue-next'
+import { computed, nextTick, ref, watch } from 'vue'
+import { BookmarkPlus, LayoutGrid, Maximize2, Minimize2, Pin, Search } from 'lucide-vue-next'
 import ChartCard from '@/features/visualizations/ChartCard.vue'
 import type { ChartType } from '@/features/visualizations/types'
 import { useAnalystStore } from '../store'
 import { useDatasetStore } from '@/features/datasets/store'
 import { useReportStore } from '@/features/reports/store'
 
+const props = defineProps<{
+  isExpanded?: boolean
+}>()
+
+const emit = defineEmits<{
+  toggleExpand: []
+}>()
+
 const analystStore = useAnalystStore()
 const datasetStore = useDatasetStore()
 const reportStore = useReportStore()
 
 const searchQuery = ref('')
+const wideChartIds = ref<Record<string, boolean>>({})
+const chartScrollArea = ref<HTMLDivElement | null>(null)
+
+watch(
+  () => analystStore.highlightedChartId,
+  async (chartId) => {
+    if (!chartId) return
+    await nextTick()
+    const target = chartScrollArea.value?.querySelector(`[data-chart-id="${chartId}"]`)
+    target?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+  },
+)
+
+function isChartWide(chartId: string, index: number): boolean {
+  if (chartId in wideChartIds.value) {
+    return wideChartIds.value[chartId]
+  }
+  return index === 0
+}
+
+function toggleChartWide(chartId: string, index: number) {
+  wideChartIds.value[chartId] = !isChartWide(chartId, index)
+}
 
 function updateOverviewChartType(chartId: string, type: ChartType) {
   const chart = datasetStore.activeDataset?.overviewCharts.find((c) => c.id === chartId)
@@ -51,111 +82,136 @@ const columnKindClass: Record<string, string> = {
 
 <template>
   <section class="flex h-full flex-col bg-canvas">
-    <div class="flex h-12 shrink-0 items-center justify-between border-b border-border bg-surface px-4">
-      <div class="flex items-center gap-1">
+    <div class="flex h-12 shrink-0 items-center justify-between border-b border-border bg-canvas px-6">
+      <div class="flex h-full items-center gap-6">
         <button
           type="button"
           :class="[
-            'flex h-8 cursor-pointer items-center gap-1.5 rounded-lg px-3 text-[12.5px] font-medium transition-colors',
+            'relative flex h-full cursor-pointer items-center text-[13.5px] transition-colors',
             analystStore.inspectorTab === 'charts'
-              ? 'bg-primary-soft text-primary'
-              : 'text-muted hover:bg-canvas hover:text-ink',
+              ? 'font-semibold text-primary'
+              : 'font-medium text-muted hover:text-ink',
           ]"
           @click="analystStore.inspectorTab = 'charts'"
         >
-          <BarChart3 class="size-3.5" />
           <span>Charts</span>
+          <span
+            v-if="analystStore.inspectorTab === 'charts'"
+            class="absolute right-0 bottom-0 left-0 h-[2.5px] rounded-full bg-primary"
+          />
         </button>
 
         <button
           type="button"
           :class="[
-            'flex h-8 cursor-pointer items-center gap-1.5 rounded-lg px-3 text-[12.5px] font-medium transition-colors',
+            'relative flex h-full cursor-pointer items-center text-[13.5px] transition-colors',
             analystStore.inspectorTab === 'data'
-              ? 'bg-primary-soft text-primary'
-              : 'text-muted hover:bg-canvas hover:text-ink',
+              ? 'font-semibold text-primary'
+              : 'font-medium text-muted hover:text-ink',
           ]"
           @click="analystStore.inspectorTab = 'data'"
         >
-          <Table2 class="size-3.5" />
           <span>Data</span>
+          <span
+            v-if="analystStore.inspectorTab === 'data'"
+            class="absolute right-0 bottom-0 left-0 h-[2.5px] rounded-full bg-primary"
+          />
         </button>
       </div>
 
-      <div
-        v-if="analystStore.inspectorTab === 'charts' && analystStore.activeResult && datasetStore.activeDataset"
-        class="flex items-center gap-1.5"
-      >
-        <button
-          type="button"
-          class="flex h-7 cursor-pointer items-center gap-1 rounded-lg border border-border bg-surface px-2.5 text-[12px] font-medium text-ink transition-colors hover:bg-canvas"
-          @click="analystStore.selectResult(null)"
-        >
-          <LayoutGrid class="size-3.5" />
-          <span>All charts</span>
-        </button>
+      <div class="flex items-center gap-1.5">
+        <template v-if="analystStore.inspectorTab === 'charts' && analystStore.activeResult && datasetStore.activeDataset">
+          <button
+            type="button"
+            class="flex h-7 cursor-pointer items-center gap-1 rounded-lg border border-border bg-surface px-2.5 text-[12px] font-medium text-ink transition-colors hover:bg-canvas"
+            @click="analystStore.selectResult(null)"
+          >
+            <LayoutGrid class="size-3.5" />
+            <span>All charts</span>
+          </button>
+
+          <button
+            type="button"
+            :disabled="isActiveChartSaved"
+            :class="[
+              'flex h-7 cursor-pointer items-center gap-1 rounded-lg border px-2.5 text-[12px] font-medium transition-colors',
+              isActiveChartSaved
+                ? 'cursor-default border-border bg-canvas text-muted'
+                : 'border-border bg-surface text-ink hover:bg-canvas',
+            ]"
+            @click="saveActiveChartToGrid"
+          >
+            <BookmarkPlus class="size-3.5" />
+            <span>{{ isActiveChartSaved ? 'Saved' : 'Save' }}</span>
+          </button>
+
+          <button
+            type="button"
+            :class="[
+              'flex h-7 cursor-pointer items-center gap-1 rounded-lg border px-2.5 text-[12px] font-medium transition-colors',
+              reportStore.isPinned(analystStore.activeResult.id)
+                ? 'border-primary/40 bg-primary-soft text-primary'
+                : 'border-border bg-surface text-ink hover:bg-canvas',
+            ]"
+            @click="reportStore.togglePin(analystStore.activeResult, datasetStore.activeDataset.name)"
+          >
+            <Pin class="size-3.5" />
+            <span>{{ reportStore.isPinned(analystStore.activeResult.id) ? 'Pinned' : 'Pin' }}</span>
+          </button>
+        </template>
 
         <button
           type="button"
-          :disabled="isActiveChartSaved"
-          :class="[
-            'flex h-7 cursor-pointer items-center gap-1 rounded-lg border px-2.5 text-[12px] font-medium transition-colors',
-            isActiveChartSaved
-              ? 'border-border bg-canvas text-muted cursor-default'
-              : 'border-border bg-surface text-ink hover:bg-canvas',
-          ]"
-          @click="saveActiveChartToGrid"
+          :title="props.isExpanded ? 'Restore split view' : 'Expand full width'"
+          :aria-label="props.isExpanded ? 'Restore split view' : 'Expand full width'"
+          class="hidden size-7 cursor-pointer items-center justify-center rounded-lg border border-border bg-surface text-muted transition-colors hover:bg-canvas hover:text-ink lg:flex"
+          @click="emit('toggleExpand')"
         >
-          <BookmarkPlus class="size-3.5" />
-          <span>{{ isActiveChartSaved ? 'Saved' : 'Save' }}</span>
-        </button>
-
-        <button
-          type="button"
-          :class="[
-            'flex h-7 cursor-pointer items-center gap-1 rounded-lg border px-2.5 text-[12px] font-medium transition-colors',
-            reportStore.isPinned(analystStore.activeResult.id)
-              ? 'border-primary/40 bg-primary-soft text-primary'
-              : 'border-border bg-surface text-ink hover:bg-canvas',
-          ]"
-          @click="reportStore.togglePin(analystStore.activeResult, datasetStore.activeDataset.name)"
-        >
-          <Pin class="size-3.5" />
-          <span>{{ reportStore.isPinned(analystStore.activeResult.id) ? 'Pinned' : 'Pin' }}</span>
+          <Minimize2 v-if="props.isExpanded" class="size-3.5" />
+          <Maximize2 v-else class="size-3.5" />
         </button>
       </div>
     </div>
 
-    <div class="min-h-0 flex-1 overflow-y-auto p-5">
+    <div ref="chartScrollArea" class="min-h-0 flex-1 overflow-y-auto p-6">
       <template v-if="analystStore.inspectorTab === 'charts'">
         <ChartCard
-          v-if="analystStore.activeResult"
+          v-if="analystStore.activeResult && datasetStore.activeDataset"
           :spec="analystStore.activeResult.chart"
           height="380px"
+          show-pin
+          :pinned="reportStore.isPinned(analystStore.activeResult.id)"
           @change-type="analystStore.setActiveChartType"
+          @toggle-pin="reportStore.togglePin(analystStore.activeResult, datasetStore.activeDataset.name)"
         />
 
         <div
           v-else-if="datasetStore.activeDataset && datasetStore.activeDataset.overviewCharts.length > 0"
-          class="grid grid-cols-1 gap-4 xl:grid-cols-2"
+          class="grid grid-cols-1 gap-4 md:grid-cols-2"
         >
           <ChartCard
-            v-for="chart in datasetStore.activeDataset.overviewCharts"
+            v-for="(chart, idx) in datasetStore.activeDataset.overviewCharts"
             :key="chart.id"
+            :data-chart-id="chart.id"
             :spec="chart"
-            height="250px"
+            :height="isChartWide(chart.id, idx) ? '270px' : '225px'"
+            :class="isChartWide(chart.id, idx) ? 'md:col-span-2' : ''"
             show-pin
+            can-resize-width
+            :is-wide="isChartWide(chart.id, idx)"
             :pinned="reportStore.isPinned(chart.id)"
+            :highlighted="analystStore.highlightedChartId === chart.id"
             :removable="datasetStore.activeDataset.overviewCharts.length > 1"
             @change-type="(type) => updateOverviewChartType(chart.id, type)"
             @toggle-pin="reportStore.togglePinChart(chart, datasetStore.activeDataset.name)"
+            @toggle-wide="toggleChartWide(chart.id, idx)"
             @remove="datasetStore.removeChartFromDataset(datasetStore.activeDataset.id, chart.id)"
           />
         </div>
 
         <div
           v-else
-          class="rounded-xl border border-dashed border-border bg-surface py-16 text-center text-[13px] text-muted"
+          class="rounded-2xl border border-dashed border-border bg-surface py-16 text-center text-[13px] text-muted"
         >
           Ask a question in chat to generate a chart.
         </div>
@@ -219,7 +275,7 @@ const columnKindClass: Record<string, string> = {
           </div>
         </div>
 
-        <div class="overflow-x-auto rounded-xl border border-border bg-surface">
+        <div class="overflow-x-auto rounded-2xl border border-border bg-surface">
           <table class="w-full text-left text-[12.5px]">
             <thead class="border-b border-border bg-canvas/70 text-muted">
               <tr>

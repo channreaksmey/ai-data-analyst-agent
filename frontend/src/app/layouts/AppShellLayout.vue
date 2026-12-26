@@ -1,33 +1,49 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 import { RouterView } from 'vue-router'
 import { X } from 'lucide-vue-next'
 import AppSidebar from '@/components/layout/AppSidebar.vue'
 import AppTopbar from '@/components/layout/AppTopbar.vue'
 import { useDatasetStore } from '@/features/datasets/store'
+import { useSettingsStore } from '@/features/settings/store'
 
 const datasetStore = useDatasetStore()
+const settingsStore = useSettingsStore()
 const isMobileSidebarOpen = ref(false)
+
+onMounted(() => {
+  datasetStore.initialize()
+  settingsStore.loadModels()
+})
 </script>
 
 <template>
-  <div class="flex h-screen overflow-hidden bg-canvas">
-    <div class="hidden md:block">
+  <div class="flex h-screen overflow-hidden bg-canvas print:block print:h-auto print:overflow-visible print:bg-surface">
+    <div class="hidden md:block print:hidden">
       <AppSidebar />
     </div>
 
-    <div
-      v-if="isMobileSidebarOpen"
-      class="fixed inset-0 z-40 flex md:hidden"
+    <Transition
+      enter-active-class="transition-opacity duration-200 ease-out"
+      enter-from-class="opacity-0"
+      leave-active-class="transition-opacity duration-150 ease-in"
+      leave-to-class="opacity-0"
     >
-      <div class="fixed inset-0 bg-ink/30" @click="isMobileSidebarOpen = false" />
-      <div class="relative z-10">
-        <AppSidebar @navigate="isMobileSidebarOpen = false" />
+      <div
+        v-if="isMobileSidebarOpen"
+        class="fixed inset-0 z-40 flex md:hidden"
+      >
+        <div class="fixed inset-0 bg-ink/30" @click="isMobileSidebarOpen = false" />
+        <div class="relative z-10">
+          <AppSidebar :default-expanded="true" :collapsible="false" @navigate="isMobileSidebarOpen = false" />
+        </div>
       </div>
-    </div>
+    </Transition>
 
-    <div class="flex min-w-0 flex-1 flex-col overflow-hidden">
-      <AppTopbar @toggle-sidebar="isMobileSidebarOpen = !isMobileSidebarOpen" />
+    <div class="flex min-w-0 flex-1 flex-col overflow-hidden print:block print:overflow-visible">
+      <div class="print:hidden">
+        <AppTopbar @toggle-sidebar="isMobileSidebarOpen = !isMobileSidebarOpen" />
+      </div>
 
       <div
         v-if="datasetStore.uploadError"
@@ -45,7 +61,7 @@ const isMobileSidebarOpen = ref(false)
         </button>
       </div>
 
-      <main class="min-h-0 flex-1 overflow-hidden">
+      <main class="min-h-0 flex-1 overflow-hidden print:overflow-visible">
         <RouterView />
       </main>
     </div>

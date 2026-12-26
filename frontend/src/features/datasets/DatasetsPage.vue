@@ -37,7 +37,7 @@ function handleDelete(datasetId: string) {
         <span class="text-[12.5px] text-muted tabular-nums">{{ datasetStore.items.length }} files</span>
       </div>
 
-      <FileDropzone @file-selected="handleUpload" />
+      <FileDropzone :loading="datasetStore.isUploading" @file-selected="handleUpload" />
 
       <div
         v-if="datasetStore.items.length === 0"

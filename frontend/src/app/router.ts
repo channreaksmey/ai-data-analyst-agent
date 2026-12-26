@@ -24,12 +24,6 @@ const routes: RouteRecordRaw[] = [
         meta: { title: 'Reports' },
         component: () => import('@/features/reports/ReportsPage.vue'),
       },
-      {
-        path: 'settings',
-        name: 'settings',
-        meta: { title: 'Settings' },
-        component: () => import('@/features/settings/SettingsPage.vue'),
-      },
     ],
   },
   {

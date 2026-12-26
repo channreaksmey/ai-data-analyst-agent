@@ -3,6 +3,7 @@ import { defineStore } from 'pinia'
 import type { PinnedInsight } from './types'
 import type { AnalysisResult } from '@/features/analyst/types'
 import type { ChartSpec } from '@/features/visualizations/types'
+import type { Dataset } from '@/features/datasets/types'
 
 const STORAGE_KEY = 'ai-analyst:reports:v1'
 
@@ -92,6 +93,51 @@ export const useReportStore = defineStore('reports', () => {
     insights.value = []
   }
 
+  function generateFromDataset(dataset: Dataset) {
+    const completeness = (
+      (1 - dataset.missingCells / Math.max(1, dataset.rowCount * dataset.columnCount)) *
+      100
+    ).toFixed(1)
+
+    reportTitle.value = `${dataset.name.replace(/\.(csv|xlsx|xls)$/i, '')} Report`
+
+    const generated: PinnedInsight[] = [
+      {
+        id: crypto.randomUUID(),
+        title: 'Dataset Health & Profile',
+        datasetName: dataset.name,
+        summary: `${dataset.name} contains ${dataset.rowCount.toLocaleString()} rows and ${dataset.columnCount} columns with ${completeness}% completeness.`,
+        metrics: [
+          { label: 'Rows', value: dataset.rowCount.toLocaleString() },
+          { label: 'Columns', value: String(dataset.columnCount) },
+          { label: 'Completeness', value: `${completeness}%` },
+          { label: 'Duplicates', value: String(dataset.duplicateRows) },
+        ],
+        chart: {
+          id: crypto.randomUUID(),
+          title: 'Missing Values by Column',
+          type: 'horizontal_bar',
+          allowedTypes: ['horizontal_bar', 'bar'],
+          xField: 'column',
+          yField: 'missing',
+          data: dataset.columns.map((c) => ({ column: c.name, missing: c.missingCount })),
+        },
+        pinnedAt: new Date().toISOString(),
+      },
+      ...dataset.overviewCharts.map((chart) => ({
+        id: crypto.randomUUID(),
+        title: chart.title,
+        datasetName: dataset.name,
+        summary: `${chart.title} across ${chart.data.length} ${chart.xField} entries.`,
+        metrics: [],
+        chart: clonePlain(chart),
+        pinnedAt: new Date().toISOString(),
+      })),
+    ]
+
+    insights.value = generated
+  }
+
   function exportMarkdown(): string {
     const lines = [`# ${reportTitle.value || 'Analysis Report'}`, '']
     for (const item of insights.value) {
@@ -117,6 +163,7 @@ export const useReportStore = defineStore('reports', () => {
     togglePinChart,
     removeInsight,
     clearAll,
+    generateFromDataset,
     exportMarkdown,
   }
 })

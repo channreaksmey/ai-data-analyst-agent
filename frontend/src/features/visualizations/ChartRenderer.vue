@@ -12,6 +12,7 @@ const props = defineProps<{
 const container = ref<HTMLDivElement | null>(null)
 let instance: echarts.ECharts | null = null
 let resizeObserver: ResizeObserver | null = null
+let resizeTimer: number | null = null
 
 function renderChart() {
   if (!container.value) return
@@ -23,6 +24,16 @@ function renderChart() {
     instance = echarts.init(container.value)
   }
   instance.setOption(buildChartOption(props.spec), true)
+}
+
+function scheduleResize() {
+  if (resizeTimer !== null) {
+    window.clearTimeout(resizeTimer)
+  }
+  resizeTimer = window.setTimeout(() => {
+    instance?.resize({ animation: { duration: 180 } })
+    resizeTimer = null
+  }, 80)
 }
 
 function exportPng() {
@@ -44,15 +55,16 @@ onMounted(() => {
   if (!container.value) return
   renderChart()
 
-  resizeObserver = new ResizeObserver(() => {
-    instance?.resize()
-  })
+  resizeObserver = new ResizeObserver(scheduleResize)
   resizeObserver.observe(container.value)
 })
 
 watch(() => props.spec, renderChart, { deep: true })
 
 onBeforeUnmount(() => {
+  if (resizeTimer !== null) {
+    window.clearTimeout(resizeTimer)
+  }
   resizeObserver?.disconnect()
   instance?.dispose()
 })

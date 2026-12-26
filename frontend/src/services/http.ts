@@ -25,5 +25,9 @@ export async function request<T>(path: string, options: RequestInit = {}): Promi
     throw new ApiError(response.status, `Request failed with status ${response.status}`)
   }
 
+  if (response.status === 204 || response.headers.get('content-length') === '0') {
+    return undefined as T
+  }
+
   return (await response.json()) as T
 }

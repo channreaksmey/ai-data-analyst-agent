@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { Check, ChevronDown, FileSpreadsheet, Menu, Upload } from 'lucide-vue-next'
+import { Check, ChevronDown, Download, FileSpreadsheet, Menu, Upload } from 'lucide-vue-next'
 import { useDatasetStore } from '@/features/datasets/store'
 import { useAnalystStore } from '@/features/analyst/store'
+import { useReportStore } from '@/features/reports/store'
 
 const emit = defineEmits<{
   toggleSidebar: []
@@ -12,6 +13,7 @@ const emit = defineEmits<{
 const router = useRouter()
 const datasetStore = useDatasetStore()
 const analystStore = useAnalystStore()
+const reportStore = useReportStore()
 
 const isMenuOpen = ref(false)
 const fileInput = ref<HTMLInputElement | null>(null)
@@ -27,6 +29,13 @@ function selectDataset(datasetId: string) {
 function triggerUpload() {
   isMenuOpen.value = false
   fileInput.value?.click()
+}
+
+function handleExportReport() {
+  if (reportStore.count === 0 && datasetStore.activeDataset) {
+    reportStore.generateFromDataset(datasetStore.activeDataset)
+  }
+  router.push('/reports')
 }
 
 async function handleFileChange(event: Event) {
@@ -46,7 +55,7 @@ async function handleFileChange(event: Event) {
 </script>
 
 <template>
-  <header class="flex h-14 shrink-0 items-center justify-between border-b border-border bg-surface px-4 sm:px-5">
+  <header class="grid h-[60px] shrink-0 grid-cols-3 items-center border-b border-border bg-surface px-4 sm:px-6">
     <div class="flex items-center gap-2.5">
       <button
         type="button"
@@ -57,20 +66,29 @@ async function handleFileChange(event: Event) {
         <Menu class="size-4" />
       </button>
 
+      <RouterLink
+        to="/"
+        class="truncate text-[17px] font-bold tracking-tight text-ink"
+      >
+        AI Data Analyst
+      </RouterLink>
+    </div>
+
+    <div class="flex justify-center">
       <div class="relative">
         <button
           type="button"
-          class="flex h-9 cursor-pointer items-center gap-2 rounded-lg border border-border bg-canvas/60 px-3 text-[13px] font-medium text-ink transition-colors hover:bg-canvas"
+          class="flex h-9 cursor-pointer items-center gap-2 rounded-xl border border-border bg-canvas/70 px-3.5 text-[13px] transition-colors hover:bg-canvas"
           @click="isMenuOpen = !isMenuOpen"
         >
-          <FileSpreadsheet class="size-4 text-primary" />
-          <span v-if="datasetStore.activeDataset" class="max-w-[180px] truncate sm:max-w-[220px]">
+          <FileSpreadsheet class="size-4 shrink-0 text-primary" />
+          <span v-if="datasetStore.activeDataset" class="max-w-[140px] truncate font-semibold text-ink sm:max-w-[180px]">
             {{ datasetStore.activeDataset.name }}
           </span>
-          <span v-else class="text-muted">Select dataset</span>
+          <span v-else class="font-medium text-muted">Select dataset</span>
           <span
             v-if="datasetStore.activeDataset"
-            class="hidden text-[11.5px] text-muted tabular-nums sm:inline"
+            class="hidden text-[12px] text-muted tabular-nums md:inline"
           >
             {{ datasetStore.activeDataset.rowCount.toLocaleString() }} rows
           </span>
@@ -85,7 +103,7 @@ async function handleFileChange(event: Event) {
 
         <div
           v-if="isMenuOpen"
-          class="absolute top-11 left-0 z-30 w-72 rounded-xl border border-border bg-surface p-1.5 shadow-lg"
+          class="absolute top-11 left-1/2 z-30 w-72 -translate-x-1/2 rounded-xl border border-border bg-surface p-1.5 shadow-lg"
         >
           <p class="px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted">
             Datasets
@@ -128,6 +146,17 @@ async function handleFileChange(event: Event) {
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="flex justify-end">
+      <button
+        type="button"
+        class="inline-flex h-9 cursor-pointer items-center gap-2 rounded-xl border border-primary/40 bg-surface px-3.5 text-[13px] font-semibold text-primary transition-all duration-150 hover:bg-primary-soft active:scale-[0.98]"
+        @click="handleExportReport"
+      >
+        <Download class="size-4" />
+        <span class="hidden sm:inline">Export report</span>
+      </button>
     </div>
 
     <input

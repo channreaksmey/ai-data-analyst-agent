@@ -1,12 +1,14 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import {
   Database,
   FileText,
+  LayoutGrid,
   MessageSquare,
+  PanelLeftClose,
+  PanelLeftOpen,
   Plus,
-  Settings,
-  Sparkles,
   Trash2,
 } from 'lucide-vue-next'
 import fakersLogo from '@/assets/fakers-logo.png'
@@ -14,7 +16,17 @@ import { WORKSPACE_NAV_ITEMS, type NavKey } from '@/app/navigation'
 import { useAnalystStore } from '@/features/analyst/store'
 import { useDatasetStore } from '@/features/datasets/store'
 import { useReportStore } from '@/features/reports/store'
-import { useSettingsStore } from '@/features/settings/store'
+
+const props = withDefaults(
+  defineProps<{
+    defaultExpanded?: boolean
+    collapsible?: boolean
+  }>(),
+  {
+    defaultExpanded: false,
+    collapsible: true,
+  },
+)
 
 const emit = defineEmits<{
   navigate: []
@@ -25,12 +37,18 @@ const router = useRouter()
 const analystStore = useAnalystStore()
 const datasetStore = useDatasetStore()
 const reportStore = useReportStore()
-const settingsStore = useSettingsStore()
 
-const navIcons: Record<NavKey, typeof Sparkles> = {
-  workspace: Sparkles,
+const isExpanded = ref(props.defaultExpanded)
+
+const navIcons: Record<NavKey, typeof LayoutGrid> = {
+  workspace: LayoutGrid,
   datasets: Database,
   reports: FileText,
+}
+
+function toggleExpanded() {
+  if (!props.collapsible) return
+  isExpanded.value = !isExpanded.value
 }
 
 function handleNewAnalysis() {
@@ -51,59 +69,110 @@ function datasetNameFor(datasetId: string): string {
 </script>
 
 <template>
-  <aside class="flex h-screen w-[240px] shrink-0 flex-col border-r border-border bg-surface">
-    <div class="flex h-14 items-center gap-2.5 px-4">
-      <img
-        :src="fakersLogo"
-        alt="AI Data Analyst"
-        class="size-7 shrink-0 rounded-lg object-cover"
-      />
-      <span class="truncate text-[14px] font-semibold text-ink">AI Data Analyst</span>
-    </div>
-
-    <div class="px-3 pb-3">
+  <aside
+    :class="[
+      'flex h-screen shrink-0 flex-col overflow-hidden border-r border-border bg-surface will-change-[width] transition-[width] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]',
+      isExpanded ? 'w-[244px]' : 'w-[68px]',
+    ]"
+  >
+    <div class="flex h-[60px] shrink-0 items-center px-[14px]">
       <button
         type="button"
-        class="flex h-9 w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-primary px-3 text-[13px] font-medium text-surface transition-colors hover:bg-primary-hover"
-        @click="handleNewAnalysis"
+        :title="isExpanded ? 'Collapse sidebar' : 'Expand sidebar'"
+        class="flex w-full cursor-pointer items-center gap-3 overflow-hidden rounded-xl text-left transition-transform duration-150 active:scale-[0.98]"
+        @click="toggleExpanded"
       >
-        <Plus class="size-4" />
-        <span>New Analysis</span>
+        <img
+          :src="fakersLogo"
+          alt="AI Data Analyst"
+          class="size-10 shrink-0 rounded-xl object-cover shadow-xs"
+        />
+        <span
+          :class="[
+            'whitespace-nowrap text-[14px] font-bold tracking-tight text-ink transition-all duration-200',
+            isExpanded ? 'translate-x-0 opacity-100' : '-translate-x-2 opacity-0',
+          ]"
+        >
+          Workspace
+        </span>
       </button>
     </div>
 
-    <nav aria-label="Primary" class="space-y-0.5 px-2.5">
+    <div class="px-[14px] pt-2 pb-3">
+      <button
+        type="button"
+        :title="isExpanded ? undefined : 'New Analysis'"
+        class="flex h-10 w-full cursor-pointer items-center overflow-hidden rounded-xl bg-primary text-[13px] font-semibold text-surface shadow-xs transition-colors duration-150 hover:bg-primary-hover active:scale-[0.98]"
+        @click="handleNewAnalysis"
+      >
+        <span class="flex size-10 shrink-0 items-center justify-center">
+          <Plus class="size-5" />
+        </span>
+        <span
+          :class="[
+            'whitespace-nowrap pr-3 transition-all duration-200',
+            isExpanded ? 'translate-x-0 opacity-100' : '-translate-x-2 opacity-0',
+          ]"
+        >
+          New Analysis
+        </span>
+      </button>
+    </div>
+
+    <nav aria-label="Primary" class="space-y-1.5 px-[14px]">
       <RouterLink
         v-for="item in WORKSPACE_NAV_ITEMS"
         :key="item.name"
         :to="item.path"
-        @click="emit('navigate')"
+        :title="isExpanded ? undefined : item.label"
         :class="[
-          'flex h-9 items-center justify-between rounded-lg px-2.5 text-[13px] transition-colors',
+          'group relative flex h-10 w-full items-center overflow-hidden rounded-xl text-[13px] transition-colors duration-150 active:scale-[0.98]',
           route.name === item.name
-            ? 'bg-primary-soft font-medium text-primary'
-            : 'text-muted hover:bg-canvas hover:text-ink',
+            ? 'bg-primary-soft font-semibold text-primary'
+            : 'font-medium text-ink/70 hover:bg-canvas hover:text-ink',
         ]"
+        @click="emit('navigate')"
       >
-        <span class="flex items-center gap-2.5">
-          <component :is="navIcons[item.name]" class="size-4" />
-          <span>{{ item.label }}</span>
+        <span class="flex size-10 shrink-0 items-center justify-center">
+          <component
+            :is="navIcons[item.name]"
+            class="size-[19px] transition-transform duration-150 group-hover:scale-105"
+          />
         </span>
+
         <span
-          v-if="item.name === 'reports' && reportStore.count > 0"
-          class="rounded-full bg-primary/10 px-1.5 py-0.5 text-[11px] font-semibold text-primary tabular-nums"
+          :class="[
+            'flex flex-1 items-center justify-between pr-3 whitespace-nowrap transition-all duration-200',
+            isExpanded ? 'translate-x-0 opacity-100' : '-translate-x-2 opacity-0',
+          ]"
         >
-          {{ reportStore.count }}
+          <span>{{ item.label }}</span>
+          <span
+            v-if="item.name === 'reports' && reportStore.count > 0"
+            class="rounded-full bg-primary/10 px-1.5 py-0.5 text-[11px] font-semibold text-primary tabular-nums"
+          >
+            {{ reportStore.count }}
+          </span>
         </span>
+
+        <span
+          v-if="!isExpanded && item.name === 'reports' && reportStore.count > 0"
+          class="absolute top-2 right-2 size-2 rounded-full bg-primary"
+        />
       </RouterLink>
     </nav>
 
-    <div class="mt-5 flex min-h-0 flex-1 flex-col border-t border-border/70 px-2.5 pt-4">
-      <p class="px-2.5 pb-2 text-[11px] font-semibold uppercase tracking-wider text-muted">
+    <div
+      :class="[
+        'mt-5 flex min-h-0 flex-1 flex-col border-t border-border/70 px-3 pt-4 pb-3 transition-opacity duration-200',
+        isExpanded ? 'opacity-100' : 'opacity-0 pointer-events-none',
+      ]"
+    >
+      <p class="px-2 pb-2 whitespace-nowrap text-[11px] font-semibold uppercase tracking-wider text-muted">
         Recent
       </p>
 
-      <div v-if="analystStore.sessions.length === 0" class="px-2.5 text-[12px] text-muted/80">
+      <div v-if="analystStore.sessions.length === 0" class="px-2 whitespace-nowrap text-[12px] text-muted/80">
         No sessions yet
       </div>
 
@@ -116,7 +185,7 @@ function datasetNameFor(datasetId: string): string {
           <button
             type="button"
             :class="[
-              'flex w-full cursor-pointer flex-col rounded-lg px-2.5 py-2 pr-7 text-left transition-colors',
+              'flex w-full cursor-pointer flex-col rounded-lg px-2 py-2 pr-7 text-left transition-colors duration-150',
               route.name === 'workspace' && analystStore.activeSessionId === session.id
                 ? 'bg-canvas text-ink'
                 : 'text-muted hover:bg-canvas/70 hover:text-ink',
@@ -144,27 +213,30 @@ function datasetNameFor(datasetId: string): string {
       </ul>
     </div>
 
-    <div class="border-t border-border p-2.5">
-      <RouterLink
-        to="/settings"
-        :class="[
-          'flex h-9 items-center justify-between rounded-lg px-2.5 text-[12.5px] transition-colors',
-          route.name === 'settings'
-            ? 'bg-primary-soft font-medium text-primary'
-            : 'text-muted hover:bg-canvas hover:text-ink',
-        ]"
+    <div
+      v-if="props.collapsible"
+      class="shrink-0 px-[14px] pb-4"
+    >
+      <button
+        type="button"
+        :title="isExpanded ? 'Collapse sidebar' : 'Expand sidebar'"
+        :aria-label="isExpanded ? 'Collapse sidebar' : 'Expand sidebar'"
+        class="flex h-10 w-full cursor-pointer items-center overflow-hidden rounded-xl text-[13px] font-medium text-ink/70 transition-colors duration-150 hover:bg-canvas hover:text-ink active:scale-[0.98]"
+        @click="toggleExpanded"
       >
-        <span class="flex items-center gap-2 truncate">
-          <span
-            :class="[
-              'size-2 shrink-0 rounded-full',
-              settingsStore.isConnected ? 'bg-success' : 'bg-muted',
-            ]"
-          />
-          <span class="truncate font-medium text-ink">{{ settingsStore.model }}</span>
+        <span class="flex size-10 shrink-0 items-center justify-center">
+          <PanelLeftClose v-if="isExpanded" class="size-[19px]" />
+          <PanelLeftOpen v-else class="size-[19px]" />
         </span>
-        <Settings class="size-4 shrink-0" />
-      </RouterLink>
+        <span
+          :class="[
+            'whitespace-nowrap pr-3 transition-all duration-200',
+            isExpanded ? 'translate-x-0 opacity-100' : '-translate-x-2 opacity-0',
+          ]"
+        >
+          Collapse
+        </span>
+      </button>
     </div>
   </aside>
 </template>

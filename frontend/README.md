@@ -16,6 +16,7 @@ npm run dev
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start local Vite dev server |
+| `npm run test` | Run Vitest unit tests |
 | `npm run type-check` | Run strict `vue-tsc` type check |
 | `npm run build` | Type-check and build production bundle |
 | `npm run preview` | Preview production build locally |
@@ -29,69 +30,73 @@ VITE_USE_MOCK=true
 
 Set `VITE_USE_MOCK=false` once the backend API is ready.
 
+### Docker
+
+```bash
+docker build -t ai-data-analyst-frontend ./frontend
+docker run -p 3000:80 ai-data-analyst-frontend
+```
+
 ---
 
 ## Project Structure
 
 ```text
-frontend/src/
-├── app/                     # Router, navigation config, AppShellLayout
-├── assets/                  # Tailwind theme tokens (main.css) & static assets
-├── components/
-│   ├── layout/              # AppSidebar, AppTopbar
-│   └── ui/                  # FileDropzone
-├── features/
-│   ├── analyst/             # Split-pane Workspace (ChatPane + InspectorPane + store)
-│   ├── datasets/            # Dataset library, upload, column profile types & store
-│   ├── visualizations/      # Generic ECharts ChartRenderer, ChartCard, ChartSpec
-│   ├── reports/             # Pinned insights & Markdown export
-│   └── settings/            # Ollama endpoint & local model settings
-├── services/
-│   ├── http.ts              # Base fetch client
-│   └── mock/                # Sample datasets, client CSV parser, mock analyst engine
-└── utils/                   # Formatting helpers
+frontend/
+├── Dockerfile               # Multi-stage Node 22 build → Nginx 1.27
+├── nginx.conf               # SPA fallback + gzip
+├── tests/                   # Vitest unit tests
+└── src/
+    ├── app/                 # Router, navigation config, AppShellLayout
+    ├── assets/              # Tailwind theme tokens (main.css) & logo
+    ├── components/
+    │   ├── layout/          # Expandable AppSidebar, centered AppTopbar
+    │   └── ui/              # FileDropzone
+    ├── features/
+    │   ├── analyst/         # Resizable split-pane Workspace (ChatPane + InspectorPane + api + store)
+    │   ├── datasets/        # Dataset library, upload, api, types & store
+    │   ├── visualizations/  # Generic ECharts ChartRenderer, ChartCard, ChartSpec
+    │   ├── reports/         # Pinned insights, 1-click report generation, Markdown & PDF export
+    │   └── settings/        # Local Ollama model store (used inline in ChatPane)
+    ├── services/
+    │   ├── http.ts          # Base fetch client (handles 204 & errors)
+    │   └── mock/            # Sample datasets, RFC-4180 CSV parser, mock analyst engine
+    └── utils/               # Formatting helpers
 ```
 
 ---
 
 ## Platform Workflow (Guide for Backend & AI Devs)
 
-The frontend is built around **one continuous workflow** rather than disconnected dashboards:
-
 ```text
 Upload CSV/XLSX
   → Auto-Profile (no LLM: schema, health, preview rows, starter prompts, 2–4 overview charts)
   → Chat Q&A (Local LLM plans → Python/DuckDB computes → Verified metrics + ChartSpec)
-  → Pin best insights → Export Report
+  → Pin best insights or Generate Report → Export Markdown / PDF
 ```
 
 ### 1. Immediately After Upload
 Do **not** return only `{ status: "ok" }`. On upload, run fast deterministic profiling and return:
 - Row count, column count, missing cell count, duplicate row count.
 - Column profiles with detected kind: `"quantitative" | "qualitative" | "temporal"`.
-- First ~10–20 preview rows.
+- First ~10–50 preview rows.
 - 3–4 dataset-specific `suggestedPrompts` based on actual column names.
 - 2–4 auto-generated `overviewCharts` (`ChartSpec[]`) covering key column combinations.
 
 ### 2. Talking to Previously Uploaded Datasets
-Users can start analyzing an old dataset from three places:
-- Topbar dataset switcher (`AppTopbar.vue`)
-- Inline attach menu in the chat input (`ChatPane.vue`)
-- **Analyze →** button on the Datasets page (`DatasetsPage.vue`)
-
-Each chat session is bound to **one active `datasetId`**. Reopening a session from the sidebar restores both its messages and linked dataset.
+Users can select an existing dataset from the centered topbar switcher (`AppTopbar.vue`), the **Datasets** page (`Analyze →`), or by reopening a session in the expanded **Sidebar** (`Recent`). Each chat session is bound to one active `datasetId`.
 
 ### 3. Deterministic Calculations + Local LLM (Ollama)
-- **Never let the LLM guess numeric answers.** The LLM should only plan the query/code and write a concise plain-English summary of the computed result.
+- **Never let the LLM guess numeric answers.** The LLM should plan the query and summarize the computed result; Python/DuckDB computes all metrics and chart aggregations.
 - Because local Ollama models can take several seconds, prefer streaming status/progress stages (`Planning query` → `Running calculation` → `Writing summary`) if using SSE/WebSockets.
 
 ### 4. Dynamic Visualizations (`ChartSpec`)
-The frontend uses **one generic ECharts renderer** (`ChartRenderer.vue`) for all datasets. Never hardcode dataset-specific chart names. Choose `type` and `allowedTypes` from column types:
+The frontend uses **one generic ECharts renderer** (`ChartRenderer.vue`) for all datasets. Choose `type` and `allowedTypes` from column types:
 
 | Columns Involved | Default `type` | `allowedTypes` |
 | --- | --- | --- |
 | Temporal + Quantitative | `line` | `["line", "area", "bar"]` |
-| Qualitative + Quantitative | `bar` *(or `horizontal_bar` if > 6 categories)* | `["bar", "horizontal_bar", "pie"]` *(`pie` only if ≤ 5 categories)* |
+| Qualitative + Quantitative | `horizontal_bar` or `bar` | `["horizontal_bar", "bar", "pie"]` *(`pie` only if ≤ 5 categories)* |
 | 2 Quantitative | `scatter` | `["scatter"]` |
 | 1 Quantitative (distribution) | `histogram` | `["histogram", "bar"]` |
 | 1 Qualitative (frequency count) | `horizontal_bar` | `["horizontal_bar", "bar", "pie"]` |
@@ -104,11 +109,11 @@ The frontend uses **one generic ECharts renderer** (`ChartRenderer.vue`) for all
 
 | Method | Endpoint | Purpose |
 | --- | --- | --- |
-| `GET` | `/api/datasets` | List previously uploaded datasets with profiles |
+| `GET` | `/api/datasets` | List previously uploaded datasets with profiles (called on startup when `VITE_USE_MOCK=false`) |
 | `POST` | `/api/datasets/upload` | Upload CSV/XLSX (`multipart/form-data`), return full `Dataset` profile |
-| `DELETE` | `/api/datasets/:id` | Delete a dataset |
-| `POST` | `/api/analysis/query` | Ask a question for `{ datasetId, prompt, sessionId? }`, return `AnalysisResult` |
-| `GET` | `/api/settings/health` | Check Ollama connection and available local models |
+| `DELETE` | `/api/datasets/:id` | Delete a dataset (`204 No Content` supported) |
+| `POST` | `/api/analysis/query` | Ask a question for `{ datasetId, prompt, model, sessionId? }`, return `AnalysisResult` |
+| `GET` | `/api/models` | Return `{ models: string[], connected: boolean }` for the inline chat model picker |
 
 ### Key Response Shapes
 
@@ -130,11 +135,11 @@ The frontend uses **one generic ECharts renderer** (`ChartRenderer.vue`) for all
     { "name": "revenue", "kind": "quantitative", "missingCount": 0, "uniqueCount": 1180 }
   ],
   "previewRows": [{ "month": "2026-01", "category": "Cloud", "revenue": 48200 }],
-  "suggestedPrompts": ["Monthly revenue trend", "Revenue by category"],
+  "suggestedPrompts": ["What stands out in sales?", "Which region leads?"],
   "overviewCharts": [
     {
       "id": "chart-1",
-      "title": "Monthly Revenue",
+      "title": "Monthly revenue",
       "type": "line",
       "allowedTypes": ["line", "area", "bar"],
       "xField": "month",
@@ -156,9 +161,9 @@ The frontend uses **one generic ECharts renderer** (`ChartRenderer.vue`) for all
   ],
   "chart": {
     "id": "chart-101",
-    "title": "Revenue by Category",
-    "type": "bar",
-    "allowedTypes": ["bar", "horizontal_bar", "pie"],
+    "title": "Revenue by category",
+    "type": "horizontal_bar",
+    "allowedTypes": ["horizontal_bar", "bar", "pie"],
     "xField": "category",
     "yField": "revenue",
     "data": [

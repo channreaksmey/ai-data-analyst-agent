@@ -1,75 +1,53 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
-import { USE_MOCK_API } from '@/services/http'
+import { USE_MOCK_API, request } from '@/services/http'
 
-const STORAGE_KEY = 'ai-analyst:settings:v1'
+const STORAGE_KEY = 'ai-analyst:model:v1'
+const DEFAULT_MODELS = ['llama3.1:8b', 'qwen2.5:14b', 'mistral:7b', 'deepseek-r1:8b']
 
-function loadSaved() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY)
-    if (!raw) return null
-    return JSON.parse(raw) as { ollamaUrl?: string; model?: string }
-  } catch {
-    return null
-  }
+interface ModelsResponse {
+  models: string[]
+  connected?: boolean
 }
 
 export const useSettingsStore = defineStore('settings', () => {
-  const saved = loadSaved()
-
-  const ollamaUrl = ref(saved?.ollamaUrl || 'http://localhost:11434')
-  const model = ref(saved?.model || 'llama3.1:8b')
-  const availableModels = ['llama3.1:8b', 'qwen2.5:14b', 'mistral:7b', 'deepseek-r1:8b']
+  const availableModels = ref<string[]>([...DEFAULT_MODELS])
+  const savedModel = localStorage.getItem(STORAGE_KEY)
+  const model = ref(
+    savedModel && DEFAULT_MODELS.includes(savedModel) ? savedModel : DEFAULT_MODELS[0],
+  )
   const isConnected = ref(true)
-  const isTesting = ref(false)
-  const statusMessage = ref('')
+  let loaded = false
 
-  watch([ollamaUrl, model], () => {
+  watch(model, (next) => {
     try {
-      localStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify({ ollamaUrl: ollamaUrl.value, model: model.value }),
-      )
+      localStorage.setItem(STORAGE_KEY, next)
     } catch {
       // Ignore storage quota errors
     }
   })
 
-  async function testConnection() {
-    isTesting.value = true
-    statusMessage.value = ''
-
+  async function loadModels() {
+    if (loaded || USE_MOCK_API) return
+    loaded = true
     try {
-      const parsed = new URL(ollamaUrl.value)
-      if (!parsed.protocol.startsWith('http')) {
-        throw new Error('Invalid URL protocol')
+      const response = await request<ModelsResponse>('/models')
+      if (Array.isArray(response.models) && response.models.length > 0) {
+        availableModels.value = response.models
+        if (!response.models.includes(model.value)) {
+          model.value = response.models[0]
+        }
       }
-
-      if (USE_MOCK_API) {
-        await new Promise((resolve) => setTimeout(resolve, 300))
-        isConnected.value = true
-        statusMessage.value = 'Mock mode active'
-        return
-      }
-
-      const response = await fetch(`${ollamaUrl.value.replace(/\/$/, '')}/api/tags`)
-      isConnected.value = response.ok
-      statusMessage.value = response.ok ? 'Connected' : `HTTP ${response.status}`
+      isConnected.value = response.connected ?? true
     } catch {
       isConnected.value = false
-      statusMessage.value = 'Unable to reach endpoint'
-    } finally {
-      isTesting.value = false
     }
   }
 
   return {
-    ollamaUrl,
     model,
     availableModels,
     isConnected,
-    isTesting,
-    statusMessage,
-    testConnection,
+    loadModels,
   }
 })

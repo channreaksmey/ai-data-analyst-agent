@@ -31,15 +31,15 @@ export const SAMPLE_DATASETS: Dataset[] = [
       { month: '2026-04', category: 'Cloud', region: 'North America', revenue: 61200, units_sold: 185, margin_pct: 67.8 },
     ],
     suggestedPrompts: [
-      'Monthly revenue trend',
-      'Revenue by product category',
+      'What stands out in sales?',
+      'Which region leads?',
+      'Check for missing values',
       'Units sold vs revenue correlation',
-      'Data quality & missing values check',
     ],
     overviewCharts: [
       {
         id: 'chart-sales-trend',
-        title: 'Monthly Revenue',
+        title: 'Monthly revenue',
         type: 'line',
         allowedTypes: ['line', 'area', 'bar'],
         xField: 'month',
@@ -55,9 +55,9 @@ export const SAMPLE_DATASETS: Dataset[] = [
       },
       {
         id: 'chart-sales-category',
-        title: 'Revenue by Category',
-        type: 'bar',
-        allowedTypes: ['bar', 'horizontal_bar', 'pie'],
+        title: 'Revenue by category',
+        type: 'horizontal_bar',
+        allowedTypes: ['horizontal_bar', 'bar', 'pie'],
         xField: 'category',
         yField: 'revenue',
         data: [
@@ -69,7 +69,7 @@ export const SAMPLE_DATASETS: Dataset[] = [
       },
       {
         id: 'chart-sales-region',
-        title: 'Revenue by Region',
+        title: 'Revenue by region',
         type: 'pie',
         allowedTypes: ['pie', 'horizontal_bar', 'bar'],
         xField: 'region',

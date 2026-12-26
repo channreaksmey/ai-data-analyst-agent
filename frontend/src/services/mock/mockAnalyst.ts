@@ -34,6 +34,36 @@ function findMentionedColumns(dataset: Dataset, lower: string): ColumnProfile[] 
 export function generateMockAnalysis(dataset: Dataset, prompt: string): AnalysisResult {
   const lower = prompt.toLowerCase()
 
+  if (dataset.id === 'ds-sales-2026' && (lower.includes('stands out') || lower.includes('summary'))) {
+    const primary = dataset.overviewCharts[0]
+    return {
+      id: crypto.randomUUID(),
+      summary: 'Revenue rose each month from January to June (+65.8%). Cloud led all four categories at $412.6k.',
+      metrics: [
+        { label: 'Total Revenue', value: '$939.8k' },
+        { label: 'Top Category', value: 'Cloud' },
+        { label: 'Growth', value: '+65.8%' },
+      ],
+      chart: { ...cloneChart(primary), id: crypto.randomUUID() },
+    }
+  }
+
+  if (dataset.id === 'ds-sales-2026' && lower.includes('region') && (lower.includes('lead') || lower.includes('which'))) {
+    const regionChart = dataset.overviewCharts.find((c) => c.xField === 'region')
+    if (regionChart) {
+      return {
+        id: crypto.randomUUID(),
+        summary: 'North America leads all regions with $394.0k (41.9% of total revenue), followed by Europe ($268.0k).',
+        metrics: [
+          { label: 'Top Region', value: 'North America' },
+          { label: 'Share', value: '41.9%' },
+          { label: 'Total', value: '$939.8k' },
+        ],
+        chart: { ...cloneChart(regionChart), id: crypto.randomUUID() },
+      }
+    }
+  }
+
   if (lower.includes('missing') || lower.includes('quality') || lower.includes('duplicate')) {
     const completeness = (
       (1 - dataset.missingCells / Math.max(1, dataset.rowCount * dataset.columnCount)) *

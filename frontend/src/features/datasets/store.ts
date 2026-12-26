@@ -2,11 +2,17 @@ import { computed, ref, toRaw, watch } from 'vue'
 import { defineStore } from 'pinia'
 import type { Dataset } from './types'
 import type { ChartSpec } from '@/features/visualizations/types'
-import { SAMPLE_DATASETS, parseUploadedFile } from '@/services/mock/sampleDatasets'
+import { SAMPLE_DATASETS } from '@/services/mock/sampleDatasets'
+import { USE_MOCK_API } from '@/services/http'
+import { deleteDatasetById, fetchDatasets, uploadDatasetFile } from './api'
 
-const STORAGE_KEY = 'ai-analyst:datasets:v1'
+const STORAGE_KEY = 'ai-analyst:datasets:v2'
 
 function loadSaved(): { items: Dataset[]; activeId: string | null } {
+  if (!USE_MOCK_API) {
+    return { items: [], activeId: null }
+  }
+
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
     if (!raw) {
@@ -29,7 +35,10 @@ export const useDatasetStore = defineStore('datasets', () => {
   const saved = loadSaved()
   const items = ref<Dataset[]>(saved.items)
   const activeDatasetId = ref<string | null>(saved.activeId)
+  const isLoading = ref(false)
+  const isUploading = ref(false)
   const uploadError = ref<string | null>(null)
+  let initialized = false
 
   const activeDataset = computed(
     () => items.value.find((dataset) => dataset.id === activeDatasetId.value) ?? null,
@@ -38,6 +47,7 @@ export const useDatasetStore = defineStore('datasets', () => {
   watch(
     [items, activeDatasetId],
     () => {
+      if (!USE_MOCK_API) return
       try {
         localStorage.setItem(
           STORAGE_KEY,
@@ -49,6 +59,21 @@ export const useDatasetStore = defineStore('datasets', () => {
     },
     { deep: true },
   )
+
+  async function initialize() {
+    if (initialized || USE_MOCK_API) return
+    initialized = true
+    isLoading.value = true
+    try {
+      const remote = await fetchDatasets()
+      items.value = remote
+      activeDatasetId.value = remote[0]?.id ?? null
+    } catch (error) {
+      uploadError.value = error instanceof Error ? error.message : 'Failed to load datasets.'
+    } finally {
+      isLoading.value = false
+    }
+  }
 
   function getById(id: string): Dataset | undefined {
     return items.value.find((dataset) => dataset.id === id)
@@ -64,14 +89,17 @@ export const useDatasetStore = defineStore('datasets', () => {
 
   async function uploadFile(file: File): Promise<Dataset | null> {
     uploadError.value = null
+    isUploading.value = true
     try {
-      const parsed = await parseUploadedFile(file)
+      const parsed = await uploadDatasetFile(file)
       items.value.unshift(parsed)
       activeDatasetId.value = parsed.id
       return parsed
     } catch (error) {
       uploadError.value = error instanceof Error ? error.message : 'Failed to parse file.'
       return null
+    } finally {
+      isUploading.value = false
     }
   }
 
@@ -89,7 +117,12 @@ export const useDatasetStore = defineStore('datasets', () => {
     dataset.overviewCharts = dataset.overviewCharts.filter((c) => c.id !== chartId)
   }
 
-  function removeDataset(id: string) {
+  async function removeDataset(id: string) {
+    try {
+      await deleteDatasetById(id)
+    } catch {
+      // Keep local removal resilient if backend is offline
+    }
     items.value = items.value.filter((dataset) => dataset.id !== id)
     if (activeDatasetId.value === id) {
       activeDatasetId.value = items.value[0]?.id ?? null
@@ -100,7 +133,10 @@ export const useDatasetStore = defineStore('datasets', () => {
     items,
     activeDatasetId,
     activeDataset,
+    isLoading,
+    isUploading,
     uploadError,
+    initialize,
     getById,
     selectDataset,
     clearUploadError,
